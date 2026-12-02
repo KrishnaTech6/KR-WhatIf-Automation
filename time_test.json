@@ -240,6 +240,10 @@
     [
      201.0,
      138
+    ],
+    [
+     233.6,
+     138
     ]
    ]
   },
@@ -724,6 +728,10 @@
     [
      179.2,
      22
+    ],
+    [
+     211.7,
+     22
     ]
    ]
   },
@@ -760,6 +768,10 @@
     ],
     [
      151.7,
+     674
+    ],
+    [
+     184.3,
      674
     ]
    ]
@@ -798,6 +810,10 @@
     [
      153.1,
      42
+    ],
+    [
+     185.7,
+     42
     ]
    ]
   },
@@ -834,6 +850,10 @@
     ],
     [
      164.1,
+     86
+    ],
+    [
+     196.7,
      86
     ]
    ]
@@ -1007,6 +1027,10 @@
     [
      105.7,
      137
+    ],
+    [
+     138.3,
+     137
     ]
    ]
   },
@@ -1036,6 +1060,10 @@
     [
      108.7,
      117
+    ],
+    [
+     141.3,
+     118
     ]
    ]
   },
@@ -1065,6 +1093,10 @@
     [
      111.2,
      3
+    ],
+    [
+     143.7,
+     4
     ]
    ]
   },
@@ -1086,6 +1118,10 @@
     [
      56.0,
      301
+    ],
+    [
+     88.5,
+     301
     ]
    ]
   },
@@ -1099,6 +1135,75 @@
     [
      6.8,
      7
+    ],
+    [
+     39.4,
+     31
+    ]
+   ]
+  },
+  {
+   "track": "yt_short",
+   "id": "_J_L4XKF_Ys",
+   "at": "2026-12-02T11:23+05:30",
+   "window": "10-13",
+   "title": "What If Money Disappeared Tonight? #shorts",
+   "snaps": [
+    [
+     2.4,
+     4
+    ]
+   ]
+  },
+  {
+   "track": "yt_short",
+   "id": "aBwG2kRum18",
+   "at": "2026-12-02T09:12+05:30",
+   "window": "07-10",
+   "title": "Why printing money doesn't make everyone rich",
+   "snaps": [
+    [
+     4.6,
+     19
+    ]
+   ]
+  },
+  {
+   "track": "yt_main",
+   "id": "m8fGVnTxMc4",
+   "at": "2026-12-01T18:47+05:30",
+   "window": "16-19",
+   "title": "What If Money Disappeared Tonight?",
+   "snaps": [
+    [
+     19.0,
+     1
+    ]
+   ]
+  },
+  {
+   "track": "yt_short",
+   "id": "zbWfQEH2CW0",
+   "at": "2026-12-01T12:52+05:30",
+   "window": "10-13",
+   "title": "What If Your Future Net Worth Was Visible? (Part 2/3) #shorts",
+   "snaps": [
+    [
+     24.9,
+     6
+    ]
+   ]
+  },
+  {
+   "track": "yt_short",
+   "id": "aXda-DXgdF0",
+   "at": "2026-12-01T08:12+05:30",
+   "window": "07-10",
+   "title": "What If You Could See Everyone's Future Net Worth? (Part 1/3) #shorts",
+   "snaps": [
+    [
+     29.6,
+     11
     ]
    ]
   }
