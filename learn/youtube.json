@@ -1,16 +1,25 @@
 {
- "fetched": "2026-12-03T12:57+00:00",
+ "fetched": "2026-12-04T19:28+00:00",
  "channel": "kr's what if explained",
  "subscribers": 16,
  "analytics": "HTTP 403: needs the yt-analytics.readonly permission (re-run scripts/youtube_auth.py)",
  "ctr": null,
  "videos": [
   {
+   "id": "car3DhckcqI",
+   "title": "Born in 1950, Still 25 #shorts",
+   "published": "2026-12-04T17:43:38Z",
+   "duration": 62,
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "id": "0P33gyCOVFY",
    "title": "If Nobody Aged, Who Owns the City? #shorts",
    "published": "2026-12-03T07:44:52Z",
    "duration": 44,
-   "views": 8,
+   "views": 12,
    "likes": 0,
    "comments": 0
   },
@@ -19,7 +28,7 @@
    "title": "What If Everyone Stayed 25 Forever?",
    "published": "2026-12-03T03:13:03Z",
    "duration": 227,
-   "views": 3,
+   "views": 6,
    "likes": 0,
    "comments": 0
   },
@@ -28,7 +37,7 @@
    "title": "A Whole Country Lived 6 Months Without Banks #shorts",
    "published": "2026-12-02T16:08:00Z",
    "duration": 58,
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0
   },
@@ -37,7 +46,7 @@
    "title": "What If Money Disappeared Tonight? #shorts",
    "published": "2026-12-02T05:53:18Z",
    "duration": 47,
-   "views": 26,
+   "views": 35,
    "likes": 0,
    "comments": 0
   },
@@ -46,7 +55,7 @@
    "title": "Why printing money doesn't make everyone rich",
    "published": "2026-12-02T03:42:38Z",
    "duration": 37,
-   "views": 80,
+   "views": 117,
    "likes": 0,
    "comments": 0
   },
@@ -55,7 +64,7 @@
    "title": "What If Money Disappeared Tonight?",
    "published": "2026-12-01T13:17:09Z",
    "duration": 386,
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0
   },
@@ -82,7 +91,7 @@
    "title": "What If You Could See Everyone's Future Net Worth?",
    "published": "2026-11-30T16:56:10Z",
    "duration": 422,
-   "views": 37,
+   "views": 44,
    "likes": 1,
    "comments": 0
   },
@@ -118,7 +127,7 @@
    "title": "What If Every Indian Got \u20b91 Crore Tomorrow?",
    "published": "2026-11-26T08:35:27Z",
    "duration": 302,
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0
   },
@@ -127,7 +136,7 @@
    "title": "This Is How a Mosquito REALLY Bites You (Real Macro Footage) #shorts",
    "published": "2026-11-24T16:02:34Z",
    "duration": 39,
-   "views": 675,
+   "views": 676,
    "likes": 8,
    "comments": 0
   },
@@ -181,7 +190,7 @@
    "title": "What If You Ate Only Maggi for 30 Days?",
    "published": "2026-11-21T12:36:07Z",
    "duration": 311,
-   "views": 21,
+   "views": 24,
    "likes": 0,
    "comments": 0
   },
@@ -262,8 +271,8 @@
    "title": "What If India's Population Started Shrinking?",
    "published": "2026-11-15T12:37:18Z",
    "duration": 285,
-   "views": 1636,
-   "likes": 6,
+   "views": 2204,
+   "likes": 7,
    "comments": 16
   },
   {
@@ -388,7 +397,7 @@
    "title": "What If Delhi Was Trapped Under Smog Forever?",
    "published": "2026-11-09T14:15:35Z",
    "duration": 346,
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0
   },
@@ -505,7 +514,7 @@
    "title": "What If You Woke Up 1 Millimetre Tall Tomorrow? | KR's What if Explained",
    "published": "2026-11-06T12:45:21Z",
    "duration": 336,
-   "views": 66,
+   "views": 68,
    "likes": 2,
    "comments": 4
   },
