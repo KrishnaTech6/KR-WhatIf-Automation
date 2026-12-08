@@ -1,25 +1,52 @@
 {
- "fetched": "2026-12-08T00:05+00:00",
+ "fetched": "2026-12-08T22:06+00:00",
  "channel": "kr's what if explained",
  "subscribers": 20,
  "analytics": "HTTP 403: needs the yt-analytics.readonly permission (re-run scripts/youtube_auth.py)",
  "ctr": null,
  "videos": [
   {
+   "id": "VYU6ggDkLaw",
+   "title": "He Sold His Land for an IT Job. Then AI Came. #shorts",
+   "published": "2026-12-08T13:54:23Z",
+   "duration": 44,
+   "views": 21,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "CgdRYMxuUOU",
+   "title": "What If Mumbai Went Underwater? (In Hindi) | Mumbai Doob Gayi Toh?",
+   "published": "2026-12-08T12:45:30Z",
+   "duration": 227,
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "obZMeCIwmMQ",
+   "title": "One Email Could Hit 20 Million Indians #shorts",
+   "published": "2026-12-08T04:22:07Z",
+   "duration": 54,
+   "views": 49,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "id": "EOZFmQjA3ts",
    "title": "What If AI Took Every IT Job in India? (It's Already Started)",
    "published": "2026-12-07T14:32:19Z",
    "duration": 327,
-   "views": 3,
-   "likes": 0,
-   "comments": 0
+   "views": 545,
+   "likes": 2,
+   "comments": 2
   },
   {
    "id": "WGNZ_pWGVgg",
    "title": "Mumbai was 7 islands\u2026 and the sea wants them back \ud83c\udf0a #shorts",
    "published": "2026-12-06T14:00:15Z",
    "duration": 55,
-   "views": 17,
+   "views": 22,
    "likes": 1,
    "comments": 0
   },
@@ -28,7 +55,7 @@
    "title": "Mumbai could be underwater by 2050? \ud83c\udf0a #shorts",
    "published": "2026-12-06T07:00:03Z",
    "duration": 60,
-   "views": 4,
+   "views": 6,
    "likes": 0,
    "comments": 0
   },
@@ -37,7 +64,7 @@
    "title": "What If Mumbai Went Underwater?",
    "published": "2026-12-05T13:44:23Z",
    "duration": 223,
-   "views": 217,
+   "views": 277,
    "likes": 5,
    "comments": 1
   },
@@ -172,7 +199,7 @@
    "title": "This Is How a Mosquito REALLY Bites You (Real Macro Footage) #shorts",
    "published": "2026-11-24T16:02:34Z",
    "duration": 39,
-   "views": 676,
+   "views": 677,
    "likes": 8,
    "comments": 0
   },
@@ -307,7 +334,7 @@
    "title": "What If India's Population Started Shrinking?",
    "published": "2026-11-15T12:37:18Z",
    "duration": 285,
-   "views": 2956,
+   "views": 3006,
    "likes": 8,
    "comments": 16
   },
@@ -550,7 +577,7 @@
    "title": "What If You Woke Up 1 Millimetre Tall Tomorrow? | KR's What if Explained",
    "published": "2026-11-06T12:45:21Z",
    "duration": 336,
-   "views": 68,
+   "views": 69,
    "likes": 2,
    "comments": 4
   },
