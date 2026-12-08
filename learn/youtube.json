@@ -1,16 +1,25 @@
 {
- "fetched": "2026-12-06T18:55+00:00",
+ "fetched": "2026-12-08T00:05+00:00",
  "channel": "kr's what if explained",
- "subscribers": 18,
+ "subscribers": 20,
  "analytics": "HTTP 403: needs the yt-analytics.readonly permission (re-run scripts/youtube_auth.py)",
  "ctr": null,
  "videos": [
+  {
+   "id": "EOZFmQjA3ts",
+   "title": "What If AI Took Every IT Job in India? (It's Already Started)",
+   "published": "2026-12-07T14:32:19Z",
+   "duration": 327,
+   "views": 3,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "WGNZ_pWGVgg",
    "title": "Mumbai was 7 islands\u2026 and the sea wants them back \ud83c\udf0a #shorts",
    "published": "2026-12-06T14:00:15Z",
    "duration": 55,
-   "views": 8,
+   "views": 17,
    "likes": 1,
    "comments": 0
   },
@@ -19,7 +28,7 @@
    "title": "Mumbai could be underwater by 2050? \ud83c\udf0a #shorts",
    "published": "2026-12-06T07:00:03Z",
    "duration": 60,
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "comments": 0
   },
@@ -28,8 +37,8 @@
    "title": "What If Mumbai Went Underwater?",
    "published": "2026-12-05T13:44:23Z",
    "duration": 223,
-   "views": 95,
-   "likes": 4,
+   "views": 217,
+   "likes": 5,
    "comments": 1
   },
   {
@@ -298,8 +307,8 @@
    "title": "What If India's Population Started Shrinking?",
    "published": "2026-11-15T12:37:18Z",
    "duration": 285,
-   "views": 2822,
-   "likes": 7,
+   "views": 2956,
+   "likes": 8,
    "comments": 16
   },
   {
@@ -379,7 +388,7 @@
    "title": "What If the Sun Vanished for 8 Minutes?",
    "published": "2026-11-11T03:54:38Z",
    "duration": 346,
-   "views": 9,
+   "views": 10,
    "likes": 0,
    "comments": 1
   },
@@ -397,7 +406,7 @@
    "title": "Mumbai's Noon Sun Hidden for 80 Days? #shorts",
    "published": "2026-11-10T15:40:35Z",
    "duration": 49,
-   "views": 667,
+   "views": 668,
    "likes": 5,
    "comments": 1
   },
@@ -523,7 +532,7 @@
    "title": "At 1 mm Tall, a Raindrop Is a Falling Boulder #shorts",
    "published": "2026-11-06T12:52:48Z",
    "duration": 39,
-   "views": 1266,
+   "views": 1268,
    "likes": 18,
    "comments": 0
   },
