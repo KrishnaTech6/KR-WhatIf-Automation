@@ -43,9 +43,9 @@ RESERVE = 0.15            # budget kept for redos
 def settings():
     s = json.load(open(os.path.join(ctx.REPO, "settings.json"))).get("awaaz", {})
     return {"voice_id": s.get("voice_id", "AIA-RZNJ-7A6J-7CSH"), "model": s.get("model", "v2"),
-            "language": s.get("language", "en-IN"), "speed": s.get("speed", {"main": 0.82, "short": 0.9, "reel": 0.86}),
+            "language": s.get("language", "en-IN"), "speed": s.get("speed", {"main": 1.0, "short": 1.0, "reel": 1.0}),
             "wpm": s.get("wpm", {"main": [120, 165, 185], "short": [130, 175, 198], "reel": [125, 170, 192]}),
-            "gap": s.get("gap", {"main": [0.32, 0.5], "short": [0.18, 0.3], "reel": [0.22, 0.4]}),
+            "gap": s.get("gap", {"main": [0.38, 0.6], "short": [0.22, 0.35], "reel": [0.28, 0.45]}),
             "beat_gap": s.get("beat_gap", {"main": 0.9, "short": 0.35, "reel": 0.45}),
             "hard_cut": s.get("hard_cut", 2.4)}
 
@@ -355,13 +355,11 @@ def qa(jobs):
         flags = 0
         for r in rows:
             f = []
-            if r["words"] >= 5 and r["wpm"] / 1.08 > hi + 12:
-                f.append(f"too fast to stretch {r['wpm']} wpm: split the sentence or add (breath), regenerate")
-            elif r["words"] >= 5 and r["wpm"] > hi:
-                f.append(f"rushed {r['wpm']} wpm (max {hi})")
-            elif r["words"] >= 5 and r["wpm"] < lo:
-                f.append(f"dragging {r['wpm']} wpm (min {lo})")
+            if r["words"] >= 5 and r["wpm"] > hi and not r["pause_after"]:
+                f.append(f"fast line {r['wpm']} wpm: more room after it")      # info; the build lengthens the gap
             want = gq if r["ends"].endswith(("?", "...")) else gmin
+            if r["words"] >= 5 and r["wpm"] > hi:
+                want += 0.15                                   # a fast line needs a longer breath after it
             if r["gap"] is not None and r["gap"] < want and not r["pause_after"]:
                 f.append(f"no breathing room ({r['gap']:.2f} s gap, want {want})")
             if r["pitch_range"] and r["words"] >= 5 and (r["pitch_range"] < 0.6 * med or r["pitch_range"] < 2.5):
@@ -376,22 +374,12 @@ def qa(jobs):
               f"target {target} wpm)")
         for r in rows:
             if r["flags"]:
-                fix = "auto-fix" if all(x.startswith(("rushed", "no breathing", "dragging")) for x in r["flags"]) else "REGENERATE"
+                fix = "auto-fix" if all(x.startswith(("fast line", "no breathing")) for x in r["flags"]) else "REGENERATE"
                 print(f"  {r['chunk']:2d}.{r['sent']}  {fix:10s} {'; '.join(r['flags'])}  | {r['text'][:60]}")
     return True
 
 
 # ------------------------------------------------------------------ fixing + building
-def _stretch(seg, factor):
-    """Slow a stretch of speech down by `factor` (>1 = longer) without changing pitch (rubberband)."""
-    p_in, p_out = "/tmp/_st_in.wav", "/tmp/_st_out.wav"
-    sf.write(p_in, seg, SR)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", p_in, "-af", f"rubberband=tempo={1 / factor:.4f}:formant=preserved",
-                    p_out], check=True)
-    y, _ = sf.read(p_out, dtype="float32")
-    return y
-
-
 def _quiet_cut(x, a, b):
     """The quietest 10 ms point between a and b seconds (where silence can be added or removed cleanly)."""
     e = envelope(x)
@@ -440,20 +428,15 @@ def _xfade_join(a, b, f=int(0.02 * SR)):
 def build_chunk(job, c, rows, cfg):
     """One chunk, edited as ONE continuous take (Krishna, 13 Dec 2026: cutting sentences apart and gluing them with
     fixed digital silence sounded mechanical). Breaths, word tails and the room stay; only gaps that are too short or
-    planned get room tone added at their quietest point, and an over-long accidental gap is shortened there. If the
-    whole chunk runs fast it is slowed once, evenly (max 8%), so the tempo stays consistent sentence to sentence."""
+    planned get room tone added at their quietest point, and an over-long accidental gap is shortened there. The
+    voice's own speed is never changed (Krishna, 13 Dec 2026: slowing it, at generation or afterwards, sounds
+    unnatural); breathing room comes only from pauses."""
     x = load(_chunk_path(job, c["idx"]))
     lo, target, hi = cfg["wpm"][job]
     gmin, gq = cfg["gap"][job]
     R = [r for r in rows if r["chunk"] == c["idx"]]
     fixes, pauses = [], []
-    rates = [r["wpm"] for r in R if r["words"] >= 5]
-    med = float(np.median(rates)) if rates else 0
-    f = 1.0
-    if med > hi:
-        f = min(1.08, med / target)
-        x = _stretch(x, f)
-        fixes.append(f"{c['idx']} whole chunk slowed {(f - 1) * 100:.0f}% evenly ({med:.0f} -> {med / f:.0f} wpm)")
+    f = 1.0                                              # the voice's speed is never changed (Krishna, 13 Dec 2026)
     edits = []                                           # (cut point s, change s, planned pause or None)
     rnd = np.random.default_rng(c["idx"])
     for k, r in enumerate(R[:-1]):
@@ -465,6 +448,8 @@ def build_chunk(job, c, rows, cfg):
             want = d
         else:
             base = gq if r["ends"].endswith(("?", "...")) else gmin
+            if r["words"] >= 5 and r["wpm"] > hi:
+                base += 0.15                                   # a fast line gets a longer breath after it
             want = max(natural, base * rnd.uniform(0.95, 1.2))   # never a metronome: a little natural variation
             if natural > 1.1:
                 want = 0.8 + rnd.uniform(0, 0.2)          # an accidental long hole
@@ -548,7 +533,7 @@ def build(jobs):
         rows = Q["rows"]
         heard = sum(r["words"] - len(r["missing"]) for r in rows)
         total_w = sum(r["words"] for r in rows)
-        left = [r for r in rows if any(not f.startswith(("rushed", "no breathing", "dragging")) for f in r.get("flags", []))]
+        left = [r for r in rows if any(not f.startswith(("fast line", "no breathing")) for f in r.get("flags", []))]
         rep[job] = {"overall": round(100 * heard / max(1, total_w), 1), "engine": "aiawaaz",
                     "beats": [{"n": r["chunk"], "start": 0.0, "name": r["beat"],
                                "issues": [{"heard": "", "text": r["text"], "why": "; ".join(r["flags"])}]} for r in left]}

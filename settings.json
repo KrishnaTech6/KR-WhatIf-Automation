@@ -49,9 +49,9 @@
   "model": "v2",
   "language": "en-IN",
   "speed": {
-   "main": 0.82,
-   "short": 0.9,
-   "reel": 0.86
+   "main": 1.0,
+   "short": 1.0,
+   "reel": 1.0
   },
   "wpm": {
    "main": [
@@ -72,16 +72,16 @@
   },
   "gap": {
    "main": [
-    0.32,
-    0.5
+    0.38,
+    0.6
    ],
    "short": [
-    0.18,
-    0.3
+    0.22,
+    0.35
    ],
    "reel": [
-    0.22,
-    0.4
+    0.28,
+    0.45
    ]
   },
   "beat_gap": {
@@ -91,7 +91,7 @@
   },
   "hard_cut": 2.4
  },
- "_awaaz": "AI Awaaz voiceover (Krishna, 13 Dec 2026). Speed test 13 Dec: speed 0.80/0.85/0.92 gave ~188/185/209 wpm inside sentences (the old takes ran 190-225); speed mostly lengthens pauses, so tools/krwi/awaaz.py slows a fast chunk once, evenly (max 8%, pitch kept), keeps each take continuous and adds room tone where a gap is too short (13 Dec 2026: per-sentence cutting and fixed digital silence sounded mechanical). wpm = [min, target, max] inside a sentence; gap = [after . , after ? or ...] in seconds; beat_gap between beats; hard_cut = silence before the HARD_CUT_BEFORE beat. Long pauses are set in post, never asked of the voice.",
+ "_awaaz": "AI Awaaz voiceover (Krishna, 13 Dec 2026). The voice's own speed is never changed: speed 1.0 at generation and no slowing afterwards (Krishna: slowing it sounds unnatural; AI Awaaz's delivery is good as it is). Breathing room and impact come only from pauses: tools/krwi/awaaz.py keeps each take continuous, adds the take's own room tone where a gap is too short (longer after a fast line), and sets every planned pause exactly. wpm = [min, target, max] inside a sentence, used only to spot lines that need more room after them; gap = [after . , after ? or ...] in seconds; beat_gap between beats; hard_cut = silence before the HARD_CUT_BEFORE beat.",
  "footage_share": 0.6,
  "_footage_share": "Krishna, 13 Dec 2026: ~60% real footage, ~40% animation in main videos"
 }

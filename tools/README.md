@@ -22,7 +22,7 @@ python3 tools/wi.py <slug> check [part]      # every rule as code -> PASS / WARN
 python3 tools/wi.py <slug> voice plan --balance N   # AI Awaaz pre-flight (free): lint, chunks, cost vs balance
 python3 tools/wi.py <slug> voice fetch main 3 URL   # after generate_speech: download chunk 3 (+ character ledger)
 python3 tools/wi.py <slug> voice qa                 # every sentence: speed, gap, flat delivery, words not heard
-python3 tools/wi.py <slug> voice build              # auto-fix pacing + exact pauses -> audio/final/*.wav, pauses_*.json
+python3 tools/wi.py <slug> voice build              # breathing room + exact pauses (speed untouched) -> audio/final/*.wav
 python3 tools/wi.py <slug> broll get NAME URL PAGE CREDIT   # one real clip (direct file link) -> runs/<slug>/broll/
 python3 tools/wi.py <slug> broll list               # clips, where they are used, footage share of the main video
 python3 tools/wi.py voice measure FILE ...          # speed + pitch range of any audio (calibration)
@@ -39,18 +39,18 @@ characters), so a bad take costs one chunk. The flow, and what each step costs:
    title) -> `voice fetch JOB IDX URL`. Tags and breaks are not charged.
 3. `voice qa` measures each sentence against its words: speed inside the sentence (settings `wpm`), the gap after it
    (`gap`), pitch range vs the run's own median (flat), words the speech-to-text didn't hear.
-4. Fixes, cheapest first: `voice build` keeps each take ONE continuous recording (breaths, word tails and room stay;
-   cutting sentences apart sounded mechanical, Krishna 13 Dec 2026). A fast chunk is slowed once, evenly (max 8%,
-   rubberband, pitch kept); gaps that are too short get the take's own room tone at their quietest point, with a little
-   natural variation; planned pauses get their exact length; beat gaps and the 2.4 s hard silence are room tone too. Lines marked
-   REGENERATE (too fast to stretch, flat, words not heard) are regenerated alone: `generate_speech` with only that
-   sentence -> `voice fetch JOB IDX.S URL --chars N` splices it in -> `voice qa` + `voice build` again. Max 2 tries
-   per line; a recurring wrong word goes to `add_pronunciation`.
+4. Fixes, cheapest first. The voice's speed is never changed (Krishna, 13 Dec 2026: slowing it sounded unnatural;
+   speed stays 1.0). `voice build` keeps each take ONE continuous recording (breaths, word tails and room stay), adds
+   the take's own room tone where a gap is too short (a bit longer after a fast line, with natural variation), sets
+   every planned pause to its exact length, and puts room tone in the beat gaps and the 2.4 s hard silence. Lines
+   marked REGENERATE (flat, words not heard) are regenerated alone: `generate_speech` with only that sentence ->
+   `voice fetch JOB IDX.S URL --chars N` splices it in -> `voice qa` + `voice build` again. Max 2 tries per line; a
+   recurring wrong word goes to `add_pronunciation`.
 5. `audio/final/{main,short,reel}.wav` + `audio/pauses_*.json` (the mix swells the music there) + `audio/report.json`
    (read by `check audio`). Then `anchors all` as before. Don't run `trim` on AI Awaaz audio (it would move the pauses).
 
-Speed test (13 Dec 2026): speed 0.80 / 0.85 / 0.92 -> ~188 / 185 / 209 wpm inside sentences; the old takes ran
-190-225. Speed mostly lengthens pauses, so the build's even slow-down does the rest; a line still too fast is regenerated.
+Speed test (13 Dec 2026): 0.80 / 0.85 / 0.92 -> ~188 / 185 / 209 wpm inside sentences, but any slowing sounded
+unnatural to Krishna, so speed stays 1.0 and only pauses are added.
 
 ## Real footage (`krwi/broll.py`)
 
