@@ -1,4 +1,4 @@
-# YouTube learnings (auto-generated 2026-12-13 15:25 UTC)
+# YouTube learnings (auto-generated 2026-12-13 15:40 UTC)
 
 Channel: kr's what if explained · 22 subscribers · 23 main videos · 49 Shorts. Made by `scripts/youtube_learn.py` (learn-youtube workflow); don't edit by hand.
 
@@ -20,7 +20,7 @@ Channel: kr's what if explained · 22 subscribers · 23 main videos · 49 Shorts
 | 2026-11-21 | What If You Ate Only Maggi for 30 Days? | 28 | 1.3 | - | - | - | - |
 | 2026-11-19 | What If You Stopped Paying Your EMI? | 8 | 0.3 | - | - | - | - |
 | 2026-11-17 | What If You Didn't Use Your Phone for 30 Days? | 4 | 0.2 | - | - | - | - |
-| 2026-11-15 | What If India's Population Started Shrinking? | 3644 | 130.1 | - | - | - | - |
+| 2026-11-15 | What If India's Population Started Shrinking? | 3647 | 130.2 | - | - | - | - |
 | 2026-11-14 | What If UPI Stopped Working for One Week? | 7 | 0.2 | - | - | - | - |
 | 2026-11-12 | What If You Woke Up 300 Million Years Ago? | 8 | 0.3 | - | - | - | - |
 | 2026-11-11 | What If the Sun Vanished for 8 Minutes? | 10 | 0.3 | - | - | - | - |
