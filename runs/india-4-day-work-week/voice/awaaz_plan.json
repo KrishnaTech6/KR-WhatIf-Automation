@@ -1,0 +1,270 @@
+{
+ "voice_id": "AIA-RZNJ-7A6J-7CSH",
+ "model": "v2",
+ "language": "en-IN",
+ "jobs": {
+  "main": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "india-4-day-work-week main 01 Hook",
+     "chars": 168,
+     "text": "Friday is cancelled. Forever. India just got a four-day work week. Same salary. Three-day weekends, every week. <break time=\"0.8s\"/> Somebody pays for it. Your boss... your city... or you.",
+     "sents": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "india-4-day-work-week main 02 Week one - the long weekend",
+     "chars": 328,
+     "text": "Week one. Friday morning. No alarm. You wake up at ten, and the house feels like a holiday. By Thursday night, the highways out of Mumbai and Delhi are jammed. Add it up, and one Friday becomes fifty-two extra days off a year. <break time=\"1.0s\"/> Then Monday comes. And your manager asks the only question that matters. Who is doing Friday's work?",
+     "sents": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "idx": 3,
+     "title": "india-4-day-work-week main 03 Week two - the meeting",
+     "chars": 513,
+     "text": "Week two. And here's the strange part. Microsoft Japan once tried this. It shut every office, every Friday, for a whole month. Same pay. Shorter meetings. Fewer people in each one. Sales per employee... went up nearly forty percent. <break time=\"0.8s\"/> Because a lot of your week isn't work. It's the meeting... about the meeting. But some of India's biggest bosses want the opposite. Seventy hours a week. One even said ninety. So who's right? <break time=\"0.35s\"/> The answer is hiding in a law India has already passed... that almost nobody has read.",
+     "sents": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "idx": 4,
+     "title": "india-4-day-work-week main 04 Month six - the test",
+     "chars": 587,
+     "text": "Month six. Now it isn't one company. It's sixty-one. That's how many British companies tried exactly this, with full pay. At the end... fifty-six of them said they'd keep it. Belgium went further. Workers there won the right to ask for a full week... squeezed into four days. Sick days crashed. Fewer people quit. And the money coming in barely moved. People weren't working less. They were wasting less. <break time=\"1.0s\"/> If you've ever sat through a meeting that should have been a message... a like helps this reach your boss. And tell me in the comments. What would you do with your Friday? One word.",
+     "sents": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+     ]
+    },
+    {
+     "idx": 5,
+     "title": "india-4-day-work-week main 05 Year one - the stall outside",
+     "chars": 431,
+     "text": "Year one. And here's who nobody asked. About nine out of ten Indian workers are in informal jobs. No office. No H R... and nobody to give them a Friday. Think of the food stall outside your office. Every lunchtime, a queue. Now your office is shut on Fridays. <break time=\"1.0s\"/> His Friday... is empty. The nurse, the train driver, the delivery rider. Someone works your Friday... so you can rest. Your long weekend is built on somebody's long week.",
+     "sents": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+     ]
+    },
+    {
+     "idx": 6,
+     "title": "india-4-day-work-week main 06 The twist - twelve hours",
+     "chars": 868,
+     "text": "Now the part nobody tells you. This isn't really a what if. <break time=\"1.0s\"/> India's new labour codes, in force since late twenty twenty-five, already allow a four-day week. But read the small print. <break time=\"0.8s\"/> Four days... of up to twelve hours each, breaks included. The same forty-eight-hour weekly limit. Just squeezed into fewer days. I ran the numbers for Bengaluru. A ten-kilometre ride home in the evening... about forty-five minutes. Twelve hours at work, the ride both ways... about thirteen and a half hours out of the house. [softly] Ten and a half left, for sleep, food... and everyone you love. <break time=\"1.0s\"/> You didn't get a day off. You just moved it. One country did it the other way. Iceland didn't squeeze the hours. It cut them. Down to about thirty-five hours a week, same pay. The work still got done. Today, almost nine in ten workers there have shorter hours... or the right to ask for them.",
+     "sents": [
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93
+     ]
+    },
+    {
+     "idx": 7,
+     "title": "india-4-day-work-week main 07 Friday again",
+     "chars": 322,
+     "text": "Remember that Friday morning? No alarm. The quiet house. So be honest. Four twelve-hour days for a three-day weekend... yes or no? Tell me below. There's a new What If every couple of days. Subscribe, so the next one finds you. Next time: what if everyone could see your salary? <break time=\"0.35s\"/> But that story... is for the next What If.",
+     "sents": [
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105
+     ]
+    }
+   ]
+  },
+  "short": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "india-4-day-work-week short 01 Hook",
+     "chars": 178,
+     "text": "You work four days, not five. Sales per worker jump nearly forty percent. That really happened. Microsoft Japan shut every office, every Friday, for a whole month. Same full pay.",
+     "sents": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "india-4-day-work-week short 02 The trick",
+     "chars": 189,
+     "text": "So how? <break time=\"0.35s\"/> The meetings. Shorter. Fewer people in each one. Quick chats, instead of long emails. Because a big part of your week isn't work. It's waiting... for the meeting about the meeting.",
+     "sents": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "idx": 3,
+     "title": "india-4-day-work-week short 03 The turn",
+     "chars": 157,
+     "text": "Now picture India. Some bosses here want seventy hours a week. And India's new labour law already allows a four-day week... with a catch almost nobody reads. <break time=\"0.8s\"/>",
+     "sents": [
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "idx": 4,
+     "title": "india-4-day-work-week short 04 Loop",
+     "chars": 130,
+     "text": "The whole story, week by week, is on the channel. Because sometimes, the fastest way to do more... is to work four days, not five.",
+     "sents": [
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  "reel": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "india-4-day-work-week reel 01 Hook",
+     "chars": 62,
+     "text": "Nine in ten Indian workers... would never get your Friday off.",
+     "sents": [
+      0,
+      1
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "india-4-day-work-week reel 02 The stall",
+     "chars": 438,
+     "text": "Picture the food stall outside your office. Every lunchtime, a queue. Now India moves to a four-day work week, and your office shuts on Fridays. <break time=\"1.0s\"/> His Friday... is empty. The nurse. The train driver. The delivery rider. Most of India works informal jobs, with nobody to give them a Friday. Someone works your Friday... so you can rest. <break time=\"1.0s\"/> Your long weekend... is built on somebody's long week. Full story on YouTube: K R's What If Explained.",
+     "sents": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  }
+ },
+ "chars": 4371,
+ "with_reserve": 5026
+}
