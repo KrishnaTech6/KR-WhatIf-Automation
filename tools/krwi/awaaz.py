@@ -40,6 +40,54 @@ GEN_MAX = 5000            # AI Awaaz hard limit per audio
 RESERVE = 0.15            # budget kept for redos
 
 
+_ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+_TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def _num_words(n):
+    """Integer -> spoken words (to the millions), the way the voice scripts spell numbers."""
+    if n < 20:
+        return [_ONES[n]]
+    if n < 100:
+        return [_TENS[n // 10]] + ([_ONES[n % 10]] if n % 10 else [])
+    if n < 1000:
+        return [_ONES[n // 100], "hundred"] + (_num_words(n % 100) if n % 100 else [])
+    if 2000 <= n < 2100 and n % 100:                       # years: 2025 -> twenty twenty-five
+        return ["twenty"] + _num_words(n % 100)
+    if n < 1_000_000:
+        return _num_words(n // 1000) + ["thousand"] + (_num_words(n % 1000) if n % 1000 else [])
+    return _num_words(n // 1_000_000) + ["million"] + (_num_words(n % 1_000_000) if n % 1_000_000 else [])
+
+
+def _heard_set(words):
+    """What the speech-to-text heard, normalised so spelling differences are not counted as missing words:
+    digits ('40%', '2025', '10km') -> spoken words, British/US spellings, split compounds ('lunch time')
+    and letters ('HR' for 'H R')."""
+    from .script import norm
+    toks = []
+    for _, w in words:
+        m = re.fullmatch(r"(\d+)(%|km)?", re.sub(r"[^0-9a-z%]", "", w.lower()))
+        if m:
+            toks += _num_words(int(m.group(1))) + ({"%": ["percent"], "km": ["kilometre"]}.get(m.group(2), []))
+        else:
+            toks.append(norm(w))
+    heard = set(toks)
+    heard |= {a + b for a, b in zip(toks, toks[1:])}
+    heard |= {t.replace("or", "our") for t in toks} | {c for t in toks if len(t) <= 3 for c in t}
+    return heard
+
+
+def _is_heard(w, heard):
+    """A script word counts as heard if it, or every hyphen part of it, was heard."""
+    from .script import norm
+    n = norm(w)
+    if not n or n in heard:
+        return True
+    parts = [norm(x) for x in re.split(r"[-\u2013]", w) if norm(x)]
+    return len(parts) > 1 and all(x in heard for x in parts)
+
+
+
 def settings():
     s = json.load(open(os.path.join(ctx.REPO, "settings.json"))).get("awaaz", {})
     return {"voice_id": s.get("voice_id", "AIA-RZNJ-7A6J-7CSH"), "model": s.get("model", "v2"),
@@ -333,7 +381,7 @@ def qa(jobs):
             fl = noise_floor(x)
             sw = [(si, w) for si in c["sents"] for w in sents[si]["words"]]
             times, _ = _match([norm(w) for _, w in sw], words, 0.35)
-            heard = {norm(w) for _, w in words}
+            heard = _heard_set(words)
             for k, si in enumerate(c["sents"]):
                 idx = [n for n, (s, _) in enumerate(sw) if s == si]
                 t0 = times[idx[0]]
@@ -344,7 +392,7 @@ def qa(jobs):
                 wpm = n / dur * 60
                 gap = (nxt - b) if idx[-1] + 1 < len(times) else None
                 rng, mov = pitch_stats(x, a, b)
-                missing = [w for _, w in (sw[i] for i in idx) if norm(w) and norm(w) not in heard]
+                missing = [w for _, w in (sw[i] for i in idx) if not _is_heard(w, heard)]
                 rows.append({"chunk": c["idx"], "sent": k, "si": si, "beat": c["beat_name"], "text": " ".join(sents[si]["words"]),
                              "a": round(a, 3), "b": round(b, 3), "next": round(nxt, 3), "words": n, "wpm": round(wpm),
                              "gap": None if gap is None else round(gap, 2), "pitch_range": rng and round(rng, 1),
