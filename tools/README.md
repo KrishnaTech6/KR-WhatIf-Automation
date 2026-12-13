@@ -104,7 +104,7 @@ name used by only one beat is an alias (`fire`, `night`). `wi.py <slug> timeline
 | Shot | Use it for |
 | --- | --- |
 | `card(value, name)` | chapter card ("DAY 10", "The flood") |
-| `logo_sting()`, `end_screen()` | brand moments (right after the hook; the end) |
+| `end_screen()` | the end card. The opening has no logo sting (Krishna, 13 Dec 2026: biggest drops at 0:07-0:17, where it sat); the compositor shows a small corner logo through the first chapter (`run.json` `"logo_bug": false` turns it off). `logo_sting()` only on request |
 | `counter(v0, v1, fmt, until=, label=)` | an animated big number |
 | `statement(line, sub=)` | one big line |
 | `pills([(label, time, color)], title=)` | a list popping in word by word |
@@ -123,7 +123,7 @@ Every factory returns `fn(c, t, t0)`; times are absolute seconds; `bg=` takes an
 
 `STYLE` (from `video/run.json`) switches the library's backgrounds, `big_text`, pills/pops, stamps, glow strength,
 chapter cards and the frame finish; collage also renders as 12 fps stop-motion with a small per-drawing jitter (held
-frames are reused, so it costs about the same as atlas). KR, the logo sting and the end card never change. Topic art
+frames are reused, so it costs about the same as atlas). KR, the logo and the end card never change. Topic art
 is drawn in the style with its helpers (all exported by `krwi.lib`): collage `cutout(c, lambda k: ...)`,
 `paper_circle`, `halftone`, `tape`, `torn_strip`, `type_text`, `index_card`, `marker_circle`, `marker_line`,
 `red_string`, `pin`, `jit(key, t)`; cinematic `cinematic_bg`, `bloom`, `light_stream`, `shock_ring`, `countdown`,

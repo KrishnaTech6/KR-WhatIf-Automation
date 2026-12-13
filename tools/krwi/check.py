@@ -125,7 +125,7 @@ def _retention(R, bt, beats):
     R.ok(meta is None, "no setup talk", "nothing in the first 60 s talks about the video instead of the story" if meta is None
          else f"{meta.group(0)!r} in the first 60 s: cut it or move it after minute one", "WARN")
     ch_t = [t for _, tok, t in words if norm(tok) == "explained"]
-    R.ok(not ch_t or ch_t[0] > 60, "channel line", "channel name not spoken in minute one (the logo sting is silent)"
+    R.ok(not ch_t or ch_t[0] > 60, "channel line", "channel name not spoken in minute one"
          if not ch_t or ch_t[0] > 60 else f"channel name spoken at {ch_t[0]:.0f} s: drop it from minute one", "WARN")
     ch = next((n for n, (i, tok, t) in enumerate(words) if norm(tok) == "explained"), None)
     sents = re.split(r"(?<=[.?!])\s+", " ".join(tok for _, tok, t in words if 10.0 <= t <= 60.0))
@@ -232,7 +232,7 @@ def script(R):
          " (outside every length band +-10%)"), "WARN")
     hook = beats[0]
     hs = _est_seconds(hook["lines"], 150)
-    R.line("PASS" if hs <= 15.0 else "WARN" if hs <= 17.0 else "FAIL", "hook length", f"~{hs:.1f} s estimated (max 15 s, then the logo sting)")
+    R.line("PASS" if hs <= 15.0 else "WARN" if hs <= 17.0 else "FAIL", "hook length", f"~{hs:.1f} s estimated (max 15 s, then straight into the story)")
     first = _first_sentence(hook["lines"])
     R.ok(len(first) <= 8, "hook line 1", f"{len(first)} words: {' '.join(first)[:70]!r} (under 3 s)", "WARN")
     for h in ("KEY_BEATS", "HARD_CUT_BEFORE"):
@@ -321,17 +321,10 @@ def shots(R):
     probs = cc(L)
     R.ok(not probs, "shot list", f"{len(L)} shots, order and transitions OK" if not probs else probs[0])
     R.ok(L[0][0] == 0, "cold open", "first shot at 0.0 s (frame 0 = the hook's consequence)")
-    hook_end = E(BEAT_KEYS[0])
     logo = [st for st, fn, tr in L if getattr(fn, "kind", None) == "logo" or "logo" in getattr(fn, "__name__", "")]
-    if not logo:
-        R.line("FAIL", "logo sting", "no logo sting shot")
-    else:
-        right_after = abs(logo[0] - hook_end) <= 0.8
-        R.line("FAIL" if not right_after or logo[0] > 17.5 else "WARN" if logo[0] > 16.0 else "PASS", "logo sting",
-               f"at {logo[0]:.1f} s, hook ends {hook_end:.1f} s (right after the hook, by 0:16)")
-        li = next(i for i, (s, fn, tr) in enumerate(L) if s == logo[0])
-        dur = (L[li + 1][0] if li + 1 < len(L) else TOTAL) - logo[0]
-        R.ok(dur <= 2.6, "sting length", f"{dur:.1f} s on screen (2 s max, then the setup)", "WARN")
+    early = [x for x in logo if x <= 60.0]
+    R.ok(not early, "no logo sting", "no logo sting in minute one (the corner logo carries the brand)" if not early else
+         f"logo sting at {early[0]:.1f} s: remove it (the biggest drops were at 0:07-0:17, where the sting sat)")
     early = [getattr(fn, "__name__", "") for s, fn, tr in L if s <= 60.0]
     eff = [n for n in early if "papers" in n or "counter" in n]
     if eff:

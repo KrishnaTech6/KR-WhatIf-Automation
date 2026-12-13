@@ -1,7 +1,8 @@
 """Shot list for this video. Engine: tools/krwi (python3 tools/wi.py <slug> sheets | preview | render).
 
 Rules (pipeline A4): new shot every 2-4 s, something changes at least every 3 s, every number as a comparison,
-minimal text, cold open = the hook's consequence on frame 0, logo sting right after the hook.
+minimal text, cold open = the hook's consequence on frame 0, NO logo sting in the opening (Krishna, 13 Dec 2026:
+the biggest drops sat at 0:07-0:17, where the sting was); the engine shows a small corner logo through the first chapter.
 Library shots (krwi.lib): card, logo_sting, end_screen, counter, statement, pills, bars, india_pin, india_states,
 split, kr_react, papers, comment_prompt, tease, layer + stamp_at / pop_at overlays, zoom.
 Write new code only for hero shots and topic drawings (put reusable topic drawings in art.py).
@@ -26,7 +27,6 @@ def s_cold_open(c, t, t0):
 def SHOTS():
     return [
         (0.0, s_cold_open, "cut"),
-        (E("hook") + 0.1, logo_sting(), "flash"),
         # (B("minute_one") - 0.6, card("MINUTE 1", "The air"), "iris"),
         # (at("minute_one", "today", -0.3), counter(0, 35, "{:.0f}%", until=at("minute_one", "percent")), "fade"),
         (E(LAST_BEAT) + 0.3, end_screen(), "fade"),

@@ -5,7 +5,7 @@ Everything here is reused as-is in every video. Never redraw it per video.
 | File | What it is |
 |---|---|
 | `kr.py` | KR, the cartoon host: `draw_kr(c, x, y, s, expr, t, look, flip)`. Expressions: neutral, curious, shocked, thinking, happy, worried, pointing. New poses are built from these parts and added here. |
-| `logo.py` | Logo and logo sting (`draw_logo`, p = 0→1 over ~2.5 s after the hook), chapter card, end card. Only the background behind the logo may change. |
+| `logo.py` | Logo and logo sting (`draw_logo`; since 13 Dec 2026 the opening has no sting: the compositor draws the finished logo small in the corner through the first chapter), chapter card, end card. Only the background behind the logo may change. |
 | `primitives.py` | Palette, fonts, easing, night sky, glow, pills, vignette and film grain. |
 | `render_reference.py` | Renders `reference/*.png`; `--check` fails if the code drifted from them (> 2% mean difference). |
 | `reference/` | The approved look: `kr_sheet.png`, `logo.png`, `logo_sting.png`, `chapter_card.png`, `end_card.png`. |

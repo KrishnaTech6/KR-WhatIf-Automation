@@ -49,7 +49,7 @@ warns if it is missing.
 
 ## Never changes (brand)
 
-KR's design (in collage he becomes a paper cut-out of the same KR, `kr_cutout`), the logo sting and end card (always
+KR's design (in collage he becomes a paper cut-out of the same KR, `kr_cutout`), the logo (end card, and the small corner logo in the first chapter; no sting in the opening since 13 Dec 2026) and end card (always
 Night Atlas, smooth, not stop-motion), the background-music family and the thumbnail look (`brand/thumbnail_rules.md`).
 
 ## What each style must have (signature moments)
