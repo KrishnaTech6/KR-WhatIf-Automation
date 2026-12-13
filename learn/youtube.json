@@ -1,8 +1,8 @@
 {
- "fetched": "2026-12-13T15:40+00:00",
+ "fetched": "2026-12-13T15:41+00:00",
  "channel": "kr's what if explained",
  "subscribers": 22,
- "analytics": "HTTP 403: needs the yt-analytics.readonly permission (re-run scripts/youtube_auth.py)",
+ "analytics": "HTTP 403: needs the yt-analytics.readonly permission (re-run scripts/youtube_auth.py). Google says: Request had insufficient authentication scopes.",
  "ctr": null,
  "videos": [
   {
@@ -361,7 +361,7 @@
    "title": "What If India's Population Started Shrinking?",
    "published": "2026-11-15T12:37:18Z",
    "duration": 285,
-   "views": 3647,
+   "views": 3665,
    "likes": 9,
    "comments": 20
   },
