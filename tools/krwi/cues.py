@@ -1,7 +1,7 @@
 """Music, SFX and ambience for the main video, built from the shot list + the voice script's beat moods.
 
 Automatic (no per-video code needed):
-  - a soft whoosh on every non-cut transition, riser -> impact into every chapter card
+  - minimal SFX: a soft impact into each chapter card, logo/end hits, a whoosh only on zoom/iris transitions
   - logo hit, end-card hit, hard silence before the HARD_CUT_BEFORE beat (no riser into that card)
   - a score in the channel family, chosen per beat from its [Beat | mood] tag (see score())
 Per video, video/cues.py may add (all optional):
@@ -25,20 +25,22 @@ def bed(amb, kind, a, b, g):
 
 
 def auto_fx(L, fx):
+    """Minimal SFX (Krishna, 13 Dec 2026): sound only where it lifts a moment. Logo and end hits, a soft low impact
+    into each chapter card (no riser), a riser only into the biggest escalation's card when it isn't the hard-silence
+    one, and a whoosh only on the rare zoom/iris transition. Fades and cuts stay silent."""
     hc_start = B(HARD_CUT) if HARD_CUT else None
     for i, (st, fn, tr) in enumerate(L):
         kind = getattr(fn, "kind", None)
         if kind == "card":
             if hc_start is not None and hc_start - 1.0 <= st <= hc_start + 0.2:
-                continue                                   # hard silence instead of a riser before the big escalation
-            fx.add(st - 1.6, X.riser(1.6, int(st)), 0.35)
-            fx.add(st, X.impact(int(st), 0.6), 0.45)
+                continue                                   # hard silence before the big escalation
+            fx.add(st, X.impact(int(st), 0.45), 0.3)
         elif kind == "logo":
-            fx.add(st, X.impact(2, 1.0), 0.7)
+            fx.add(st, X.impact(2, 1.0), 0.6)
         elif kind == "end":
-            fx.add(st, X.impact(51, 1.0), 0.6)
-        elif tr != "cut" and i > 0:
-            fx.add(st - 0.15, X.whoosh(0.55, i), 0.35 if tr in ("whip", "zoom") else 0.22)
+            fx.add(st, X.impact(51, 1.0), 0.55)
+        elif tr in ("zoom", "iris") and i > 0:
+            fx.add(st - 0.15, X.whoosh(0.55, i), 0.2)
 
 
 def _span(i):
@@ -53,7 +55,7 @@ def score(mus, fx):
         mood = BEATS.moods[k]
         if i == 0:                                         # hook: ticking clock + warm pad + music-box motif
             for s in range(int(E(k))):
-                fx.add(s * 1.0, X.tick(), 0.25)
+                fx.add(s * 1.0, X.tick(), 0.16)
             Mu.pad(mus, 0, E(k), ["Dm", "Bb"], "pad_2_warm", 0.35, 4)
             Mu.motif(mus, 0.6, "music_box", 0.55)
             if E(k) > 8:

@@ -36,14 +36,22 @@ class Report:
         self.line("PASS" if cond else bad, name, msg)
 
 
+MARKS = r"\{\w+\}|\[\w+\]|\(breath\)|\(pause\s+[\d.]+(?:\s+\w+)?\)|\(beat\)"
+SLANG = {"chai", "bas", "yaar", "arre", "dosto", "bhai", "guys", "accha", "theek", "jugaad", "desi", "bro"}
+META = re.compile(r"\b(in this video|let's find out|let's dive|let's begin|before we (start|begin)|welcome( back)?|"
+                  r"i went through|i checked|i read|stick around|stay till the end|without further ado|subscribe)\b")
+LOOP = re.compile(r"\?|\b(but (that's|here's|this)|here's (the|what)|the real|what nobody|and that's (when|where)|"
+                  r"until|except|wait|which means|the strange part|the worst part)\b")
+
+
 def _spoken_words(lines):
-    return [w for l in lines for w in re.sub(r"\{\w+\}|\(pause\s+[\d.]+\)|\(beat\)", " ", l).split()]
+    return [w for l in lines for w in re.sub(MARKS, " ", l).split()]
 
 
 def _est_seconds(lines, wpm):
     words = len(_spoken_words(lines))
     beats = sum(l.count("(beat)") for l in lines)
-    pauses = sum(float(x) for l in lines for x in re.findall(r"\(pause\s+([\d.]+)\)", l))
+    pauses = sum(float(x) for l in lines for x in re.findall(r"\(pause\s+([\d.]+)(?:\s+\w+)?\)", l))
     return words * 60 / wpm + beats + pauses
 
 
@@ -111,25 +119,26 @@ def _retention(R, bt, beats):
     first = " ".join(_spoken_words(beats[0]["lines"][:1])).lower()
     R.ok(not first.startswith("what if"), "hook opener", "starts with the consequence, not the title as a question"
          if not first.startswith("what if") else "opens with 'What if...?': say it as something already happening", "WARN")
-    # story starts by 0:20 (logo sting short, channel line merged into the setup)
-    ch = next((n for n, (i, tok, t) in enumerate(words) if norm(tok) == "explained"), None)
-    if ch is None:
-        R.line("WARN", "story start", "no 'What If Explained' channel line found")
-    else:
-        bi = words[ch][0]
-        nxt = next((n for n in range(ch, len(words)) if words[n][1].endswith(("...", "?", ".", "!"))), None)
-        story = words[nxt + 1][2] if nxt is not None and nxt + 1 < len(words) else spans[bi][1]
-        R.ok(story <= 20.0, "story start", f"~{story:.1f} s (by 0:20: short sting, channel line merged into the setup)", "WARN")
-    # one effort beat in the first 60 s; "I ran the numbers" at most once
+    # first 60 s (Krishna, 13 Dec 2026: retention fell to ~60% in minute 1): no throat-clearing, curiosity loops open
     first60 = " ".join(tok for _, tok, t in words if t <= 60.0).lower()
-    m = EFFORT.search(re.sub(r"[^a-z' ]", " ", first60))
-    R.ok(m is not None, "effort beat", f"found {m.group(0)!r} in the first 60 s" if m else
-         "nothing in the first 60 s shows the work (sources checked, the number crunched)", "WARN")
+    meta = META.search(first60)
+    R.ok(meta is None, "no setup talk", "nothing in the first 60 s talks about the video instead of the story" if meta is None
+         else f"{meta.group(0)!r} in the first 60 s: cut it or move it after minute one", "WARN")
+    ch_t = [t for _, tok, t in words if norm(tok) == "explained"]
+    R.ok(not ch_t or ch_t[0] > 60, "channel line", "channel name not spoken in minute one (the logo sting is silent)"
+         if not ch_t or ch_t[0] > 60 else f"channel name spoken at {ch_t[0]:.0f} s: drop it from minute one", "WARN")
+    ch = next((n for n, (i, tok, t) in enumerate(words) if norm(tok) == "explained"), None)
+    sents = re.split(r"(?<=[.?!])\s+", " ".join(tok for _, tok, t in words if 10.0 <= t <= 60.0))
+    loops = sum(1 for x in sents if LOOP.search(x.lower()))
+    R.ok(loops >= 2, "open loops", f"{loops} curiosity lines between 0:10 and 1:00 (need 2+)", "WARN")
+    cta = [t for _, tok, t in words if norm(tok) == "subscribe"]
+    R.ok(not cta or min(cta) >= 0.35 * total, "cta place", "like/subscribe after the first third" if not cta or min(cta) >= 0.35 * total
+         else f"subscribe asked at {min(cta):.0f} s: not before the viewer got real value (after ~35%)", "WARN")
     alltext = " ".join(_spoken_words([l for b in beats for l in b["lines"]])).lower()
     n_ran = len(re.findall(r"i ran the numbers|i worked it out", alltext))
     R.ok(n_ran <= 1, "ran the numbers", f"'I ran the numbers' / 'I worked it out' x{n_ran} (max 1)", "WARN")
     # energy curve, from the beat after the channel line to the end
-    start = (words[ch][0] + 1) if ch is not None else 2
+    start = (words[ch][0] + 1) if ch is not None else 1
     segs = []                                            # (beat_index, t0, t1, high)
     for i in range(start, len(beats)):
         t = spans[i][0]
@@ -192,11 +201,27 @@ def script(R):
         txt = open(p).read()
         _, beats = read(job)
         spoken = [l for b in beats for l in b["lines"]]
-        digits = [l.strip() for l in spoken if re.search(r"\d", re.sub(r"\(pause\s+[\d.]+\)", "", l))]
+        digits = [l.strip() for l in spoken if re.search(r"\d", re.sub(MARKS, "", l))]
         R.ok(not digits, f"{job} digits", "numbers spelled out" if not digits else f"digits left: {digits[0][:60]!r}")
         R.ok('"""' not in txt and "'''" not in txt, f"{job} quotes", 'no """ in the script')
         bad = sorted({b["mood"] for b in beats} - MOODS)
         R.ok(not bad, f"{job} moods", "only the 9 moods" if not bad else f"unknown mood(s): {', '.join(bad)}", "WARN")
+        sl = sorted({w for w in re.findall(r"[a-z']+", " ".join(_spoken_words(spoken)).lower()) if w in SLANG})
+        R.ok(not sl, f"{job} language", "clean, no slang or regional filler" if not sl else f"slang/filler: {', '.join(sl)}")
+        tags = max((sum(len(re.findall(r"\[\w+\]", l)) for l in b["lines"]) for b in beats), default=0)
+        R.ok(tags <= 2, f"{job} emotion tags", f"max {tags} per beat (2 at most: tags on every line sound jumpy)", "WARN")
+        said = " ".join(_spoken_words(spoken)).lower()
+        if job == "full":
+            last = " ".join(_spoken_words(beats[-1]["lines"])).lower()
+            R.ok("subscribe" in said, "cta", "like/subscribe asked" if "subscribe" in said else
+                 "no like/subscribe line (one natural ask mid-video, one at the end)", "WARN")
+        else:
+            R.ok("subscribe" not in said and "like and" not in said, f"{job} cta", "no subscribe ask" if "subscribe" not in said
+                 else "asks to subscribe: a Short/Reel points to the full video instead")
+            end = " ".join(_spoken_words(beats[-1]["lines"][-2:])).lower()
+            R.ok(any(k in end for k in ("full", "youtube", "channel", "whole story", "rest of")), f"{job} pointer",
+                 "ends with a cue to the full video" if any(k in end for k in ("full", "youtube", "channel", "whole story", "rest of"))
+                 else "last lines don't point to the full video on YouTube", "WARN")
     # main video
     _, beats = read("full")
     lines = [l for b in beats for l in b["lines"]]
@@ -309,8 +334,8 @@ def shots(R):
         R.ok(dur <= 2.6, "sting length", f"{dur:.1f} s on screen (2 s max, then the setup)", "WARN")
     early = [getattr(fn, "__name__", "") for s, fn, tr in L if s <= 60.0]
     eff = [n for n in early if "papers" in n or "counter" in n]
-    R.ok(bool(eff), "effort shot", f"{eff[0]} in the first 60 s" if eff else
-         "no papers/counter shot in the first 60 s for the effort beat", "WARN")
+    if eff:
+        R.line("INFO", "proof shot", f"{eff[0]} in the first 60 s (sources go on screen, not in the voice)")
     cards = [st for st, fn, tr in L if getattr(fn, "kind", None) == "card" or getattr(fn, "__name__", "") == "f"]
     R.ok(len(cards) >= 3, "chapter cards", f"{len(cards)} (every chapter gets one)", "WARN")
     long = [(i, L[i + 1][0] - st) for i, (st, fn, tr) in enumerate(L[:-1]) if L[i + 1][0] - st > 8.0]
@@ -318,6 +343,30 @@ def shots(R):
          f"{len(long)} shot(s) over 8 s, e.g. #{long[0][0]} {getattr(L[long[0][0]][1], '__name__', '')} {long[0][1]:.1f} s "
          "(needs a change inside at least every 3 s)", "WARN")
     R.ok(L[-1][0] >= TOTAL - 1.0, "end card", f"last shot at {L[-1][0]:.1f} s, voice ends {TOTAL:.1f} s", "WARN")
+    # Krishna, 13 Dec 2026: ~60% real footage / ~40% animation; calm, smooth editing; minimal SFX
+    from .broll import share, path_of
+    fs = share(L, TOTAL)
+    R.ok(0.5 <= fs <= 0.72, "footage share", f"{fs:.0%} real footage (target ~60%, animation ~40%)", "WARN")
+    miss = sorted({getattr(x, "clip", None) for s, fn, tr in L for x in [fn] + list(getattr(fn, "parts", []))
+                   if getattr(x, "clip", None) and not path_of(x.clip)})
+    R.ok(not miss, "clips", "every clip downloaded" if not miss else f"missing: {', '.join(miss[:6])}", "WARN")
+    jumpy = [i for i, (s, fn, tr) in enumerate(L) if tr in ("whip", "flash")]
+    R.ok(len(jumpy) <= 2, "smooth edit", f"{len(jumpy)} whip/flash transitions (max 2: cuts and fades read calmer)", "WARN")
+    short = [i for i, (st, fn, tr) in enumerate(L[:-1]) if L[i + 1][0] - st < 1.5 and getattr(fn, "kind", None) != "card"]
+    R.ok(len(short) <= 3, "cut rhythm", f"{len(short)} shots under 1.5 s (rapid cuts feel jarring)", "WARN")
+    cues = ctx.run_module("cues")
+    hits = len(cues.HITS()) if cues and hasattr(cues, "HITS") else 0
+    R.ok(hits <= TOTAL / 30 + 1, "sfx budget", f"{hits} extra SFX in cues.HITS() for {TOTAL / 60:.1f} min "
+         f"(max ~1 per 30 s: only where a sound lifts the moment)", "WARN")
+    vp = ctx.run_module("vertical_plan")
+    if vp:
+        from .vertical import VT, native_share
+        for job in ("short", "reel"):
+            try:
+                vt = VT(job); ns = native_share(getattr(vp, f"plan_{job}")(vt), vt.total)
+                R.ok(ns >= 0.7, f"{job} native", f"{ns:.0%} drawn natively for 9:16 (min 70%; reframed 16:9 frames read as crops)", "WARN")
+            except Exception as e:
+                R.line("WARN", f"{job} native", f"could not read plan_{job}: {type(e).__name__} {e}")
     R.line("INFO" if MODE == "estimate" else "PASS", "timing", f"{MODE} mode")
     for job, f, lim in (("main", "anchors.json", 0.90), ("short", "anchors_short.json", 0.85), ("reel", "anchors_reel.json", 0.85)):
         p = os.path.join(ctx.VIDEO, f)
@@ -393,8 +442,38 @@ def text(R):
         for i, s in enumerate(u.get("shorts", [])):
             R.ok("{MAIN_URL}" in s["description"], f"short {i + 1} link", "description links the main video ({MAIN_URL})", "WARN")
             R.ok(len(s["title"]) <= 60, f"short {i + 1} title", f"{len(s['title'])} chars (max 60)", "WARN")
+    pk = os.path.join(ctx.RUN, "publish", "package.json")
+    if os.path.exists(pk):
+        any_ = True
+        _package(R, json.load(open(pk)))
     if not any_:
-        R.line("INFO", "text", "no captions or upload.json yet")
+        R.line("INFO", "text", "no captions, upload.json or package.json yet")
+
+
+def _package(R, P):
+    """publish/package.json, the vidIQ upload package (Krishna, 13 Dec 2026). Schema in the full-pipeline skill."""
+    limit = json.load(open(os.path.join(ctx.REPO, "settings.json"))).get("instagram_hashtags", 3)
+    for job, y in P.get("youtube", {}).items():
+        t, d, tags = y.get("title", ""), y.get("description", ""), y.get("tags", [])
+        R.line("FAIL" if not t or len(t) > 100 else "WARN" if len(t) > 60 else "PASS", f"yt {job} title",
+               f"{len(t)} chars: {t[:60]!r} (max 100; over 60 the end is hidden in search)")
+        R.ok(all(isinstance(x, str) and x.strip() for x in tags), f"yt {job} tags", "a list of strings")
+        n, chars = len(tags), sum(len(x) + (2 if " " in x else 0) for x in tags) + max(0, len(tags) - 1)
+        R.ok(15 <= n <= 30 and chars <= 500, f"yt {job} tags", f"{n} tags, {chars} chars (min 15, max 30 and 500 chars)")
+        R.ok(len(d) >= (400 if job == "main" else 80), f"yt {job} desc", f"{len(d)} chars")
+        if job == "main":
+            st = re.findall(r"^(\d{1,2}:\d{2})\s", d, re.M)
+            R.ok(len(st) >= 3 and st[0] in ("0:00", "00:00"), "yt chapters", f"{len(st)} timestamps (0:00 first, at least 3)")
+        else:
+            R.ok("{MAIN_URL}" in d, f"yt {job} link", "description links the main video ({MAIN_URL})", "WARN")
+    for job, g in P.get("instagram", {}).items():
+        cap, hs, tags = g.get("caption", ""), g.get("hashtags", []), g.get("tags")
+        first = cap.splitlines()[0] if cap else ""
+        R.ok(0 < len(first) <= 125, f"ig {job} line 1", f"{len(first)} chars (max 125, shown before 'more')", "WARN")
+        R.ok(len(hs) <= limit and all(h.startswith("#") for h in hs), f"ig {job} hashtags", f"{len(hs)} (max {limit}, settings)")
+        R.ok(isinstance(tags, list) and len(tags) >= 5 and all(isinstance(x, str) for x in tags), f"ig {job} tags",
+             f'{json.dumps(tags)[:70] if tags else "missing"} (a ["tag1", "tag2"] list of strings, 5+)')
+        R.ok("subscribe" not in cap.lower(), f"ig {job} cta", "points to the full video, no subscribe ask")
 
 
 PARTS = {"script": script, "audio": audio, "shots": shots, "video": video, "text": text}

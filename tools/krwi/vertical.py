@@ -1,4 +1,13 @@
-"""9:16 Short + Reel: reframes the main video's frames, hook text from frame 0, word-by-word captions (current word gold).
+"""9:16 Short + Reel, composed natively for vertical (Krishna, 13 Dec 2026: never a lazy crop of the 16:9 video).
+Hook text from frame 0, word-by-word captions (current word gold).
+
+A plan is a list of entries, mostly NATIVE ones drawn straight on the 1080x1920 canvas:
+  native(start, fn)                 fn(c, t, t0) draws the whole vertical frame: vclip("name") real footage filling 9:16,
+                                    vstack(top_fn, bottom_fn), vbig("TEXT", sub), vcount(v0, v1, ...), or a vertical
+                                    redraw of a hero shot with the art/style helpers (layout for 1080x1920, key content
+                                    in y 200-1150, nothing important in the bottom 20% or right 120 px)
+  scene(start, main_time, cx, zoom) the old reframe of a main-video frame: only for a shot that still reads in 9:16
+                                    (max ~30% of the runtime; `wi.py <slug> check shots` warns above that)
 
 Per video, video/vertical_plan.py provides:
   HOOK = {"short": "DON'T MOVE.", "reel": "..."}   frame-0 hook text (<= 6 words)
@@ -10,7 +19,7 @@ Per video, video/vertical_plan.py provides:
   def plan_reel(vt):  ...
   AUDIO(job, vt, total, mus, fx)                    optional: replace the default vertical score
 scene(start, main_t, cx=960, zoom=1.15, rate=1.0): from `start` (vertical seconds) show the main video from main_t on,
-centred on x=cx, zoomed. A plan entry can also be the raw tuple (start, fn(d) -> main time, cx, zoom).
+centred on x=cx, zoomed. A plan entry can also be the raw tuple (start, fn(d) -> main time, cx, zoom, None).
 """
 import json
 import os
@@ -62,7 +71,79 @@ class VT:
 
 
 def scene(start, main_t, cx=960, zoom=1.15, rate=1.0):
-    return (start, lambda d: main_t + d * rate, cx, zoom)
+    return (start, lambda d: main_t + d * rate, cx, zoom, None)
+
+
+def native(start, fn):
+    """A vertical-native shot from `start` (vertical seconds): fn(c, t, t0) draws the full 1080x1920 frame."""
+    return (start, None, None, None, fn)
+
+
+# ---------------------------------------------------------------- vertical-native building blocks
+def vclip(name, **kw):
+    """Real footage filling 9:16 (portrait clips fit as they are; landscape ones are cropped around their focus)."""
+    from .broll import vclip as _v
+    return _v(name, **kw)
+
+
+def vbg(c, t, tint="plum"):
+    """Plain style background for vertical graphics."""
+    from .style import NAME
+    from . import style as st
+    if NAME == "collage":
+        st.collage_bg(c, t, None, VW, VH)
+    elif NAME == "cinematic":
+        st.cinematic_bg(c, t, tint, VW, VH)
+    else:
+        c.drawRect(skia.Rect(0, 0, VW, VH), paint("space"))
+
+
+def vbig(line, sub=None, at_t=None, bg=None, size=118, color="cream", y=760):
+    """One big line (and a smaller one under it) laid out for vertical, inside the safe zone."""
+    from .art import big_text
+    def f(c, t, t0):
+        (bg or vbg)(c, t)
+        p = span(t, at_t if at_t is not None else t0, (at_t if at_t is not None else t0) + 0.45)
+        big_text(c, line, VW / 2, y, size, p, color)
+        if sub:
+            text(c, sub, VW / 2, y + size * 0.95, font("semibold", 48), paint("sand", p))
+    f.kind = "vgraphic"
+    return f
+
+
+def vcount(v0, v1, until, fmt="{:,.0f}".format, label=None, bg=None, size=150, color="gold", y=780):
+    """An animated number for vertical."""
+    from .art import counter_text
+    def f(c, t, t0):
+        (bg or vbg)(c, t)
+        counter_text(c, v0, v1, span(t, t0, until), fmt, VW / 2, y, size, color)
+        if label:
+            text(c, label, VW / 2, y + 110, font("semibold", 50), paint("cream"))
+    f.kind = "vgraphic"
+    return f
+
+
+def vstack(top, bottom, split=0.42):
+    """Two shots stacked, kept above the caption zone: `top` (e.g. a clip) fills 0..split of the height, `bottom`
+    (a vbig / vcount, laid out around y~780) is moved so its centre sits ~250 px under the split line (y ~1060)."""
+    def f(c, t, t0):
+        h = VH * split
+        c.drawRect(skia.Rect(0, 0, VW, VH), paint("space"))
+        c.save(); c.clipRect(skia.Rect(0, h, VW, VH)); c.translate(0, h + 256 - 780); bottom(c, t, t0); c.restore()
+        c.save(); c.clipRect(skia.Rect(0, 0, VW, h)); c.translate(0, -(VH - h) / 2); top(c, t, t0); c.restore()
+        c.drawLine(0, h, VW, h, paint("gold", 0.6, stroke=4))
+    f.kind = "vgraphic"
+    return f
+
+
+def native_share(plan, total):
+    """Fraction of a vertical's runtime drawn natively (not a reframed main-video frame)."""
+    on = 0.0
+    for i, e in enumerate(plan):
+        end = plan[i + 1][0] if i + 1 < len(plan) else total
+        if len(e) > 4 and e[4] is not None:
+            on += max(0.0, end - e[0])
+    return on / max(1e-6, total)
 
 
 def plan_module():
@@ -209,12 +290,16 @@ def frame(c, job, vt, plan, t):
     P = plan_module()
     L = main_shots()
     idx = max(i for i, p in enumerate(plan) if p[0] <= t or i == 0)
-    st, fn, cx, z = plan[idx]
-    tm0 = max(0.0, fn(0.0))
-    starts = [x[0] for x in L] + [1e9]
-    k = max(i for i in range(len(L)) if starts[i] <= tm0 + 1e-6) if tm0 >= starts[0] else 0
-    lo, hi = starts[k], starts[k + 1] - 0.05             # stay inside the main shot the plan points at
-    reframe(c, main_frame(min(max(fn(t - st), lo), hi)), cx, 540, z)
+    entry = plan[idx]
+    st, fn, cx, z = entry[:4]
+    if len(entry) > 4 and entry[4] is not None:           # native vertical shot
+        entry[4](c, t, st)
+    else:
+        tm0 = max(0.0, fn(0.0))
+        starts = [x[0] for x in L] + [1e9]
+        k = max(i for i in range(len(L)) if starts[i] <= tm0 + 1e-6) if tm0 >= starts[0] else 0
+        lo, hi = starts[k], starts[k + 1] - 0.05         # stay inside the main shot the plan points at
+        reframe(c, main_frame(min(max(fn(t - st), lo), hi)), cx, 540, z)
     hook_end = plan[1][0] - 0.25 if len(plan) > 1 else 2.5
     bold = getattr(P, "CAPTIONS", "standard") == "bold"
     if t < hook_end:                                      # hook text from frame 0, then a small channel label
@@ -269,8 +354,7 @@ def audio(job, total):
         P.AUDIO(job, vt, total, mus, fx)
     else:
         default_audio(job, vt, total, plan, mus, fx)
-    for st, *_ in plan[1:]:
-        fx.add(st - 0.12, X.whoosh(0.4, int(st * 10)), 0.25)
+    # minimal SFX (Krishna, 13 Dec 2026): no whoosh on every scene change; the riser into the loop point stays
     return mus.buf, fx.buf
 
 
@@ -287,7 +371,8 @@ def render(job, workers=None):
     parts = [f"{ctx.OUT}/{job}_{k}.mp4" for k in range(K)]
     procs = [spawn(["krwi.vertical", "chunk", job, str(n * k // K), str(n * (k + 1) // K), parts[k]]) for k in range(K)]
     m, f = audio(job, total)
-    master, _ = MX.master(voice(job), m, f, np.zeros(10), [(0, total + 2, -29.0)], total, fade=0.05 if job == "short" else 1.0)
+    master, _ = MX.master(voice(job), m, f, np.zeros(10), [(0, total + 2, -29.0)], total, fade=0.05 if job == "short" else 1.0,
+                          pauses=MX.load_pauses(job))
     sf.write(f"{ctx.OUT}/{job}.wav", master, SR)
     for p in procs:
         p.wait()
@@ -344,7 +429,8 @@ def join(job):
         raise SystemExit(f"missing parts: {sorted(set(range(1, n + 1)) - set(have))}")
     total = VT(job).total
     m, f = audio(job, total)
-    master, _ = MX.master(voice(job), m, f, np.zeros(10), [(0, total + 2, -29.0)], total, fade=0.05 if job == "short" else 1.0)
+    master, _ = MX.master(voice(job), m, f, np.zeros(10), [(0, total + 2, -29.0)], total, fade=0.05 if job == "short" else 1.0,
+                          pauses=MX.load_pauses(job))
     sf.write(f"{ctx.OUT}/{job}.wav", master, SR)
     out = f"{ctx.OUT}/{job.upper()}.mp4"
     concat([f"{ctx.OUT}/{job}_part_{i}of{n}.mp4" for i in range(1, n + 1)], f"{ctx.OUT}/{job}.wav", out)

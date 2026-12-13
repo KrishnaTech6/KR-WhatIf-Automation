@@ -1,6 +1,22 @@
 # Video styles (approved by Krishna, 12 Nov 2026)
 
 Four looks, one channel. The **topic picks the style** of the main video; the Short and Reel follow the main video.
+Plus a fifth, **documentary** (footage-led: real clips full screen in natural colour, bold Anton headlines, one yellow
+accent, news-style tags), which Krishna loved on "What If Mumbai Went Underwater?" v2: use it for real places,
+disasters and India topics, and whenever he asks for it (`run.json` style `cinematic` + the documentary rules in the
+video-maker skill).
+
+## Real footage and animation (Krishna, 13 Dec 2026)
+
+Every style: **~60% real footage, ~40% animation** in the main video (`check shots` warns outside 50-72%).
+- Footage (`clip()` in `tools/krwi/broll.py`) plays full screen in natural colour, with the style drawn on top
+  (collage: typewriter labels on torn strips, stamps, red marker; atlas: pills and counters; cinematic: thin type).
+- Every clip shows exactly what the line says while it is spoken (the place, the object, the action). No generic
+  filler (random city timelapse, stock "business people"). If no clip matches a line, animate that line instead.
+- Animation carries what nobody can film: numbers, maps, mechanisms, time jumps, KR, logo, end card.
+- Smooth, calm editing: hold a shot 3-6 s, cut on the word, fades only at chapter changes, slow pushes; no whip pans,
+  flashes or shakes except at most twice a video; no shot under 1.5 s.
+- Memes only when one sharpens the point (0-2 a video, never in the hook, the big escalation or the payoff).
 Reference sheets (same demo shots in every style): `atlas.jpg`, `cinematic.jpg`, `collage.jpg`, `bold_captions.jpg`
 (re-render with `python3 brand/render_styles.py`; demo code in `demo/video/shots.py`).
 
@@ -23,8 +39,10 @@ warns if it is missing.
 
 ## Short and Reel
 
-- They reframe the main video, so they are automatically in the main video's style. Keep it that way: the Reel is the
-  trailer for the main video, so a viewer who liked the Reel recognises the full video.
+- They are **composed natively for 9:16** (Krishna, 13 Dec 2026), never a crop of the 16:9 video: the same footage,
+  art and style, re-laid out for vertical with `native(...)` shots (`vclip`, `vbig`, `vcount`, `vstack`, vertical
+  redraws of hero shots). At least 70% of a vertical is native (`check shots`). A viewer who liked the Reel still
+  recognises the full video.
 - Style 2 bold captions (Anton, white with a thick black outline, the spoken word yellow, each group pops) replace the
   standard captions **only sometimes**: when the Short/Reel is fact- or list-led and the words carry it (roughly 1 in 3
   or 4 verticals, never on every one, never two videos in a row). Default is the standard gold captions.
@@ -56,7 +74,8 @@ Don't: glows, gradients, smooth tweens on paper pieces.
 
 Before ✅2, and again on the final render, every contact sheet must pass all of these. A fail is fixed, never shipped.
 1. **Stops the scroll**: frame 0 is the hook's consequence, big and clear, readable as a phone thumbnail.
-2. **Never boring**: a new shot every 2–4 s, something moves or changes at least every 3 s.
+2. **Never boring, never jarring**: a new shot every 3–6 s with something changing inside it, smooth motion, no
+   rapid-fire cuts; every visual means the line being spoken (no generic filler B-roll).
 3. **Looks premium in its style**: the style's signature moments above are there; nothing looks like a default
    template, stock clip art or a placeholder; one focal point per frame; text never cut off or overlapping.
 4. **Stands out**: at least one moment per chapter a viewer would screenshot or share.

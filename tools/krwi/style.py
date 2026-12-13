@@ -87,7 +87,7 @@ def type_font(s, size):
 # ---------------------------------------------------------------- time: collage is stop-motion
 def frame_time(t, kind=None):
     """Time the shot is drawn at. Collage holds each drawing for 1/12 s (brand moments stay smooth)."""
-    if NAME == "collage" and kind not in ("logo", "end"):
+    if NAME == "collage" and kind not in ("logo", "end", "broll"):     # real footage always plays smooth
         return math.floor(t * 12 + 1e-6) / 12
     return t
 
@@ -102,7 +102,7 @@ def jit(key, t, amt=3.0):
 
 def frame_jitter(c, W, H, t, kind=None):
     """Whole-frame stop-motion boil for collage (scaled 0.4% so edges never show)."""
-    if NAME != "collage" or kind in ("logo", "end"):
+    if NAME != "collage" or kind in ("logo", "end", "broll"):
         return
     dx, dy, r = jit("frame", t, 1.6)
     c.translate(W / 2 + dx, H / 2 + dy); c.rotate(r * 0.25); c.scale(1.004, 1.004); c.translate(-W / 2, -H / 2)
@@ -163,6 +163,10 @@ def background(c, t, tint="plum"):
 
 # ---------------------------------------------------------------- finish
 def finish(c, W, H, t=0.0, kind=None):
+    if kind == "broll":                       # real footage stays natural: light vignette + fine grain only
+        vignette(c, W, H, 0.32)
+        grain(c, W, H, t, 0.02)
+        return
     if NAME == "atlas" or kind in ("logo", "end"):
         atlas_finish(c, W, H, t)
     elif NAME == "cinematic":
