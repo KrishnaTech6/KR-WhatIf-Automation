@@ -1,8 +1,8 @@
 {
- "fetched": "2026-12-13T15:25+00:00",
+ "fetched": "2026-12-13T15:26+00:00",
  "channel": "kr's what if explained",
  "subscribers": 22,
- "analytics": "HTTP 403: needs the yt-analytics.readonly permission (re-run scripts/youtube_auth.py)",
+ "analytics": "HTTP 403: needs the yt-analytics.readonly permission (re-run scripts/youtube_auth.py). Google says: Request had insufficient authentication scopes.",
  "ctr": null,
  "videos": [
   {

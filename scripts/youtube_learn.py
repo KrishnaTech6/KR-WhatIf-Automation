@@ -80,8 +80,11 @@ def fetch():
                                          shares=d["shares"], subs_gained=d["subscribersGained"])
         out["analytics"] = "ok"
     except HttpError as e:
-        out["analytics"] = f"HTTP {e.resp.status}: needs the yt-analytics.readonly permission (re-run scripts/youtube_auth.py)" \
-            if e.resp.status in (401, 403) else f"HTTP {e.resp.status}"
+        why = (e._get_reason() or "").strip()[:200]           # Google's own reason: missing scope vs API not enabled
+        hint = ("enable the YouTube Analytics API in the Google Cloud project" if "has not been used" in why or "disabled" in why
+                else "needs the yt-analytics.readonly permission (re-run scripts/youtube_auth.py)")
+        out["analytics"] = f"HTTP {e.resp.status}: {hint}. Google says: {why}" if e.resp.status in (401, 403) \
+            else f"HTTP {e.resp.status}: {why}"
     if out["analytics"] == "ok":
         try:
             r = ya.reports().query(**q, dimensions="video", maxResults=200, sort="-videoThumbnailImpressions",
