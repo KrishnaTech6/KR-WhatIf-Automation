@@ -1,8 +1,8 @@
-# YouTube learnings (auto-generated 2026-12-13 15:25 UTC)
+# YouTube learnings (auto-generated 2026-12-13 15:26 UTC)
 
 Channel: kr's what if explained · 22 subscribers · 23 main videos · 49 Shorts. Made by `scripts/youtube_learn.py` (learn-youtube workflow); don't edit by hand.
 
-**Retention and % viewed are missing:** HTTP 403: needs the yt-analytics.readonly permission (re-run scripts/youtube_auth.py). Only public counts below.
+**Retention and % viewed are missing:** HTTP 403: needs the yt-analytics.readonly permission (re-run scripts/youtube_auth.py). Google says: Request had insufficient authentication scopes.. Only public counts below.
 
 ## Main videos
 
