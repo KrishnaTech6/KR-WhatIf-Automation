@@ -39,8 +39,10 @@ characters), so a bad take costs one chunk. The flow, and what each step costs:
    title) -> `voice fetch JOB IDX URL`. Tags and breaks are not charged.
 3. `voice qa` measures each sentence against its words: speed inside the sentence (settings `wpm`), the gap after it
    (`gap`), pitch range vs the run's own median (flat), words the speech-to-text didn't hear.
-4. Fixes, cheapest first: `voice build` slows rushed sentences up to 15% (rubberband, pitch kept), sets every gap to
-   the rule, puts every planned pause at its exact length, the beat gaps and the 2.4 s hard silence. Lines marked
+4. Fixes, cheapest first: `voice build` keeps each take ONE continuous recording (breaths, word tails and room stay;
+   cutting sentences apart sounded mechanical, Krishna 13 Dec 2026). A fast chunk is slowed once, evenly (max 8%,
+   rubberband, pitch kept); gaps that are too short get the take's own room tone at their quietest point, with a little
+   natural variation; planned pauses get their exact length; beat gaps and the 2.4 s hard silence are room tone too. Lines marked
    REGENERATE (too fast to stretch, flat, words not heard) are regenerated alone: `generate_speech` with only that
    sentence -> `voice fetch JOB IDX.S URL --chars N` splices it in -> `voice qa` + `voice build` again. Max 2 tries
    per line; a recurring wrong word goes to `add_pronunciation`.
@@ -48,7 +50,7 @@ characters), so a bad take costs one chunk. The flow, and what each step costs:
    (read by `check audio`). Then `anchors all` as before. Don't run `trim` on AI Awaaz audio (it would move the pauses).
 
 Speed test (13 Dec 2026): speed 0.80 / 0.85 / 0.92 -> ~188 / 185 / 209 wpm inside sentences; the old takes ran
-190-225. Speed mostly lengthens pauses, so the build's stretch does the rest.
+190-225. Speed mostly lengthens pauses, so the build's even slow-down does the rest; a line still too fast is regenerated.
 
 ## Real footage (`krwi/broll.py`)
 

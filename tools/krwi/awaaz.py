@@ -355,7 +355,7 @@ def qa(jobs):
         flags = 0
         for r in rows:
             f = []
-            if r["words"] >= 5 and r["wpm"] / 1.15 > hi + 8:
+            if r["words"] >= 5 and r["wpm"] / 1.08 > hi + 12:
                 f.append(f"too fast to stretch {r['wpm']} wpm: split the sentence or add (breath), regenerate")
             elif r["words"] >= 5 and r["wpm"] > hi:
                 f.append(f"rushed {r['wpm']} wpm (max {hi})")
@@ -410,36 +410,95 @@ def _fade(x, n=int(0.012 * SR)):
     return x
 
 
+def _room_tone(x, n):
+    """n samples of the take's own background (its quietest 300 ms, looped with crossfades), so added time sounds
+    like the same room instead of dead digital silence."""
+    if n <= 0:
+        return np.zeros(0, np.float32)
+    e = envelope(x)
+    w = 30
+    k = int(np.argmin(np.convolve(e, np.ones(w) / w, "valid"))) if len(e) > w else 0
+    tone = x[k * 480:(k + w) * 480].copy()
+    if len(tone) < 960:
+        return np.zeros(n, np.float32)
+    f = 240
+    out = tone.copy()
+    while len(out) < n:
+        nxt = tone.copy()
+        out[-f:] = out[-f:] * np.linspace(1, 0, f) + nxt[:f] * np.linspace(0, 1, f)
+        out = np.concatenate([out, nxt[f:]])
+    return out[:n].astype(np.float32)
+
+
+def _xfade_join(a, b, f=int(0.02 * SR)):
+    if len(a) < f or len(b) < f:
+        return np.concatenate([a, b])
+    mid = a[-f:] * np.linspace(1, 0, f) + b[:f] * np.linspace(0, 1, f)
+    return np.concatenate([a[:-f], mid, b[f:]])
+
+
 def build_chunk(job, c, rows, cfg):
-    """One chunk: every sentence cut out at its speech bounds, rushed ones slowed, gaps set by rule or plan."""
+    """One chunk, edited as ONE continuous take (Krishna, 13 Dec 2026: cutting sentences apart and gluing them with
+    fixed digital silence sounded mechanical). Breaths, word tails and the room stay; only gaps that are too short or
+    planned get room tone added at their quietest point, and an over-long accidental gap is shortened there. If the
+    whole chunk runs fast it is slowed once, evenly (max 8%), so the tempo stays consistent sentence to sentence."""
     x = load(_chunk_path(job, c["idx"]))
     lo, target, hi = cfg["wpm"][job]
     gmin, gq = cfg["gap"][job]
     R = [r for r in rows if r["chunk"] == c["idx"]]
-    out, pauses, fixes, t = [], [], [], 0.0
-    head = R[0]["a"] if R else 0.0
-    for k, r in enumerate(R):
-        a, b = max(0.0, r["a"] - 0.04), min(len(x) / SR, r["b"] + 0.08)
-        seg = x[int(a * SR):int(b * SR)]
-        if r["words"] >= 5 and r["wpm"] > hi:                  # also eases the too-fast ones until they are redone
-            f = min(1.15, r["wpm"] / target)
-            seg = _stretch(seg, f)
-            fixes.append(f"{c['idx']}.{r['sent']} slowed {(f - 1) * 100:.0f}% ({r['wpm']} -> {r['wpm'] / f:.0f} wpm)")
-        out.append(_fade(seg)); t += len(seg) / SR
-        if k == len(R) - 1:
-            break
-        natural = R[k + 1]["a"] - r["b"]
+    fixes, pauses = [], []
+    rates = [r["wpm"] for r in R if r["words"] >= 5]
+    med = float(np.median(rates)) if rates else 0
+    f = 1.0
+    if med > hi:
+        f = min(1.08, med / target)
+        x = _stretch(x, f)
+        fixes.append(f"{c['idx']} whole chunk slowed {(f - 1) * 100:.0f}% evenly ({med:.0f} -> {med / f:.0f} wpm)")
+    edits = []                                           # (cut point s, change s, planned pause or None)
+    rnd = np.random.default_rng(c["idx"])
+    for k, r in enumerate(R[:-1]):
+        nx = R[k + 1]
+        b, a2 = r["b"] * f, nx["a"] * f
+        natural = a2 - b
         if r["pause_after"]:
             d, kind = r["pause_after"]
-            pauses.append({"at": t, "dur": d, "kind": kind})
-            gap = d
+            want = d
         else:
-            want = gq if r["ends"].endswith(("?", "...")) else gmin
-            gap = min(max(natural, want), 0.9)          # never shorter than the rule, never a dead 1 s+ hole
-            if natural < want - 0.02:
-                fixes.append(f"{c['idx']}.{r['sent']} gap {natural:.2f} -> {gap:.2f} s")
-        out.append(_silence(gap)); t += gap
-    return (np.concatenate(out) if out else np.zeros(1, np.float32)), pauses, fixes
+            base = gq if r["ends"].endswith(("?", "...")) else gmin
+            want = max(natural, base * rnd.uniform(0.95, 1.2))   # never a metronome: a little natural variation
+            if natural > 1.1:
+                want = 0.8 + rnd.uniform(0, 0.2)          # an accidental long hole
+        delta = want - natural
+        if abs(delta) < 0.04:
+            if r["pause_after"]:
+                pauses.append((b, d, kind))
+            continue
+        cut = _quiet_cut(x, b + 0.03, max(b + 0.04, a2 - 0.03))
+        edits.append((cut, delta, (b, d, kind) if r["pause_after"] else None))
+        if not r["pause_after"] and natural < want:
+            fixes.append(f"{c['idx']}.{r['sent']} gap {natural:.2f} -> {want:.2f} s")
+    out, pos, shift = [], 0, 0.0
+    for cut, delta, pl in edits:
+        i = int(cut * SR)
+        if delta > 0:
+            out.append(x[pos:i]); out.append(_room_tone(x, int(delta * SR))); pos = i
+        else:
+            j = min(len(x), i + int(-delta * SR))
+            out.append(x[pos:i]); pos = j
+        if pl:
+            pauses.append((pl[0] + shift, pl[1], pl[2]))
+        shift += delta
+    out.append(x[pos:])
+    y = out[0]
+    for seg in out[1:]:
+        y = _xfade_join(y, seg)
+    head = max(0.0, (R[0]["a"] * f - 0.12)) if R else 0.0
+    y = y[int(head * SR):]
+    tail_end = (R[-1]["b"] * f + shift - head + 0.35) if R else len(y) / SR
+    y = y[:int(tail_end * SR)]
+    n = int(0.03 * SR)
+    y[-n:] *= np.linspace(1, 0, n)
+    return y.astype(np.float32), [{"at": p0 - head, "dur": d, "kind": k} for p0, d, k in pauses], fixes
 
 
 def build(jobs):
@@ -458,7 +517,7 @@ def build(jobs):
         hard = None
         if job == "main":
             bt = Beats("full"); hard = bt.keys.index(bt.hard_cut) if bt.hard_cut else None
-        parts, pauses, fixes, t = [_silence(0.25)], [], [], 0.25
+        parts, pauses, fixes, t = [_silence(0.25)], [], [], 0.25      # 0.25 s lead-in (faded room tone below)
         for n, c in enumerate(chs):
             if n:
                 new_beat = c["beat"] != chs[n - 1]["beat"]
@@ -468,13 +527,19 @@ def build(jobs):
                 if last:
                     g, kind = max(g, last[0]), last[1]
                 pauses.append({"at": t, "dur": g, "kind": kind})
-                parts.append(_silence(g)); t += g
+                gap_at = len(parts)
+                parts.append(None); t += g                # filled with the next chunk's room tone below
             y, ps, fx = build_chunk(job, c, Q["rows"], cfg)
+            if n:
+                parts[gap_at] = _room_tone(y, int(g * SR))
             pauses += [dict(p, at=p["at"] + t) for p in ps]
             fixes += fx
             parts.append(y); t += len(y) / SR
-        parts.append(_silence(0.6))
-        y = np.concatenate(parts)
+        parts.append(_room_tone(parts[-1], int(0.6 * SR)) * np.linspace(1, 0, int(0.6 * SR)).astype(np.float32))
+        parts[0] = _room_tone(parts[1], int(0.25 * SR)) * np.linspace(0, 1, int(0.25 * SR)).astype(np.float32)
+        y = parts[0]
+        for seg in parts[1:]:
+            y = _xfade_join(y, seg)
         y *= 10 ** (-1.5 / 20) / max(1e-6, float(np.abs(y).max()))
         os.makedirs(ctx.FINAL, exist_ok=True)
         sf.write(os.path.join(ctx.FINAL, f"{job}.wav"), y, SR)
