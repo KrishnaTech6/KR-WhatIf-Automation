@@ -60,12 +60,12 @@ def score(mus, fx):
             Mu.motif(mus, 0.6, "music_box", 0.55)
             if E(k) > 8:
                 Mu.motif(mus, 6.5, "music_box", 0.5)
-            hk = E(k)                                      # logo chord + sparkle
+            hk = E(k)                                      # chord + sparkle carrying the hook into the story
             for n in Mu.CH["Dm"]:
                 mus.add(hk + 0.1, Mu.note("string_ensemble_1", n, 3.0, 0.6), 0.6)
                 mus.add(hk + 0.1, Mu.note("choir_aahs", n, 3.0, 0.5), 0.4)
             Mu.motif(mus, hk + 0.3, "celesta", 0.45, 0.25, ["D6", "F6", "A6", "G6"])
-        elif i == 1:                                       # channel promise after the logo
+        elif i == 1:                                       # the first chapter after the hook
             Mu.pad(mus, a + 2.5, b, ["F", "C"], "pad_2_warm", 0.3, 4)
         elif k == HARD_CUT:                                # biggest escalation: drone + cello + accelerating heartbeat
             Mu.pad(mus, a + 0.6, b, ["Dm", "Dm", "Gm", "A"], "cello", 0.45, 4)

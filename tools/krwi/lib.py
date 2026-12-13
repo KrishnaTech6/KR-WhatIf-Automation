@@ -47,7 +47,8 @@ def card(value, name):
 
 
 def logo_sting(bg=None):
-    """The KR logo sting, right after the hook."""
+    """The KR logo sting. Not in the opening any more (Krishna, 13 Dec 2026): the corner logo covers the first chapter.
+    Use it only where Krishna asks for it (e.g. a channel trailer)."""
     def f(c, t, t0):
         (bg or (lambda c, t: night_sky(c, W, H, t)))(c, t)
         draw_logo(c, W / 2, H / 2, 1.25, span(t, t0, t0 + 2.0), t)

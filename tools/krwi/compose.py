@@ -38,7 +38,43 @@ def render_frame(c, t, shots):
         fn(c, t, st)
     c.restore()
     style.finish(c, W, H, t, kind)         # atlas: the original grain + vignette
+    if kind not in ("logo", "end"):
+        logo_bug(c, t)
     return shots[idx]
+
+
+_bug = []
+
+
+def _bug_span():
+    """Krishna, 13 Dec 2026: retention fell hardest at 0:07-0:17, right where the logo sting sat, so the opening has no
+    sting. The brand shows as a small corner logo through the first chapter instead (from the end of the hook to the
+    end of the next beat). video/run.json {"logo_bug": false} turns it off."""
+    if not _bug:
+        span_ = None
+        try:
+            import json, os
+            from . import ctx
+            cfg = os.path.join(ctx.VIDEO, "run.json")
+            on = json.load(open(cfg)).get("logo_bug", True) if os.path.exists(cfg) else True
+            from .timeline import E, BEAT_KEYS
+            if on and len(BEAT_KEYS) > 2:
+                span_ = (E(BEAT_KEYS[0]), E(BEAT_KEYS[1]))
+        except Exception:
+            span_ = None
+        _bug.append(span_)
+    return _bug[0]
+
+
+def logo_bug(c, t, x=W - 92, y=92, s=0.2):
+    sp = _bug_span()
+    if not sp or not (sp[0] <= t <= sp[1]):
+        return
+    from logo import draw_logo                  # brand/logo.py, unchanged (LOCKED)
+    a = min(1.0, (t - sp[0]) / 0.5, (sp[1] - t) / 0.5) * 0.85
+    c.saveLayerAlpha(None, int(255 * max(0.0, a)))
+    draw_logo(c, x, y, s, 1.0, t)
+    c.restore()
 
 
 def frame_key(t, shots):
