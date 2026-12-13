@@ -65,6 +65,15 @@ def fetch():
     out = dict(fetched=datetime.now(timezone.utc).isoformat(timespec="minutes"), channel=ch["snippet"]["title"],
                subscribers=int(ch["statistics"].get("subscriberCount", 0)), analytics=None, ctr=None, videos=videos)
 
+    try:                                                       # which permissions this token really has
+        import urllib.request, json as _j
+        if not creds.token:
+            from google.auth.transport.requests import Request
+            creds.refresh(Request())
+        info = _j.load(urllib.request.urlopen("https://oauth2.googleapis.com/tokeninfo?access_token=" + creds.token))
+        print("token scopes:", info.get("scope"))
+    except Exception as e:
+        print("token scopes: could not read", type(e).__name__)
     ya = build("youtubeAnalytics", "v2", credentials=creds, cache_discovery=False)
     q = dict(ids="channel==MINE", startDate="2020-01-01", endDate=date.today().isoformat())
     by_id = {v["id"]: v for v in videos}
