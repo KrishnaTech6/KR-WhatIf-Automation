@@ -20,6 +20,7 @@ from . import style as _style
 from .style import (STYLES, cutout, paper_circle, halftone, tape, torn_strip, type_text, index_card,  # noqa: F401
                     marker_circle, marker_line, red_string, pin, jit, starfield, bloom, light_stream, shock_ring,
                     countdown, bold_words, cinematic_bg, collage_bg, kr_cutout, INK, RED_INK, PAPER)
+from .broll import clip  # noqa: F401  (real footage, full frame; vclip() for verticals lives in krwi.vertical)
 STYLE = _style.NAME
 
 
@@ -216,6 +217,7 @@ def layer(*fns):
     def f(c, t, t0):
         for fn in fns:
             fn(c, t, t0)
+    f.parts = fns
     return _named(f, "+".join(getattr(x, "__name__", "fn") for x in fns), getattr(fns[0], "kind", None))
 
 

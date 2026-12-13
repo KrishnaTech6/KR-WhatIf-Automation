@@ -70,18 +70,21 @@ def pad(tr, t0, t1, prog, inst="string_ensemble_1", g=0.5, bar=4.0):
     t = t0; i = 0
     while t < t1:
         d = min(bar, t1 - t)
-        for n in CH[prog[i % len(prog)]]:
-            tr.add(t, note(inst, n, d + 0.3, 0.5), g)
+        for j, n in enumerate(CH[prog[i % len(prog)]]):     # a slight strum, voices not perfectly together
+            tr.add(t + 0.012 * j, note(inst, n, d + 0.3, 0.5 * (0.92 + 0.04 * j)), g)
         t += bar; i += 1
 
 
 def arp(tr, t0, t1, prog, inst="pizzicato_strings", bpm=104, g=0.5, octave=0):
+    """Humanised: each note a few ms early/late and a little softer/louder, like a player, not a sequencer."""
+    rnd = np.random.default_rng(int(t0 * 100) + bpm)
     step = 60 / bpm / 2; t = t0; k = 0
     while t < t1:
         ch = CH[prog[int((t - t0) / (step * 16)) % len(prog)]]
         n = ch[[1, 2, 3, 2][k % 4]]
         m = M(n) + 12 * octave
-        tr.add(t, note(inst, m, step * 1.5, 0.6 if k % 4 == 0 else 0.45), g)
+        vel = (0.6 if k % 4 == 0 else 0.45) * rnd.uniform(0.88, 1.08)
+        tr.add(t + rnd.uniform(-0.008, 0.008), note(inst, m, step * 1.5, vel), g)
         t += step; k += 1
 
 

@@ -19,6 +19,9 @@
     python3 tools/wi.py <slug> vertical short 1/2 ... then `vertical short join`   same, in parts
     python3 tools/wi.py <slug> qa FILE [seconds]    loudness / true peak / black frames / length
     python3 tools/wi.py <slug> check [part]         every rule as code: script|audio|shots|video|text|all -> PASS/WARN/FAIL
+    python3 tools/wi.py <slug> voice plan|fetch|qa|patch|build|budget ...   AI Awaaz voiceover (krwi/awaaz.py)
+    python3 tools/wi.py <slug> broll prep|list      real footage: cache clips as 16:9 + 9:16 frames (krwi/broll.py)
+    python3 tools/wi.py voice measure FILE ...      speed + pitch range of any audio (calibration)
 
 KR_WORKERS sets the number of render processes (default: CPU count). Speed on a 2-CPU workspace: ~0.13 s per
 frame for the main video (5 min ~ 20 min: use `render 1/3` .. `3/3`, then `render join`) and ~0.3 s per frame for
@@ -35,7 +38,8 @@ REPO = os.path.dirname(TOOLS)
 
 def setup():
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages",
-                    "skia-python", "sherpa-onnx", "pyloudnorm", "soundfile", "scipy", "numpy"], check=False)
+                    "skia-python", "sherpa-onnx", "pyloudnorm", "soundfile", "scipy", "numpy",
+                    "praat-parselmouth"], check=False)
     sys.path.insert(0, TOOLS)
     from krwi import assets
     assets.setup()
@@ -46,6 +50,10 @@ def main(argv):
         print(__doc__); return
     if argv[0] == "setup":
         setup(); return
+    if argv[0] == "voice":                        # no run needed: wi.py voice measure FILE ...
+        sys.path.insert(0, TOOLS)
+        from krwi import awaaz
+        awaaz.cli(argv[1:]); return
     slug, cmd, args = argv[0], argv[1] if len(argv) > 1 else "timeline", argv[2:]
     run = os.path.join(REPO, "runs", slug)
     if cmd == "new":
@@ -129,6 +137,12 @@ def main(argv):
         else:
             i, n = map(int, args[1].split("/"))
             vertical.part(args[0], i, n)
+    elif cmd == "voice":
+        from krwi import awaaz
+        awaaz.cli(args)
+    elif cmd == "broll":
+        from krwi import broll
+        broll.cli(args)
     elif cmd == "check":
         from krwi import check
         sys.exit(0 if check.run(args[0] if args else "all") else 1)

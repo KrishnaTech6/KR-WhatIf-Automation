@@ -96,7 +96,7 @@ def main(workers=None, start=None, end=None):
         return
     v = voice("main")
     m, f, a = cues.build(L)
-    master, _ = MX.master(v, m, f, a, cues.sections(total), total, fade=1.8)
+    master, _ = MX.master(v, m, f, a, cues.sections(total), total, fade=1.8, pauses=MX.load_pauses("main"))
     sf.write(f"{ctx.OUT}/main.wav", master, SR)
     for p in procs:
         p.wait()
@@ -155,7 +155,7 @@ def join():
         raise SystemExit(f"missing parts: {sorted(set(range(1, n + 1)) - set(have))}")
     total = TOTAL + 4.0
     m, f, a = cues.build(S.SHOTS())
-    master, _ = MX.master(voice("main"), m, f, a, cues.sections(total), total, fade=1.8)
+    master, _ = MX.master(voice("main"), m, f, a, cues.sections(total), total, fade=1.8, pauses=MX.load_pauses("main"))
     sf.write(f"{ctx.OUT}/main.wav", master, SR)
     concat([f"{ctx.OUT}/part_{i}of{n}.mp4" for i in range(1, n + 1)], f"{ctx.OUT}/main.wav", f"{ctx.OUT}/MAIN.mp4")
     for i in range(1, n + 1):
@@ -173,7 +173,7 @@ def audio_only():
     import shots as S
     total = TOTAL + 4.0
     m, f, a = cues.build(S.SHOTS())
-    master, _ = MX.master(voice("main"), m, f, a, cues.sections(total), total, fade=1.8)
+    master, _ = MX.master(voice("main"), m, f, a, cues.sections(total), total, fade=1.8, pauses=MX.load_pauses("main"))
     sf.write(f"{ctx.OUT}/main.wav", master, SR)
     src = f"{ctx.OUT}/MAIN.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-i", f"{ctx.OUT}/main.wav", "-map", "0:v", "-map", "1:a",

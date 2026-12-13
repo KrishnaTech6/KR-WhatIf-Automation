@@ -1,7 +1,7 @@
 {
  "_help": "Pipeline switches. Claude reads this at the start of every run.",
- "youtube_upload": "api",
- "_youtube_upload": "manual = you upload the YouTube files yourself (until the API audit passes); api = GitHub Actions uploads. verify-youtube switches this to manual by itself if YouTube locks the uploads",
+ "youtube_upload": "vidiq",
+ "_youtube_upload": "vidiq = upload + schedule main, Short and Reel through vidIQ (Krishna, 13 Dec 2026; vidIQ allows 3 YouTube uploads a day). api = the GitHub Actions uploader (kept as the fallback when vidIQ fails). manual = you upload yourself. verify-youtube switches api to manual by itself if YouTube locks the uploads",
  "dry_runs_left": 0,
  "_dry_runs_left": "runs that make everything but publish nothing; counts down to 0",
  "ab_test": "off",
@@ -39,5 +39,59 @@
  "thumbnail_rules": "brand/thumbnail_rules.md",
  "_thumbnail_rules": "Read before Stage 5 / A6. Overrides the skill: no KR in thumbnails, thumbnail text = the video title.",
  "instagram_hashtags": 3,
- "_instagram_hashtags": "Max hashtags per Instagram caption (Instagram limit; Krishna 14 Nov 2026). Put as many natural search keywords as fit in the caption text instead."
+ "_instagram_hashtags": "Max hashtags per Instagram caption (Instagram limit; Krishna 14 Nov 2026). Put as many natural search keywords as fit in the caption text instead.",
+ "instagram_publish": "vidiq",
+ "_instagram_publish": "vidIQ social post drafts with publishAt (one draft per vertical) replace the one-off scheduled tasks",
+ "youtube_channel_id": "UC8h-xhUyj3STQIFgGsQxc8g",
+ "awaaz": {
+  "voice_id": "AIA-RZNJ-7A6J-7CSH",
+  "voice_name": "Krishna Raba",
+  "model": "v2",
+  "language": "en-IN",
+  "speed": {
+   "main": 1.0,
+   "short": 1.0,
+   "reel": 1.0
+  },
+  "wpm": {
+   "main": [
+    120,
+    165,
+    185
+   ],
+   "short": [
+    130,
+    175,
+    198
+   ],
+   "reel": [
+    125,
+    170,
+    192
+   ]
+  },
+  "gap": {
+   "main": [
+    0.38,
+    0.6
+   ],
+   "short": [
+    0.22,
+    0.35
+   ],
+   "reel": [
+    0.28,
+    0.45
+   ]
+  },
+  "beat_gap": {
+   "main": 0.9,
+   "short": 0.35,
+   "reel": 0.45
+  },
+  "hard_cut": 2.4
+ },
+ "_awaaz": "AI Awaaz voiceover (Krishna, 13 Dec 2026). The voice's own speed is never changed: speed 1.0 at generation and no slowing afterwards (Krishna: slowing it sounds unnatural; AI Awaaz's delivery is good as it is). Breathing room and impact come only from pauses: tools/krwi/awaaz.py keeps each take continuous, adds the take's own room tone where a gap is too short (longer after a fast line), and sets every planned pause exactly. wpm = [min, target, max] inside a sentence, used only to spot lines that need more room after them; gap = [after . , after ? or ...] in seconds; beat_gap between beats; hard_cut = silence before the HARD_CUT_BEFORE beat.",
+ "footage_share": 0.6,
+ "_footage_share": "Krishna, 13 Dec 2026: ~60% real footage, ~40% animation in main videos"
 }

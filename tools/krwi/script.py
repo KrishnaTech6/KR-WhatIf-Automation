@@ -29,7 +29,8 @@ def read(job="full"):
             k, v = l.split(":", 1)
             headers[k.strip().upper()] = v.strip()
     beats = []
-    for b in re.split(r"\n(?=\[)", body.strip()):
+    # a beat header is a line that is only "[Name | mood]"; "[curious] text" is an emotion tag inside a beat
+    for b in re.split(r"\n(?=\[[^\]\n]+\]\s*(?:\n|$))", body.strip()):
         first, *lines = b.splitlines()
         m = re.match(r"\[(.+?)(?:\|\s*(\w+))?\s*\]", first.strip())
         beats.append({"name": m.group(1).strip(), "mood": (m.group(2) or "neutral").lower(),
@@ -38,11 +39,12 @@ def read(job="full"):
 
 
 def tokens(beat):
-    """Spoken tokens of a beat, with "(beat)" kept as a 1 s pause marker; mood tags and (pause x) removed."""
+    """Spoken tokens of a beat, with "(beat)" kept as a 1 s pause marker; mood tags, emotion tags, (breath) and
+    (pause x kind) removed ((pause x) becomes "(beat)" tokens rounded to whole seconds, for the estimate only)."""
     toks = []
     for l in beat["lines"]:
-        l = re.sub(r"\{\w+\}", "", l)
-        l = re.sub(r"\(pause\s+[\d.]+\)", "", l)
+        l = re.sub(r"\{\w+\}|\[\w+\]|\(breath\)", "", l)
+        l = re.sub(r"\(pause\s+([\d.]+)(?:\s+\w+)?\)", lambda m: " (beat)" * max(1, round(float(m.group(1)))), l)
         toks += re.findall(r"\(beat\)|[^\s]+", l)
     return toks
 
@@ -87,7 +89,7 @@ def vertical_lines(job):
     out = []
     for b in beats:
         for l in b["lines"]:
-            l = re.sub(r"\{\w+\}|\(pause\s+[\d.]+\)", "", l).strip()
+            l = re.sub(r"\{\w+\}|\[\w+\]|\(breath\)|\(pause\s+[\d.]+(?:\s+\w+)?\)", "", l).strip()
             if l:
                 out.append(l)
     return out
