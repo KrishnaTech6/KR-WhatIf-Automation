@@ -1,10 +1,19 @@
 {
- "fetched": "2026-12-12T03:47+00:00",
+ "fetched": "2026-12-13T02:24+00:00",
  "channel": "kr's what if explained",
- "subscribers": 21,
+ "subscribers": 22,
  "analytics": "HTTP 403: needs the yt-analytics.readonly permission (re-run scripts/youtube_auth.py)",
  "ctr": null,
  "videos": [
+  {
+   "id": "oN43gz7d8U0",
+   "title": "What If You Could Remember Every Second of Your Life?",
+   "published": "2026-12-12T12:40:24Z",
+   "duration": 345,
+   "views": 1,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "id": "VYU6ggDkLaw",
    "title": "He Sold His Land for an IT Job. Then AI Came. #shorts",
@@ -37,7 +46,7 @@
    "title": "What If AI Took Every IT Job in India? (It's Already Started)",
    "published": "2026-12-07T14:32:19Z",
    "duration": 327,
-   "views": 1658,
+   "views": 1661,
    "likes": 4,
    "comments": 4
   },
@@ -253,7 +262,7 @@
    "title": "What If You Ate Only Maggi for 30 Days?",
    "published": "2026-11-21T12:36:07Z",
    "duration": 311,
-   "views": 25,
+   "views": 28,
    "likes": 0,
    "comments": 0
   },
@@ -334,8 +343,8 @@
    "title": "What If India's Population Started Shrinking?",
    "published": "2026-11-15T12:37:18Z",
    "duration": 285,
-   "views": 3398,
-   "likes": 8,
+   "views": 3541,
+   "likes": 9,
    "comments": 20
   },
   {
@@ -429,13 +438,13 @@
    "comments": 0
   },
   {
-   "id": "j02jr6RZSbU",
-   "title": "Mumbai's Noon Sun Hidden for 80 Days? #shorts",
-   "published": "2026-11-10T15:40:35Z",
-   "duration": 49,
-   "views": 668,
-   "likes": 5,
-   "comments": 1
+   "id": "KtyuReUeVro",
+   "title": "If Earth Had Rings, Delhi Nights Never Go Dark #shorts",
+   "published": "2026-11-10T16:30:13Z",
+   "duration": 36,
+   "views": 315,
+   "likes": 3,
+   "comments": 0
   },
   {
    "id": "FhlHvPzqjBQ",
