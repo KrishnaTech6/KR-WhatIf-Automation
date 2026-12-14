@@ -10,6 +10,7 @@ python3 tools/wi.py <slug> new               # creates runs/<slug>/video/{shots,
 python3 tools/wi.py <slug> style collage     # visual style: atlas (default) | cinematic | collage -> video/run.json
 python3 tools/wi.py <slug> timeline          # beat keys, aliases, spans, mood, hard cut
 python3 tools/wi.py <slug> sheets            # Checkpoint 2: one still per shot, 9 per sheet (video/sheets/)
+python3 tools/wi.py <slug> sheet firstframe 0  # + `vsheet short 0`, `vsheet reel 0`: the sound-off first-frame test (see below)
 python3 tools/wi.py <slug> anchors all       # after the voiceover: real word timing for main, Short, Reel
 python3 tools/wi.py <slug> render 1/3        # ... 2/3, 3/3 (each < 10 min on 2 CPUs), then:
 python3 tools/wi.py <slug> render join       # mix + mux -> video/out/MAIN.mp4, then QA
@@ -70,13 +71,19 @@ main-video frame) only where it still reads; `check shots` warns under 70% nativ
 
 | Part | Checks |
 | --- | --- |
-| script | slang/filler, emotion tags (max 2 a beat), like/subscribe in the main video (after the first third) and never in a Short/Reel, the verticals end pointing to the full video; minute one: no setup talk, no spoken channel line, 2+ curiosity lines; digits / `"""` / moods in the voice scripts, length band, hook <= 15 s, first sentence short, KEY_BEATS and HARD_CUT_BEFORE resolve, hard cut ~65-75% in, sign-off; retention (all WARN): title's words said by 0:05, no 'What if...?' opener, story starts by 0:20, an effort line in the first 60 s, 'I ran the numbers' max once, energy curve (no two high beats in a row, no low stretch over 60 s, first peak within 45 s of the setup), 30 s max after the payoff/twist beat with a warm or playful line in it; Short 115-145 and Reel 80-105 words, hook scores |
+| script | slang/filler, emotion tags (max 2 a beat), like/subscribe in the main video (after the first third) and never in a Short/Reel, the verticals end pointing to the full video; minute one: no setup talk, no spoken channel line, 2+ curiosity lines; digits / `"""` / moods in the voice scripts, length band, hook <= 15 s, first sentence short, KEY_BEATS and HARD_CUT_BEFORE resolve, hard cut ~65-75% in, sign-off; retention (all WARN): title's words said by 0:05, no 'What if...?' opener, story starts by 0:20, an effort line in the first 60 s, 'I ran the numbers' max once, energy curve (no two high beats in a row, no low stretch over 60 s, first peak within 45 s of the setup), 30 s max after the payoff/twist beat with a warm or playful line in it; Short/Reel 40-240 words with no target length (as long as the story needs, not one second longer; Krishna 14 Dec 2026), hook scores |
 | audio | `audio/report.json` (from `voice build`): word match (main >= 97%), every line still needing a regenerate; wav peaks <= -1 dBFS; lengths vs word count |
 | shots | footage share ~60%, missing clips, smooth edit (max 2 whip/flash, few shots under 1.5 s), SFX budget, Short/Reel native share >= 70%; shot list order, frame 0 shot, logo sting right after the hook and by 0:16, sting on screen 2 s max, a papers/counter shot in the first 60 s (effort beat), chapter cards, shots over 8 s, end card, anchor match % |
 | video | QA of MAIN/SHORT/REEL.mp4 (-14 LUFS, true peak, black frames, length), thumbnail size |
-| text | `publish/package.json` (vidIQ): YouTube titles, 15-30 tags (500 chars), chapters, Short links; Instagram line 1, hashtags (settings max), `tags` list of strings; Instagram caption lint + human score (vendored `tools/vendor/ig`), main title <= 60, chapters start 0:00 (>= 3), Shorts link the main video |
+| text | `publish/package.json` (vidIQ): YouTube titles, 15-30 tags (500 chars), chapters, Short links; Instagram line 1, hashtags (settings max), `tags` list of strings; Instagram caption lint + human score (vendored `tools/vendor/ig`), main title <= 60, chapters start 0:00 (>= 3), Shorts link the main video, Short titles <= 60 chars before hashtags with `#shorts` + 1-2 topic hashtags (~5% lift) |
 
 Parts with nothing to check yet print INFO. Exit code 1 on any FAIL.
+
+**Sound-off first-frame test (Krishna, 14 Dec 2026; before Checkpoint 2).** Take frame 0 of the main video, the
+Short and the Reel (commands above). A separate reviewer gets only those three stills, no words, no audio, no
+script, and answers for each: what is happening, and why is it strange or interesting? If it can't answer both,
+or its answer isn't the hook, redraw that frame 0 (the most shocking moment of the story goes there; explain it
+later). New Shorts get shown to a small group first; if they swipe in the first second, the Short stops at ~1k.
 
 ## What a video folder contains
 

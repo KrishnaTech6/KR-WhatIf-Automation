@@ -8,7 +8,7 @@ Claude does the creative work; this repo holds the free parts.
 | `queue.txt` | Topics you want next (optional). |
 | `settings.json` | Switches: dry runs, manual/API YouTube upload, publish time, language. |
 | `history.json` | Every topic already made, so nothing repeats. |
-| `yt_learnings.md` | Auto: views, % viewed, where viewers leave, thumbnail CTR per video. The script stage reads it. |
+| `yt_learnings.md` | Auto: views, % viewed, where viewers leave, thumbnail CTR per video, plus **Baseline and hits** (median of the last 20 uploads; a hit = 3x that; open streaks; rows of flops). Topic picks and the script stage read it. |
 | `lexicon.json` | Pronunciation fixes for the voice; grows by itself. |
 | `brand/` | KR, logo, cards, music: the parts that never change. |
 | `runs/<slug>/` | Per-video state, voice scripts, shot list, and published links. |
