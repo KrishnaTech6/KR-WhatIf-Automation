@@ -17,6 +17,8 @@
  "_release_plan": "Krishna, 21 Nov 2026: a main video every 2nd day and exactly one Short or Reel every day (Short the day after its main, Reel the day after that, i.e. on the next main's day). lead_minutes = how far ahead the main must be when booked. scripts/release_times.py <slug> gives the days and times.",
  "time_test": {
   "windows": [
+   "00-03",
+   "03-07",
    "07-10",
    "10-13",
    "13-16",
@@ -29,7 +31,7 @@
   "score_at_hours": 48,
   "data_branch": "time-test"
  },
- "_time_test": "Krishna, 21 Nov 2026: no fixed 'best time' guesses. Every post goes out at a random minute inside one of these IST windows (7 AM to midnight), separately for YouTube main, YouTube Shorts and Instagram, spread evenly until each window has min_tests measured posts; then exploit_share of posts use the best window and the rest keep testing. Score = views at score_at_hours vs the track's typical. Calendar + data + daily report (time_test.md) live on branch data_branch; scripts/time_test.py.",
+ "_time_test": "Krishna, 21 Nov 2026: no fixed 'best time' guesses. Every post goes out at a random minute inside one of these IST windows (round the clock: night 00-03 and 03-07 added by Krishna 14 Dec 2026, plus 7 AM to midnight), separately for YouTube main, YouTube Shorts and Instagram, spread evenly until each window has min_tests measured posts; then exploit_share of posts use the best window and the rest keep testing. Score = views at score_at_hours vs the track's typical. Calendar + data + daily report (time_test.md) live on branch data_branch; scripts/time_test.py.",
  "default_language": "en",
  "synthetic_label": false,
  "min_days_between_videos": 2,
