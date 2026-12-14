@@ -1,14 +1,15 @@
-# YouTube learnings (auto-generated 2026-12-14 02:13 UTC)
+# YouTube learnings (auto-generated 2026-12-14 11:43 UTC)
 
-Channel: kr's what if explained · 23 subscribers · 23 main videos · 49 Shorts. Made by `scripts/youtube_learn.py` (learn-youtube workflow); don't edit by hand.
+Channel: kr's what if explained · 23 subscribers · 24 main videos · 50 Shorts. Made by `scripts/youtube_learn.py` (learn-youtube workflow); don't edit by hand.
 
 ## Main videos
 
 | Published | Title | Views | Views/day | Avg viewed | Watching at 0:30 | vs similar at 0:30 | Biggest drops |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-12 | What If You Could Remember Every Second of Your Life | 6 | 3.0 | - | - | - | - |
+| 2026-12-14 | What If India Had a 4-Day Work Week? | 3 | 3.0 | - | - | - | - |
+| 2026-12-12 | What If You Could Remember Every Second of Your Life | 7 | 3.5 | - | - | - | - |
 | 2026-12-08 | What If Mumbai Went Underwater? (In Hindi) | Mumbai  | 2 | 0.3 | 5% (0:10) | - | - | - |
-| 2026-12-07 | What If AI Took Every IT Job in India? (It's Already | 1664 | 237.7 | 35% (1:55) | 59% | below (0.28) | 0:13 (-23 pts), 5:11 (-11 pts) |
+| 2026-12-07 | What If AI Took Every IT Job in India? (It's Already | 1666 | 238.0 | 35% (1:55) | 59% | below (0.28) | 0:13 (-23 pts), 5:11 (-11 pts) |
 | 2026-12-05 | What If Mumbai Went Underwater? | 290 | 32.2 | 29% (1:04) | 45% | below (0.29) | 0:07 (-27 pts), 0:38 (-9 pts) |
 | 2026-12-03 | What If Everyone Stayed 25 Forever? | 10 | 0.9 | 87% (3:17) | - | - | - |
 | 2026-12-01 | What If Money Disappeared Tonight? | 3 | 0.2 | 31% (1:59) | - | - | - |
@@ -18,11 +19,11 @@ Channel: kr's what if explained · 23 subscribers · 23 main videos · 49 Shorts
 | 2026-11-21 | What If You Ate Only Maggi for 30 Days? | 28 | 1.2 | 21% (1:06) | 25% | below (0.07) | 0:09 (-50 pts), 3:25 (-8 pts) |
 | 2026-11-19 | What If You Stopped Paying Your EMI? | 8 | 0.3 | 28% (1:36) | - | - | - |
 | 2026-11-17 | What If You Didn't Use Your Phone for 30 Days? | 4 | 0.1 | 13% (0:37) | - | - | - |
-| 2026-11-15 | What If India's Population Started Shrinking? | 3732 | 128.7 | 47% (2:14) | 60% | below (0.39) | 0:11 (-23 pts), 4:31 (-13 pts) |
+| 2026-11-15 | What If India's Population Started Shrinking? | 3809 | 131.3 | 47% (2:14) | 60% | below (0.39) | 0:11 (-23 pts), 4:31 (-13 pts) |
 | 2026-11-14 | What If UPI Stopped Working for One Week? | 7 | 0.2 | 6% (0:16) | - | - | - |
 | 2026-11-12 | What If You Woke Up 300 Million Years Ago? | 8 | 0.2 | 45% (2:19) | - | - | - |
 | 2026-11-11 | What If the Sun Vanished for 8 Minutes? | 10 | 0.3 | 16% (0:55) | - | - | - |
-| 2026-11-09 | What If Delhi Was Trapped Under Smog Forever? | 5 | 0.1 | 11% (0:36) | - | - | - |
+| 2026-11-09 | What If Delhi Was Trapped Under Smog Forever? | 7 | 0.2 | 11% (0:36) | - | - | - |
 | 2026-11-09 | What If India Woke Up Without the Himalayas? | 11 | 0.3 | 50% (3:05) | - | - | - |
 | 2026-11-08 | What If the Whole World Lost the Internet for One We | 13 | 0.4 | 35% (1:46) | - | - | - |
 | 2026-11-07 | What If the Moon Disappeared Tomorrow? | KR's What i | 115 | 3.1 | 17% (1:03) | 57% | below (0.18) | 0:26 (-33 pts), 1:00 (-7 pts) |
@@ -34,6 +35,7 @@ Channel: kr's what if explained · 23 subscribers · 23 main videos · 49 Shorts
 
 | Published | Title | Views | Views/day | Avg viewed | Likes per 1k views |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-14 | One Less Day, 40% More Sales? #shorts | 0 | 0.0 | - | - |
 | 2026-12-13 | Why Your Happiest Photo Would Hurt #shorts | 1 | 1.0 | - | 0 |
 | 2026-12-13 | Your Perfect Memory Would Start Lying to You #shorts | 17 | 17.0 | - | 0 |
 | 2026-12-08 | He Sold His Land for an IT Job. Then AI Came. #short | 85 | 14.2 | 40% | 24 |
@@ -67,8 +69,8 @@ Channel: kr's what if explained · 23 subscribers · 23 main videos · 49 Shorts
 | 2026-11-12 | Don't Move. This Bug Has 70 cm Wings #shorts | 38 | 1.2 | 56% | 0 |
 | 2026-11-11 | The Sun Vanished. You Won't Know for 8 Minutes #shor | 39 | 1.2 | 41% | 26 |
 | 2026-11-11 | Noon , but sky full of stars #whatif #reels | 199 | 6.0 | 56% | 5 |
-| 2026-11-10 | If Earth Had Rings, Delhi Nights Never Go Dark #shor | 315 | 9.3 | - | 10 |
 | 2026-11-10 | If Earth Had Rings, Delhi Nights Never Go Dark #shor | 315 | 9.3 | 41% | 10 |
+| 2026-11-10 | Mumbai's Noon Sun Hidden for 80 Days? #shorts | 668 | 19.6 | 45% | 7 |
 | 2026-11-10 | What If the Himalayas Vanished Overnight? #shorts | 1015 | 29.9 | 51% | 8 |
 | 2026-11-09 | Kangchenjunga Vanished From My Window #shorts | 707 | 20.2 | 50% | 6 |
 | 2026-11-09 | What If Delhi's Smog Never Lifted? #shorts | 59 | 1.7 | 60% | 0 |
@@ -89,8 +91,8 @@ Thumbnail click-through: not available from the API (HTTP 400); see YouTube Stud
 ## Patterns
 
 - Main videos, autopilot pipeline (6): median 0.3 views/day, median 30% viewed, median 60% still watching at 0:30.
-- Main videos, before autopilot (17): median 1.1 views/day, median 27% viewed, median 48% still watching at 0:30.
-- Shorts: median 3.5 views/day; best: "India Will Lose 20 Crore People. No War. #shorts" (39.9/day).
+- Main videos, before autopilot (18): median 1.2 views/day, median 27% viewed, median 48% still watching at 0:30.
+- Shorts: median 3.4 views/day; best: "India Will Lose 20 Crore People. No War. #shorts" (39.9/day).
 - 14 of the biggest drops happen in the first minute (at 0:07, 0:09, 0:09, 0:10, 0:11, 0:13): check what is on screen and said there.
 
 How the script stage uses this: open each main video's biggest-drop moments in the script doc, note what was said there, and avoid that pattern in the new hook and chapter openings; repeat what the best Short did.
