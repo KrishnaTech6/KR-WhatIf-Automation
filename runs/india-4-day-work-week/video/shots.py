@@ -217,7 +217,7 @@ def tease_bg(c, t):
     salary_slip(c, W / 2, 620, 1.8, t, 0.0, key="tslip")
     for i in range(3):   # the amount, blurred by torn strips
         torn_strip(c, W / 2, 610 + i * 70, 420, 50, seed=90 + i, color="#CDB68C", rot=(-3 if i % 2 else 2))
-    type_text(c, "₹ ? ? ? ? ?", W / 2, 300, 70, 1.0, color=RED_INK)
+    type_text(c, "₹ ? ? ? ? ?", W / 2, 680, 70, 1.0, color=RED_INK)
 
 
 def s_stall(c, t, t0):
@@ -386,7 +386,7 @@ def SHOTS():
                                     numcard("+39.9%", "sales per employee", T(W2, "forty"), x=W / 2, y=540, w=760, big_size=170)), "cut"),
         (at(W2, "because", -0.2), layer(clip("bored_office", start=6.0), hl("THE MEETING ABOUT THE MEETING", T(W2, "meeting", 1), y=960, size=48)), "cut"),
         (at(W2, "its", -0.2), s_meme2, "cut"),
-        (at(W2, "but", -0.2), layer(clip("monday_office", start=14.0), dim(0.5), hl("SOME BOSSES WANT MORE", T(W2, "bosses"), y=150, size=52),
+        (at(W2, "but", -0.2), layer(clip("monday_office", start=14.0), dim(0.25), hl("SOME BOSSES WANT MORE", T(W2, "bosses"), y=150, size=52),
                                          stamp_at("70 HOURS", T(W2, "seventy"), x=620, y=520, rot=-12), stamp_at("90 HOURS", T(W2, "ninety"), x=1300, y=700, rot=9)), "cut"),
         (at(W2, "so", -0.2), layer(clip("meeting", start=9.0), hl("SO WHO'S RIGHT?", T(W2, "whos"), y=150, size=56)), "cut"),
         (at(W2, "answer", -0.3), s_law, "cut"),
@@ -401,7 +401,7 @@ def SHOTS():
                                    numcard("+1.4%", "revenue", T(M6, "barely"), x=1540, y=560, w=520, h=320, big_size=120, rot=-2, seed=28)), "cut"),
         (at(M6, "people", -0.2), layer(clip("meeting"), hl("NOT WORKING LESS. WASTING LESS.", T(M6, "wasting"), y=960, size=50)), "cut"),
         (at(M6, "if", -0.2), layer(clip("bored_office", start=20.0), hl("THIS MEETING COULD BE A MESSAGE", T(M6, "message"), y=150, size=48),
-                                  stamp_at("LIKE IT = YOUR BOSS SEES IT", T(M6, "like"), x=1060, y=860, color="teal", rot=-4)), "cut"),
+                                  stamp_at("LIKE IT = YOUR BOSS SEES IT", T(M6, "like"), x=1330, y=330, color="teal", rot=-4)), "cut"),
         (at(M6, "tell", -0.3), layer(clip("food_stall", start=6.0), dim(0.5),
                                    numcard("YOUR FRIDAY?", "one word, in the comments", T(M6, "friday"), x=W / 2, y=540, w=900, h=380, big_size=100, rot=-2, seed=29)), "cut"),
         # YEAR 1

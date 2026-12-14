@@ -6,7 +6,7 @@ from art import *  # noqa: F401,F403
 
 VW, VH = 1080, 1920
 HOOK = {"short": "4 DAYS. NOT 5.", "reel": "9 IN 10 NEVER GET IT"}
-SUB = {"short": "+40% sales", "reel": "your Friday off"}
+SUB = {"short": "", "reel": ""}
 FIX = {"forty": "40", "seventy": "70", "nine": "9", "ten": "10", "percent": "%"}
 CAPTIONS = "standard"   # this video: standard (bold possible next time on a number-led vertical)
 
@@ -51,8 +51,8 @@ def v_cal(head, torn_from=None, tape_at=None):
     def f(c, t, t0):
         collage_bg(c, t, W=VW, H=VH)
         torn = 1.0 if torn_from is None else 0.3 + 0.7 * span(t, torn_from, torn_from + 0.8)
-        x0, cw, ch = calendar(c, VW / 2, 800, 0.86, t, torn=torn, taped=span(t, tape_at, tape_at + 0.5) if tape_at else 0.0)
-        marker_circle(c, x0 + 4.5 * cw, 800, cw * 0.9, ch * 0.78, 1.0)
+        x0, cw, ch = calendar(c, VW / 2, 820, 0.95, t, torn=torn, taped=span(t, tape_at, tape_at + 0.5) if tape_at else 0.0)
+        marker_circle(c, x0 + 4.5 * cw, 820, cw * 0.56, ch * 0.62, 1.0)
         headline(c, head, VW / 2, 330, 72, 1.0, seed=4)
     return f
 
@@ -122,7 +122,7 @@ def plan_short(vt):
         native(vt.T("because") - 0.2, vlayer(vclip("bored_office", start=6.0, focus=0.55),
                                               vhl("THE MEETING ABOUT THE MEETING", vt.T("meeting", 1), y=1080, size=44))),
         native(vt.T("now") - 0.2, vlayer(vclip("briefcase_v", start=3.0), vdim(0.3), vhl("SOME BOSSES WANT MORE", vt.T("now"), y=300, size=52),
-                                          lambda c, t, t0: stamp(c, VW / 2, 1240, "70 HOURS", span(t, vt.T("seventy") - 0.1, vt.T("seventy") + 0.15), color="coral", rot=-10))),
+                                          lambda c, t, t0: stamp(c, VW / 2, 600, "70 HOURS", span(t, vt.T("seventy") - 0.1, vt.T("seventy") + 0.15), color="coral", rot=-10))),
         native(vt.T("and") - 0.2, lambda c, t, t0: (collage_bg(c, t, W=VW, H=VH),
                                                      law_book(c, VW / 2, 820, 0.8, t, open_=0.0, key="vlaw"),
                                                      headline(c, "A CATCH NOBODY READS", VW / 2, 330, 56, span(t, vt.T("catch") - 0.2, vt.T("catch") + 0.4), seed=19))),
