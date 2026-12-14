@@ -144,6 +144,50 @@ def history():
     return auto, before
 
 
+BASE_N = 20        # baseline = median views of the last 20 uploads of a track
+MATURE_DAYS = 7    # younger uploads haven't had time; they're judged but don't set the baseline
+HIT_X = 3.0        # a hit = at least 3x the baseline (Krishna, 14 Dec 2026)
+STREAK_N = 5       # after a hit, the next 5 uploads repeat its format
+FLOP_ROW = 5       # 5 mature uploads in a row below baseline = change the idea, not the posting time
+
+
+def baseline_and_hits(mains, shorts):
+    """Krishna, 14 Dec 2026: judge every upload against the channel's own normal, not big channels.
+    Baseline = median views of the last 20 mature uploads per track; hit = >= 3x that. Hits come in
+    streaks, so the next 5 uploads after a hit copy its format with a new twist; a row of flops means
+    change the idea, never the posting time. vids are newest first."""
+    L = ["", "## Baseline and hits", "",
+         f"Baseline = median views of the last {BASE_N} uploads at least {MATURE_DAYS} days old. "
+         f"Hit = {HIT_X:g}x baseline or more. Topic picks and scripts read this section.", ""]
+    for name, vids in (("Main videos", mains), ("Shorts", shorts)):
+        mature = [v for v in vids if v["age"] >= MATURE_DAYS][:BASE_N]
+        if len(mature) < 5:
+            L.append(f"- {name}: not enough uploads yet for a baseline.")
+            continue
+        base = max(1.0, statistics.median(v["views"] for v in mature))
+        hits = [v for v in vids if v["views"] >= HIT_X * base]
+        L.append(f"- {name}: baseline {base:g} views ({len(mature)} uploads); hits = {HIT_X * base:g}+ views.")
+        for v in hits[:6]:
+            early = " (early, under 7 days)" if v["age"] < MATURE_DAYS else ""
+            L.append(f"  - HIT {v['views'] / base:.0f}x: \"{v['title'][:70]}\" ({v['published'][:10]}, {v['views']} views){early}")
+        if hits:
+            since = vids.index(hits[0])
+            if since < STREAK_N:
+                L.append(f"  - STREAK OPEN: the latest hit was {since} upload(s) ago. The next {STREAK_N - since} "
+                         f"{name.lower()} should copy its format and kind of idea with a new twist, not jump to something new.")
+            else:
+                L.append(f"  - No open streak: the latest hit was {since} uploads ago.")
+        row = 0
+        for v in (v for v in vids if v["age"] >= MATURE_DAYS):
+            if v["views"] >= base:
+                break
+            row += 1
+        if row >= FLOP_ROW:
+            L.append(f"  - ROW OF FLOPS: the last {row} mature uploads are all below baseline. Change the idea "
+                     "(format, kind of topic, first second), not the posting time.")
+    return L
+
+
 def summarize(d, today=None):
     today = today or date.today()
     vids = sorted(d["videos"], key=lambda v: v["published"], reverse=True)
@@ -181,6 +225,8 @@ def summarize(d, today=None):
             L.append(f"| {v['title'][:52]} | {v['impressions']} | {v['ctr'] * (100 if v['ctr'] < 1 else 1):.1f}% |")
     elif d["analytics"] == "ok":
         L += ["", f"Thumbnail click-through: {d.get('ctr')}."]
+
+    L += baseline_and_hits(mains, shorts)
 
     # ---- patterns (numbers only; the script stage interprets them)
     L += ["", "## Patterns", ""]

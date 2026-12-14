@@ -15,7 +15,10 @@ from . import ctx
 VENDOR = os.path.join(ctx.TOOLS, "vendor", "ig")
 MOODS = {"soft", "neutral", "wonder", "deep", "tense", "dramatic", "warm", "playful", "deadpan"}
 LENGTHS = {"3-4 min": (480, 580), "4-5 min": (620, 720), "8-10 min": (1250, 1500)}
-VERTICAL_WORDS = {"short": (115, 145), "reel": (80, 105)}
+# Krishna, 14 Dec 2026: a vertical is as long as its story needs, not one second longer (3,098-Shorts study:
+# 35-60 s did slightly worse than normal, under 20 s or over 90 s made almost no difference). So no target band:
+# only a floor (a complete micro-story) and a padding alarm past ~90 s.
+VERTICAL_WORDS = {"short": (40, 240), "reel": (40, 240)}
 
 
 class Report:
@@ -255,7 +258,8 @@ def script(R):
         _, vb = read(job)
         vl = [l for x in vb for l in x["lines"]]
         n = len(_spoken_words(vl))
-        R.ok(a <= n <= b, f"{job} words", f"{n} (target {a}-{b}), ~{_est_seconds(vl, 160):.0f} s", "WARN")
+        R.ok(a <= n <= b, f"{job} words", f"{n}, ~{_est_seconds(vl, 160):.0f} s (no target length: as long as the story "
+             f"needs; under {a} words is too thin, over {b} is probably padded)", "WARN")
         f1 = _first_sentence(vl)
         R.ok(len(f1) <= 7, f"{job} line 1", f"{len(f1)} words: {' '.join(f1)[:60]!r} (under 2 s)", "WARN")
         hp = os.path.join(ctx.SCRIPT, f"hooks_{job}.txt")
@@ -434,7 +438,13 @@ def text(R):
              "(YouTube needs 0:00 first and at least 3)")
         for i, s in enumerate(u.get("shorts", [])):
             R.ok("{MAIN_URL}" in s["description"], f"short {i + 1} link", "description links the main video ({MAIN_URL})", "WARN")
-            R.ok(len(s["title"]) <= 60, f"short {i + 1} title", f"{len(s['title'])} chars (max 60)", "WARN")
+            words = re.sub(r"\s*#\w+", "", s["title"]).strip()
+            tags = re.findall(r"#\w+", s["title"])
+            R.ok(len(words) <= 60 and len(s["title"]) <= 100, f"short {i + 1} title",
+                 f"{len(words)} chars before hashtags (max 60), {len(s['title'])} in all (max 100)", "WARN")
+            # Krishna, 14 Dec 2026: hashtags in the Shorts title did ~5% better than the channel's normal
+            R.ok(len(tags) >= 2 and "#shorts" in [t.lower() for t in tags], f"short {i + 1} hashtags",
+                 f"{' '.join(tags) or 'none'} (want #shorts plus 1-2 topic tags, e.g. #whatif #india)", "WARN")
     pk = os.path.join(ctx.RUN, "publish", "package.json")
     if os.path.exists(pk):
         any_ = True
