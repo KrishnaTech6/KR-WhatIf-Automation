@@ -1,0 +1,24 @@
+TITLE: What If India Had a 4-Day Work Week? — Short
+LANG: en
+ENGINE: aiawaaz
+KEY_BEATS: hook
+HARD_CUT_BEFORE:
+
+[Hook | dramatic]
+You work four days, not five.
+Sales per worker jump nearly forty percent.
+That really happened. Microsoft Japan shut every office, every Friday, for a whole month. Same full pay.
+
+[The trick | playful]
+So how? (breath)
+The meetings.
+Shorter. Fewer people in each one. Quick chats, instead of long emails.
+Because a big part of your week isn't work. It's waiting... for the meeting about the meeting.
+
+[The turn | tense]
+Now picture India. Some bosses here want seventy hours a week.
+And India's new labour law already allows a four-day week... with a catch almost nobody reads. (pause 0.8 reveal)
+
+[Loop | neutral]
+The whole story, week by week, is on the channel.
+Because sometimes, the fastest way to do more... is to work four days, not five.

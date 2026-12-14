@@ -1,0 +1,68 @@
+TITLE: What If India Had a 4-Day Work Week?
+LANG: en
+ENGINE: aiawaaz
+KEY_BEATS: hook, twist
+HARD_CUT_BEFORE: twist
+
+[Hook | tense]
+Friday is cancelled. Forever.
+India just got a four-day work week.
+Same salary. Three-day weekends, every week. (pause 0.8 reveal)
+Somebody pays for it. Your boss... your city... or you.
+
+[Week one - the long weekend | playful]
+Week one. Friday morning. No alarm.
+You wake up at ten, and the house feels like a holiday.
+By Thursday night, the highways out of Mumbai and Delhi are jammed.
+Add it up, and one Friday becomes fifty-two extra days off a year. (pause 1.2 music)
+{tense} Then Monday comes. And your manager asks the only question that matters.
+Who is doing Friday's work?
+
+[Week two - the meeting | neutral]
+Week two. And here's the strange part.
+Microsoft Japan once tried this. It shut every office, every Friday, for a whole month.
+Same pay. Shorter meetings. Fewer people in each one.
+{wonder} Sales per employee... went up nearly forty percent. (pause 0.8 reveal)
+{playful} Because a lot of your week isn't work. It's the meeting... about the meeting.
+{neutral} But some of India's biggest bosses want the opposite. Seventy hours a week. One even said ninety.
+So who's right? (breath) The answer is hiding in a law India has already passed... that almost nobody has read.
+
+[Month six - the test | wonder]
+Month six. Now it isn't one company. It's sixty-one.
+That's how many British companies tried exactly this, with full pay.
+At the end... fifty-six of them said they'd keep it.
+Belgium went further. Workers there won the right to ask for a full week... squeezed into four days.
+Sick days crashed. Fewer people quit. And the money coming in barely moved.
+People weren't working less. They were wasting less. (pause 1.2 music)
+{warm} If you've ever sat through a meeting that should have been a message... a like helps this reach your boss.
+And tell me in the comments. What would you do with your Friday? One word.
+
+[Year one - the stall outside | warm]
+Year one. And here's who nobody asked.
+About nine out of ten Indian workers are in informal jobs. No office. No H R... and nobody to give them a Friday.
+Think of the food stall outside your office. Every lunchtime, a queue.
+{dramatic} Now your office is shut on Fridays. (beat)
+His Friday... is empty.
+The nurse, the train driver, the delivery rider. Someone works your Friday... so you can rest.
+{warm} Your long weekend is built on somebody's long week.
+
+[The twist - twelve hours | deep]
+Now the part nobody tells you.
+This isn't really a what if. (beat)
+India's new labour codes, in force since late twenty twenty-five, already allow a four-day week.
+But read the small print. (pause 0.8 reveal)
+Four days... of up to twelve hours each, breaks included.
+The same forty-eight-hour weekly limit. Just squeezed into fewer days.
+I ran the numbers for Bengaluru. A ten-kilometre ride home in the evening... about forty-five minutes.
+Twelve hours at work, the ride both ways... about thirteen and a half hours out of the house.
+[softly] Ten and a half left, for sleep, food... and everyone you love. (pause 1.5 weight)
+You didn't get a day off. You just moved it.
+{warm} One country did it the other way. Iceland didn't squeeze the hours. It cut them.
+Down to about thirty-five hours a week, same pay. The work still got done.
+Today, almost nine in ten workers there have shorter hours... or the right to ask for them.
+
+[Friday again | warm]
+Remember that Friday morning? No alarm. The quiet house.
+So be honest. Four twelve-hour days for a three-day weekend... yes or no? Tell me below.
+There's a new What If every couple of days. Subscribe, so the next one finds you.
+Next time: what if everyone could see your salary? (breath) But that story... is for the next What If.

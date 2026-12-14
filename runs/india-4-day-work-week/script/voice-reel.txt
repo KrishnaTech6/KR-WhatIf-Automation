@@ -1,0 +1,17 @@
+TITLE: What If India Had a 4-Day Work Week? — Reel
+LANG: en
+ENGINE: aiawaaz
+KEY_BEATS: hook
+HARD_CUT_BEFORE:
+
+[Hook | tense]
+Nine in ten Indian workers... would never get your Friday off.
+
+[The stall | warm]
+Picture the food stall outside your office. Every lunchtime, a queue.
+Now India moves to a four-day work week, and your office shuts on Fridays. (beat)
+His Friday... is empty.
+The nurse. The train driver. The delivery rider. Most of India works informal jobs, with nobody to give them a Friday.
+Someone works your Friday... so you can rest. (pause 1.0 weight)
+Your long weekend... is built on somebody's long week.
+Full story on YouTube: K R's What If Explained.

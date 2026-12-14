@@ -100,8 +100,20 @@
    "note": "Voice: Krishna's own recording. Scheduled (times set by Krishna): YouTube main 26 Nov 14:05 IST, Short 16:30, Reel 19:30; Instagram tasks trig_01MeWXskwiQWBFnwGZkqtRsa (short 16:30), trig_013NeqjQ63qez5ht3Vvx1UEt (reel 19:30). Run files on branch claude/every-indian-1-crore. Instagram Short posted 26 Nov 16:32 IST. Instagram Reel posted 26 Nov 19:31 IST.",
    "instagram": [
     "https://www.instagram.com/reel/DgM83JrKYSQ/",
-  "https://www.instagram.com/reel/DgNRbHXTXkI/"
+    "https://www.instagram.com/reel/DgNRbHXTXkI/"
    ]
+  },
+  {
+   "slug": "india-4-day-work-week",
+   "title": "What If India Had a 4-Day Work Week?",
+   "status": "published",
+   "date": "2026-12-14",
+   "youtube": "https://youtu.be/FrM4xMPzMCQ",
+   "shorts": [
+    "https://youtube.com/shorts/SZAQPurWrhc",
+    "https://youtube.com/shorts/OjVOZbpK4qI"
+   ],
+   "note": "Scheduled via vidIQ (random test times incl. new night windows): YT main 14 Dec 11:09 AM IST, Short YT 15 Dec 12:42 AM, Reel YT 16 Dec 11:25 AM; IG Short 15 Dec 11:23 PM, IG Reel 16 Dec 01:26 AM. Files on branch release-files/india-4-day-work-week (Release API blocked)."
   }
  ]
 }
