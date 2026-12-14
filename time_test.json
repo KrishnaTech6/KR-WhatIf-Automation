@@ -195,6 +195,41 @@
    "track": "ig",
    "at": "2026-11-26T19:30+05:30",
    "window": "19-22"
+  },
+  {
+   "slug": "india-4-day-work-week",
+   "kind": "main",
+   "track": "yt_main",
+   "at": "2026-12-14T11:09+05:30",
+   "window": "10-13"
+  },
+  {
+   "slug": "india-4-day-work-week",
+   "kind": "short",
+   "track": "yt_short",
+   "at": "2026-12-15T00:42+05:30",
+   "window": "00-03"
+  },
+  {
+   "slug": "india-4-day-work-week",
+   "kind": "short",
+   "track": "ig",
+   "at": "2026-12-15T23:23+05:30",
+   "window": "22-24"
+  },
+  {
+   "slug": "india-4-day-work-week",
+   "kind": "reel",
+   "track": "yt_short",
+   "at": "2026-12-16T11:25+05:30",
+   "window": "10-13"
+  },
+  {
+   "slug": "india-4-day-work-week",
+   "kind": "reel",
+   "track": "ig",
+   "at": "2026-12-16T01:26+05:30",
+   "window": "00-03"
   }
  ],
  "results": [
