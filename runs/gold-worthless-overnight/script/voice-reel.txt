@@ -1,0 +1,20 @@
+TITLE: What If Gold Became Worthless Overnight? — Reel
+LANG: en
+ENGINE: aiawaaz
+KEY_BEATS: hook
+HARD_CUT_BEFORE:
+
+[Hook | wonder]
+Only one cube, twenty-two metres wide. That's all the gold you've ever seen.
+In fact, it's all the gold humans have ever mined.
+Smaller than a block of flats.
+
+[The turn | soft]
+And most of it doesn't do anything. It sits in jewellery boxes and vaults.
+Only about five percent of the gold bought each year goes into electronics.
+So why is your mother's gold worth so much? (breath)
+Because everyone agreed it was. (pause 1.0 weight)
+
+[The question | warm]
+So what happens on the morning everyone stops agreeing?
+Full story on YouTube. K R's What If Explained.
