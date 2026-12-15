@@ -18,7 +18,7 @@ Settings: **global angle with an India lens** · English · 4–5 min · **memes
 | --- | --- | --- |
 | Indian households hold more gold than the world's top 10 central banks combined | ~$5 trillion (ASSOCHAM, Apr 2026); ~25,000 t (HSBC) | [Tribune / ANI](https://www.tribuneindia.com/news/business/indian-household-gold-holdings-larger-that-combined-gold-reserves-of-top-10-central-banks-says-assocham/), [Angel One](https://www.angelone.in/news/commodities/indian-households-own-5-trillion-in-gold-surpassing-top-10-central-banks-combined-assocham), [Business Standard (HSBC)](https://www.business-standard.com/finance/news/india-s-household-gold-holdings-surpass-reserves-of-top-10-central-banks-125032801144_1.html) |
 | Central banks hold nearly a fifth of all gold | ~39,300 t of 224,200 t = 18% (end Q3 2026) | [World Gold Council](https://www.gold.org/goldhub/data/how-much-gold), [WGC reserves page](https://www.gold.org/goldhub/data/gold-reserves-by-country) |
-| Fort Knox: more than four and a half thousand tonnes | 147,341,858 troy oz ≈ 4,583 t (calc: oz ÷ 32,150.7) | [US Mint](https://www.usmint.gov/about/mint-tours-facilities/fort-knox), [FRED](https://fred.stlouisfed.org/series/FKKYGTA) |
+| Fort Knox holds much of America's gold | 147.3 m of 248.0 m troy oz at US Mint sites = 59% (calc); ≈ 4,583 t | [US Mint](https://www.usmint.gov/about/mint-tours-facilities/fort-knox), [FRED](https://fred.stlouisfed.org/series/FKKYGTA) |
 | US books its gold at $42.22/oz | $42 2/9 since 1973 | [US Mint](https://www.usmint.gov/about/mint-tours-facilities/fort-knox), [Federal Reserve FAQ](https://www.federalreserve.gov/faqs/does-the-federal-reserve-own-or-hold-gold.htm) |
 | Dollar–gold link cut on 15 August 1971 | $35/oz before | [Federal Reserve History](https://www.federalreservehistory.org/essays/gold-convertibility-ends), [Fed FAQ](https://www.federalreserve.gov/faqs/does-the-federal-reserve-own-or-hold-gold.htm) |
 | Gold loans in India: about ₹23 lakh crore | ₹23.3 lakh crore (CRIF, Sep 2026); ~₹23 lakh crore (Ind-Ra) | [Outlook Money](https://www.outlookmoney.com/personal-finance/gold-loans-cross-rs-23-lakh-crore-as-borrowers-take-bigger-loans-against-jewellery), [Business Today](https://www.businesstoday.in/latest/economy/story/gold-loans-account-for-one-fourth-of-indias-retail-credit-growth-is-the-gold-crash-a-warning-for-lenders-571155-2026-12-04) |
@@ -33,7 +33,20 @@ Settings: **global angle with an India lens** · English · 4–5 min · **memes
 
 **Myth busted:** "Your money is backed by gold." That link ended on 15 August 1971; notes run on trust.
 
-**The thought experiment's assumption** (said once, after minute one): a lab finds a way to make gold as cheap as steel.
+**The thought experiment's assumption** (said once, after minute one): a lab learns to make gold by the tonne, as cheap as steel. Gold keeps its use, but as savings it's worth nothing; that's why "Gold gets useful" follows.
+
+**Second review (15 Dec, after Krishna shared a ChatGPT review + Claude's own read):**
+- applied: the hook now says "Not fake. Not stolen." (the mystery, still under 15 s)
+- applied: the premise is consistent: gold is as cheap as steel, so it's worthless as savings but still useful
+- applied: "So who else is stuck holding it? Governments." leads into the facts
+- applied: the $42 joke no longer implies America escapes the loss
+- applied: the Fort Knox tonnes are cut (too many numbers in 30 s)
+- applied: the comment prompt is now "If gold were cheaper than steel, what would you make first?" and the like moved after the cube
+- applied: "twelve trillion dollars of market value... gone, on paper"
+- applied: the Short no longer contradicts the main video on loans
+- applied: on-screen notes for global viewers ($ value of the loans, 15 August = India's Independence Day)
+- rejected: an "Imagine waking up tomorrow…" opener (a warm-up the minute-one rules cut) and "kept for 30 years" (an invented number)
+- noted for ✅2: give the collage breathing room with plain footage between busy frames
 
 **Fact check:** a separate agent re-checked 14 claims blind and found 13 PASS and 1 PARTIAL, both fixed. The partial was central banks' "about a fifth" → "nearly a fifth" (18%). The agent also passed the fall (in dollars; it's ~28% in rupees), so the line now says "about a third of its price in dollars". Its note: the "top 10 central banks" comparison holds, but by a thin margin (~25,000 t vs ~24,000–24,500 t). Two sources make it (ASSOCHAM 2026, HSBC 2025).
 
@@ -80,11 +93,11 @@ Left out after research: Britain's 1999 gold sale (the outro ran over 30 s, and 
 
 > Your mother's gold bangles... are worth nothing.
 >
-> All the gold on Earth just became worthless. Overnight.
+> Not fake. Not stolen. All the gold on Earth just became worthless. Overnight.
 >
 > For millions of families, that was the savings.
 >
-> And a smaller version of this... has already started.
+> A smaller version... has already started.
 
 - **Tone:** Tense, close.
 - **Scenes:**
@@ -125,15 +138,17 @@ Left out after research: Britain's 1999 gold sale (the outro ran over 30 s, and 
 
 ### Hour 3 — the vaults (0:52–1:46)
 
-> Hour three. Let's say the reason is simple. A lab found a way to make gold as cheap as steel.
+> Hour three. Let's say a lab learned to make gold by the tonne, as cheap as steel. As savings, it's now worth nothing.
+>
+> So who else is stuck holding it? Governments.
 >
 > The world's central banks hold nearly a fifth of all the gold ever mined.
 >
-> America keeps more than four and a half thousand tonnes in one place. Fort Knox.
+> America keeps much of its gold in one place. Fort Knox.
 >
 > And here's the funny part. On its own books, America still values that gold at forty-two dollars an ounce.
 >
-> So on its books... America barely notices.
+> So on its books... nothing changes. In the real world, it just lost its value like everyone else's.
 >
 > But wait. Doesn't your money need gold behind it?
 >
@@ -155,7 +170,7 @@ Left out after research: Britain's 1999 gold sale (the outro ran over 30 s, and 
   8. Collage: a 15 August 1971 newspaper-style strip (no real masthead) "GOLD WINDOW CLOSED"; a little Indian flag pin on the date for the coincidence.
   9. Footage: a hand pulling a note out of a wallet.
 - **Sound:** Marimba groove; comic hit on the meme; a typewriter tick on the 1971 strip.
-- **On-screen text:** "Thought experiment: gold = cheap as steel" · "Fort Knox ≈ 4,583 t" · "$42.22 / oz (on the books)" · "15 Aug 1971"
+- **On-screen text:** "Thought experiment: gold = cheap as steel" · "Fort Knox" · "$42.22 / oz (on the books)" · "15 Aug 1971 (India's Independence Day too)"
 
 ### Day 1 — the loan (1:47–2:17)
 
@@ -179,7 +194,7 @@ Left out after research: Britain's 1999 gold sale (the outro ran over 30 s, and 
   4. Collage: a loan file; the stamp "SECURED" peels off and flutters away.
   5. Footage: an office worker at a desk, head in hands, at night (the lender side).
 - **Sound:** Contrabass pulse + timpani; paper-peel sound on the stamp.
-- **On-screen text:** "₹23 lakh crore in gold loans" · "SECURED → ?"
+- **On-screen text:** "₹23 lakh crore in gold loans" + a small "≈ $ … billion" line for global viewers (rate checked at ✅2) · "SECURED → ?"
 
 ### Week 1 — cheap gold (2:18–3:32)
 
@@ -195,15 +210,15 @@ Left out after research: Britain's 1999 gold sale (the outro ran over 30 s, and 
 >
 > Now engineers can. Chips, cables, connectors... gold everywhere.
 >
-> If you just looked at your phone a little differently, hit like. It helps this reach someone with gold in their locker.
->
-> And tell me in the comments. What would you make from cheap gold? One word.
+> And tell me in the comments. If gold were cheaper than steel, what would you make first? One word.
 >
 > Which leaves the question the world always skipped. Why was gold ever valuable?
 >
 > Every bit of gold ever mined... all of it... would fit in one cube, about twenty-two metres on each side.
 >
 > About as tall as a seven-storey building. That's everything.
+>
+> If that cube surprised you, hit like. It helps this reach someone with gold in their locker.
 >
 > And most of it never did anything. It sat in jewellery boxes and vaults.
 >
@@ -236,7 +251,7 @@ Left out after research: Britain's 1999 gold sale (the outro ran over 30 s, and 
 >
 > Then it started falling. By December, it had lost about a third of its price in dollars.
 >
-> Not to zero. But on paper, more than twelve trillion dollars... gone.
+> Not to zero. But more than twelve trillion dollars of market value... gone, on paper.
 >
 > And in India, some lenders are already asking families to add more gold to their loans... or pay part of the loan back.
 >
@@ -319,7 +334,7 @@ Left out after research: Britain's 1999 gold sale (the outro ran over 30 s, and 
 
 ## Retention map
 
-616 words, ~4:40 with pauses (AI Awaaz plan: ~224 s of speech; timeline estimate 279 s). If long, cut first: "Not billionaires. Not banks.", then "So on its books… America barely notices."
+640 words, ~4:50 with pauses (timeline estimate 290 s). If long, cut first: "Not billionaires. Not banks.", then "So who else is stuck holding it? Governments."
 
 | Time | Line | Job | Energy |
 | --- | --- | --- | --- |
@@ -338,7 +353,7 @@ Left out after research: Britain's 1999 gold sale (the outro ran over 30 s, and 
 | 0:59 | Central banks hold nearly a fifth… | A | low |
 | 1:04 | Fort Knox… | A | low |
 | 1:09 | …forty-two dollars an ounce. | P (joke) | low |
-| 1:16 | America barely notices. | P | low |
+| 1:16 | On its books nothing changes; in the real world it lost its value too. | P | low |
 | 1:19 | Doesn't your money need gold behind it? (MEME 1) | C | low |
 | 1:24 | In movies… In reality… 1971, 15 August | P (myth) | low |
 | 1:38 | It needs people to trust it. | P | low |
@@ -353,10 +368,10 @@ Left out after research: Britain's 1999 gold sale (the outro ran over 30 s, and 
 | 2:29 | …a thirtieth of a gram. | P | low |
 | 2:33 | Never rusts… couldn't afford to use it. | A | low |
 | 2:40 | Gold everywhere. (MEME 2) | P | low |
-| 2:45 | Like line | — (CTA) | low |
-| 2:52 | Comment prompt 1 | — (CTA) | low |
+| 2:45 | Comment prompt 1 (what would you make first?) | — (CTA) | low |
 | 2:57 | Why was gold ever valuable? (MEME 3) | C | high |
 | 3:02 | …one cube, twenty-two metres… seven storeys. | P | high |
+| 3:10 | Like line (after the cube) | — (CTA) | low |
 | 3:13 | …never did anything. | A | high |
 | 3:18 | …because everyone agreed it was. | P | high |
 | 3:28 | And agreement… can change. | C | high |
@@ -380,13 +395,13 @@ Left out after research: Britain's 1999 gold sale (the outro ran over 30 s, and 
 - 0:47 loop 2 "That smaller version? It happened in twenty twenty-six. And it's closer to your home than you think."
 
 **CTAs:**
-- like at ~2:45 (~58%, right after the phone payoff)
-- subscribe at ~4:28
-- comments at ~2:52 (one word) and ~4:23 (sell/hold)
+- like at ~3:10 (right after the cube payoff)
+- subscribe at ~4:30
+- comments at ~2:45 (one word) and ~4:25 (sell/hold)
 
 ## YouTube Short (the shock: Indian homes vs central banks)
 
-~35 s, 90 words, hook score 84 ("Not a bank. Your mother's gold beats 10 central banks."). It loops: the last line "Because the biggest gold vault on Earth… is not a bank." flows into "Not a bank." It doesn't reveal the main twist (the 2026 fall); it only teases "already started".
+~36 s, 95 words, hook score 84 ("Not a bank. Your mother's gold beats 10 central banks."). It loops: the last line "Because the biggest gold vault on Earth… is not a bank." flows into "Not a bank." It doesn't reveal the main twist (the 2026 fall); it only teases "already started".
 
 | Time | Voiceover | Visual (9:16) | On-screen text |
 | --- | --- | --- | --- |
@@ -394,7 +409,7 @@ Left out after research: Britain's 1999 gold sale (the outro ran over 30 s, and 
 | 0:04 | Add up every locker in India… more gold than the world's top ten central banks, combined. | `vcount`/bars: one tall "Indian homes" stack vs ten small stacks | Indian homes > top 10 central banks |
 | 0:12 | So if gold became worthless overnight… the first to lose wouldn't be bankers. | Bangles on red velvet turning grey (portrait) | GOLD = WORTHLESS? |
 | 0:18 | It would be families. Bangles, chains, wedding coins. | `vclip` bangles_box / jewellery boxes | — |
-| 0:22 | And the loans pledged against them. | Collage loan file, "SECURED" stamp peeling | — |
+| 0:22 | Even the loans pledged against it... suddenly have nothing behind them. | Collage loan file, "SECURED" stamp peeling | — |
 | 0:26 | The scariest part? A smaller version of that morning… has already started. | Gold rate board, one digit flipping down; slow push | ALREADY STARTED |
 | 0:30 | The whole story, hour by hour, is on the channel. Because the biggest gold vault on Earth… is not a bank. | Back towards frame 0's locker (loop) | Full story on the channel |
 

@@ -9,8 +9,8 @@
     {
      "idx": 1,
      "title": "gold-worthless-overnight main 01 Hook",
-     "chars": 207,
-     "text": "Your mother's gold bangles... are worth nothing. All the gold on Earth just became worthless. Overnight. For millions of families, that was the savings. <break time=\"0.8s\"/> And a smaller version of this... has already started.",
+     "chars": 217,
+     "text": "Your mother's gold bangles... are worth nothing. Not fake. Not stolen. All the gold on Earth just became worthless. Overnight. For millions of families, that was the savings. <break time=\"0.8s\"/> A smaller version... has already started.",
      "sents": [
       0,
       1,
@@ -18,7 +18,9 @@
       3,
       4,
       5,
-      6
+      6,
+      7,
+      8
      ]
     },
     {
@@ -27,8 +29,6 @@
      "chars": 452,
      "text": "Nine A M. The jeweller weighs your mother's bangles... then slides them back across the glass. He isn't buying. Nobody is. So who loses the most when gold dies? <break time=\"0.35s\"/> It isn't who you think. Not billionaires. Not banks. The biggest gold vault on Earth... is Indian homes. Indian families hold more gold than the world's top ten central banks put together. <break time=\"1.0s\"/> That smaller version? It happened in twenty twenty-six. And it's closer to your home than you think.",
      "sents": [
-      7,
-      8,
       9,
       10,
       11,
@@ -41,17 +41,17 @@
       18,
       19,
       20,
-      21
+      21,
+      22,
+      23
      ]
     },
     {
      "idx": 3,
      "title": "gold-worthless-overnight main 03 Hour three - the vaults",
-     "chars": 672,
-     "text": "Hour three. Let's say the reason is simple. A lab found a way to make gold as cheap as steel. The world's central banks hold nearly a fifth of all the gold ever mined. America keeps more than four and a half thousand tonnes in one place. Fort Knox. And here's the funny part. On its own books, America still values that gold at forty-two dollars an ounce. So on its books... America barely notices. But wait. Doesn't your money need gold behind it? In movies, every note is backed by gold in a vault. In reality, America cut that link in nineteen seventy-one. On the fifteenth of August, of all days. The note in your wallet doesn't need gold. It needs people to trust it. <break time=\"1.0s\"/>",
+     "chars": 774,
+     "text": "Hour three. Let's say a lab learned to make gold by the tonne, as cheap as steel. As savings, it's now worth nothing. So who else is stuck holding it? Governments. The world's central banks hold nearly a fifth of all the gold ever mined. America keeps much of its gold in one place. Fort Knox. And here's the funny part. On its own books, America still values that gold at forty-two dollars an ounce. So on its books... nothing changes. In the real world, it just lost its value like everyone else's. But wait. Doesn't your money need gold behind it? In movies, every note is backed by gold in a vault. In reality, America cut that link in nineteen seventy-one. On the fifteenth of August, of all days. The note in your wallet doesn't need gold. It needs people to trust it. <break time=\"1.0s\"/>",
      "sents": [
-      22,
-      23,
       24,
       25,
       26,
@@ -66,7 +66,12 @@
       35,
       36,
       37,
-      38
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
      ]
     },
     {
@@ -75,30 +80,25 @@
      "chars": 402,
      "text": "Day one. Now it gets personal. Millions of bangles like your mother's aren't in lockers at all. They're pledged for loans. Gold loans in India have grown to about twenty-three lakh crore rupees. Today, the gold behind every one of those loans is worth nothing. The loans don't disappear. But the thing that made them safe... just did. Suddenly, the ones sweating aren't the borrowers. It's the lenders. <break time=\"1.0s\"/>",
      "sents": [
-      39,
-      40,
-      41,
-      42,
-      43,
       44,
       45,
       46,
       47,
       48,
-      49
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
      ]
     },
     {
      "idx": 5,
      "title": "gold-worthless-overnight main 05 Week one - cheap gold",
-     "chars": 1004,
-     "text": "Week one. And something nobody expected happens. Gold gets... useful. Only about five percent of the gold bought each year goes into electronics. Your phone holds about a thirtieth of a gram. Gold never rusts, and it carries electricity beautifully. We just couldn't afford to use much of it. Now engineers can. Chips, cables, connectors... gold everywhere. If you just looked at your phone a little differently, hit like. It helps this reach someone with gold in their locker. And tell me in the comments. What would you make from cheap gold? One word. Which leaves the question the world always skipped. Why was gold ever valuable? Every bit of gold ever mined... all of it... would fit in one cube, about twenty-two metres on each side. About as tall as a seven-storey building. That's everything. [thoughtful] And most of it never did anything. It sat in jewellery boxes and vaults. So gold was never valuable because of what it does. It was valuable because everyone agreed it was. <break time=\"1.0s\"/> And agreement... can change.",
+     "chars": 1000,
+     "text": "Week one. And something nobody expected happens. Gold gets... useful. Only about five percent of the gold bought each year goes into electronics. Your phone holds about a thirtieth of a gram. Gold never rusts, and it carries electricity beautifully. We just couldn't afford to use much of it. Now engineers can. Chips, cables, connectors... gold everywhere. And tell me in the comments. If gold were cheaper than steel, what would you make first? One word. Which leaves the question the world always skipped. Why was gold ever valuable? Every bit of gold ever mined... all of it... would fit in one cube, about twenty-two metres on each side. About as tall as a seven-storey building. That's everything. If that cube surprised you, hit like. It helps this reach someone with gold in their locker. [thoughtful] And most of it never did anything. It sat in jewellery boxes and vaults. So gold was never valuable because of what it does. It was valuable because everyone agreed it was. <break time=\"1.0s\"/> And agreement... can change.",
      "sents": [
-      50,
-      51,
-      52,
-      53,
-      54,
       55,
       56,
       57,
@@ -122,26 +122,31 @@
       75,
       76,
       77,
-      78
+      78,
+      79,
+      80,
+      81,
+      82,
+      83
      ]
     },
     {
      "idx": 6,
      "title": "gold-worthless-overnight main 06 Twist - the crash",
-     "chars": 417,
-     "text": "Here's the part that isn't a what if. In January twenty twenty-six, gold hit the highest price in its history. Then it started falling. By December, it had lost about a third of its price in dollars. Not to zero. But on paper, more than twelve trillion dollars... gone. [serious] And in India, some lenders are already asking families to add more gold to their loans... or pay part of the loan back. Day one... in slow motion. <break time=\"1.0s\"/>",
+     "chars": 433,
+     "text": "Here's the part that isn't a what if. In January twenty twenty-six, gold hit the highest price in its history. Then it started falling. By December, it had lost about a third of its price in dollars. Not to zero. But more than twelve trillion dollars of market value... gone, on paper. [serious] And in India, some lenders are already asking families to add more gold to their loans... or pay part of the loan back. Day one... in slow motion. <break time=\"1.0s\"/>",
      "sents": [
-      79,
-      80,
-      81,
-      82,
-      83,
       84,
       85,
       86,
       87,
       88,
-      89
+      89,
+      90,
+      91,
+      92,
+      93,
+      94
      ]
     },
     {
@@ -150,18 +155,18 @@
      "chars": 345,
      "text": "Your mother takes her bangles home. Same weight. Same shine. Only the promise changed. And the money in your wallet runs on the same promise. <break time=\"0.8s\"/> Your family's gold, after this year's fall. Sell, or hold? One word. Subscribe, so the next one finds you. Next time: what if your bank account froze tomorrow? But that story... is for the next What If.",
      "sents": [
-      90,
-      91,
-      92,
-      93,
-      94,
       95,
       96,
       97,
       98,
       99,
       100,
-      101
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
      ]
     }
    ]
@@ -184,8 +189,8 @@
     {
      "idx": 2,
      "title": "gold-worthless-overnight short 02 The turn",
-     "chars": 247,
-     "text": "So if gold became worthless overnight... the first to lose wouldn't be bankers. It would be families. Bangles, chains, wedding coins. And the loans pledged against them. <break time=\"0.8s\"/> The scariest part? A smaller version of that morning... has already started.",
+     "chars": 283,
+     "text": "So if gold became worthless overnight... the first to lose wouldn't be bankers. It would be families. Bangles, chains, wedding coins. Even the loans pledged against it... suddenly have nothing behind them. <break time=\"0.8s\"/> The scariest part? A smaller version of that morning... has already started.",
      "sents": [
       4,
       5,
@@ -194,7 +199,8 @@
       8,
       9,
       10,
-      11
+      11,
+      12
      ]
     },
     {
@@ -203,9 +209,9 @@
      "chars": 107,
      "text": "The whole story, hour by hour, is on the channel. Because the biggest gold vault on Earth... is not a bank.",
      "sents": [
-      12,
       13,
-      14
+      14,
+      15
      ]
     }
    ]
@@ -252,6 +258,6 @@
    ]
   }
  },
- "chars": 4510,
- "with_reserve": 5186
+ "chars": 4670,
+ "with_reserve": 5370
 }
