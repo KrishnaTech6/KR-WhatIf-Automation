@@ -1,4 +1,4 @@
-# Posting-time test (updated Mon 14 Dec 2026, 05:15 PM IST)
+# Posting-time test (updated Tue 15 Dec 2026, 01:33 PM IST)
 
 Each post goes out at a random time inside one window. Score = median of (views at 48 h ÷ that track's typical 48 h views); 1.00 = typical, 1.50 = 50% better. A window counts once it has 3 measured posts; until every window has, posts are spread evenly (exploring). After that 70% of posts go to the best window and the rest keep testing the others.
 
@@ -6,12 +6,12 @@ Each post goes out at a random time inside one window. Score = median of (views 
 
 | Window (IST) | Planned | Measured | Median views @48h | Score |
 | --- | --- | --- | --- | --- |
-| 7-10 AM | 0 | 1 | 7 | 1.00 |
+| 7-10 AM | 0 | 1 | 7 | 0.98 |
 | 10 AM-1 PM | 1 | 0 | – | – |
 | 1-4 PM | 1 | 1 | 1 | 0.15 |
-| 4-7 PM | 4 | 4 | 2 | 0.37 |
-| 7-10 PM | 0 | 2 | 497 | 74.66 ⭐ |
-| 10 PM-12 AM | 0 | 1 | 33 | 4.92 |
+| 4-7 PM | 4 | 5 | 3 | 0.43 |
+| 7-10 PM | 0 | 2 | 497 | 72.80 ⭐ |
+| 10 PM-12 AM | 0 | 1 | 33 | 4.80 |
 
 Status: exploring (needs 3 measured posts in every window).
 
@@ -19,12 +19,12 @@ Status: exploring (needs 3 measured posts in every window).
 
 | Window (IST) | Planned | Measured | Median views @48h | Score |
 | --- | --- | --- | --- | --- |
-| 7-10 AM | 3 | 6 | 71 | 1.15 |
-| 10 AM-1 PM | 1 | 3 | 7 | 0.11 |
-| 1-4 PM | 0 | 1 | 12 | 0.19 |
-| 4-7 PM | 1 | 1 | 112 | 1.80 ⭐ |
-| 7-10 PM | 6 | 9 | 79 | 1.27 |
-| 10 PM-12 AM | 0 | 1 | 46 | 0.74 |
+| 7-10 AM | 3 | 6 | 71 | 1.32 |
+| 10 AM-1 PM | 1 | 4 | 12 | 0.23 |
+| 1-4 PM | 0 | 1 | 12 | 0.22 |
+| 4-7 PM | 1 | 1 | 112 | 2.07 ⭐ |
+| 7-10 PM | 6 | 9 | 79 | 1.46 |
+| 10 PM-12 AM | 0 | 1 | 46 | 0.85 |
 
 Status: exploring (needs 3 measured posts in every window).
 
@@ -43,7 +43,6 @@ Status: exploring (needs 3 measured posts in every window).
 
 ## Coming up
 
-- Tue 15 Dec 12:42 AM · YouTube Shorts · india-4-day-work-week short (00-03)
 - Tue 15 Dec 11:23 PM · Instagram Reels · india-4-day-work-week short (10 PM-12 AM)
 - Wed 16 Dec 01:26 AM · Instagram Reels · india-4-day-work-week reel (00-03)
 - Wed 16 Dec 11:25 AM · YouTube Shorts · india-4-day-work-week reel (10 AM-1 PM)
