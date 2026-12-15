@@ -427,7 +427,7 @@ Left out after research: Britain's 1999 gold sale (the outro ran over 30 s, and 
 | --- | --- | --- | --- |
 | 0:00 | Only one cube, twenty-two metres wide. That's all the gold you've ever seen. | Frame 0: a glowing gold cube next to a 7-storey building silhouette and one tiny person, red-marker arrow "ALL OF IT" | ALL THE GOLD EVER MINED |
 | 0:05 | In fact, it's all the gold humans have ever mined. Smaller than a block of flats. | Cube slowly rotating; flats beside it | 22.6 m |
-| 0:11 | And most of it doesn't do anything. It sits in jewellery boxes and vaults. | `vclip` jewellery_boxes (portrait) → vault | — |
+| 0:11 | And most of it doesn't do anything. It sits in jewellery boxes and bank lockers. | `vclip` jewellery_boxes (portrait) → vault | — |
 | 0:16 | Only about five percent of the gold bought each year goes into electronics. | `vclip` circuit_gold macro | ≈5% → electronics |
 | 0:21 | So why is your mother's gold worth so much? | Bangles on red velvet, warm light | — |
 | 0:25 | Because everyone agreed it was. | Paper handshake with a gold coin between the hands | EVERYONE AGREED |
