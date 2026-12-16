@@ -1,15 +1,16 @@
-# YouTube learnings (auto-generated 2026-12-16 04:52 UTC)
+# YouTube learnings (auto-generated 2026-12-16 20:04 UTC)
 
-Channel: kr's what if explained · 24 subscribers · 24 main videos · 50 Shorts. Made by `scripts/youtube_learn.py` (learn-youtube workflow); don't edit by hand.
+Channel: kr's what if explained · 26 subscribers · 25 main videos · 51 Shorts. Made by `scripts/youtube_learn.py` (learn-youtube workflow); don't edit by hand.
 
 ## Main videos
 
 | Published | Title | Views | Views/day | Avg viewed | Watching at 0:30 | vs similar at 0:30 | Biggest drops |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-14 | What If India Had a 4-Day Work Week? | 112 | 56.0 | 57% (2:16) | - | - | - |
+| 2026-12-16 | What If Gold Became Worthless Overnight? | 1 | 1.0 | - | - | - | - |
+| 2026-12-14 | What If India Had a 4-Day Work Week? | 163 | 81.5 | 36% (1:27) | - | - | - |
 | 2026-12-12 | What If You Could Remember Every Second of Your Life | 7 | 1.8 | 55% (3:11) | - | - | - |
 | 2026-12-08 | What If Mumbai Went Underwater? (In Hindi) | Mumbai  | 2 | 0.2 | 5% (0:10) | - | - | - |
-| 2026-12-07 | What If AI Took Every IT Job in India? (It's Already | 1677 | 186.3 | 35% (1:54) | 58% | below (0.27) | 0:13 (-24 pts), 5:11 (-11 pts) |
+| 2026-12-07 | What If AI Took Every IT Job in India? (It's Already | 1678 | 186.4 | 35% (1:55) | 58% | below (0.27) | 0:13 (-25 pts), 5:11 (-11 pts) |
 | 2026-12-05 | What If Mumbai Went Underwater? | 290 | 26.4 | 29% (1:04) | 45% | below (0.29) | 0:07 (-27 pts), 0:38 (-9 pts) |
 | 2026-12-03 | What If Everyone Stayed 25 Forever? | 12 | 0.9 | 87% (3:17) | - | - | - |
 | 2026-12-01 | What If Money Disappeared Tonight? | 3 | 0.2 | 31% (1:59) | - | - | - |
@@ -19,7 +20,7 @@ Channel: kr's what if explained · 24 subscribers · 24 main videos · 50 Shorts
 | 2026-11-21 | What If You Ate Only Maggi for 30 Days? | 29 | 1.2 | 25% (1:17) | 31% | below (0.10) | 0:09 (-46 pts), 3:25 (-8 pts) |
 | 2026-11-19 | What If You Stopped Paying Your EMI? | 8 | 0.3 | 28% (1:36) | - | - | - |
 | 2026-11-17 | What If You Didn't Use Your Phone for 30 Days? | 4 | 0.1 | 13% (0:37) | - | - | - |
-| 2026-11-15 | What If India's Population Started Shrinking? | 4140 | 133.5 | 48% (2:16) | 61% | below (0.40) | 0:11 (-22 pts), 4:31 (-13 pts) |
+| 2026-11-15 | What If India's Population Started Shrinking? | 4182 | 134.9 | 48% (2:15) | 61% | below (0.40) | 0:11 (-22 pts), 4:31 (-13 pts) |
 | 2026-11-14 | What If UPI Stopped Working for One Week? | 7 | 0.2 | 6% (0:16) | - | - | - |
 | 2026-11-12 | What If You Woke Up 300 Million Years Ago? | 8 | 0.2 | 45% (2:19) | - | - | - |
 | 2026-11-11 | What If the Sun Vanished for 8 Minutes? | 10 | 0.3 | 16% (0:55) | - | - | - |
@@ -27,15 +28,16 @@ Channel: kr's what if explained · 24 subscribers · 24 main videos · 50 Shorts
 | 2026-11-09 | What If India Woke Up Without the Himalayas? | 11 | 0.3 | 50% (3:05) | - | - | - |
 | 2026-11-08 | What If the Whole World Lost the Internet for One We | 13 | 0.3 | 35% (1:46) | - | - | - |
 | 2026-11-07 | What If the Moon Disappeared Tomorrow? | KR's What i | 115 | 2.9 | 17% (1:03) | 57% | below (0.18) | 0:26 (-33 pts), 1:00 (-7 pts) |
-| 2026-11-07 | What If the Electric Motor Was Never Invented? | 72 | 1.8 | 26% (1:22) | 36% | below (0.10) | 0:09 (-29 pts), 0:40 (-14 pts) |
-| 2026-11-06 | What If You Woke Up 1 Millimetre Tall Tomorrow? | KR | 70 | 1.8 | 15% (0:50) | 48% | below (0.22) | 0:10 (-26 pts), 0:47 (-16 pts) |
+| 2026-11-07 | What If the Electric Motor Was Never Invented? | 73 | 1.9 | 26% (1:22) | 36% | below (0.10) | 0:09 (-29 pts), 0:40 (-14 pts) |
+| 2026-11-06 | What If You Woke Up 1 Millimetre Tall Tomorrow? | KR | 70 | 1.8 | 15% (0:50) | 48% | below (0.22) | 0:10 (-24 pts), 0:47 (-15 pts) |
 | 2026-11-04 | What If Only ONE City on Earth Had Drinking Water? | 12 | 0.3 | 16% (1:56) | - | - | - |
 
 ## Shorts
 
 | Published | Title | Views | Views/day | Avg viewed | Likes per 1k views |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-14 | One Less Day, 40% More Sales? #shorts | 11 | 5.5 | - | 0 |
+| 2026-12-16 | Who Works Your Friday? #shorts | 32 | 32.0 | - | 0 |
+| 2026-12-14 | One Less Day, 40% More Sales? #shorts | 11 | 5.5 | 10% | 0 |
 | 2026-12-13 | Why Your Happiest Photo Would Hurt #shorts | 1 | 0.3 | 0% | 0 |
 | 2026-12-13 | Your Perfect Memory Would Start Lying to You #shorts | 18 | 6.0 | 73% | 0 |
 | 2026-12-08 | He Sold His Land for an IT Job. Then AI Came. #short | 85 | 10.6 | 40% | 24 |
@@ -62,7 +64,7 @@ Channel: kr's what if explained · 24 subscribers · 24 main videos · 50 Shorts
 | 2026-11-18 | 30 Days Without Your Phone = 6 Free Days #shorts | 19 | 0.7 | 40% | 0 |
 | 2026-11-17 | Your Phone's at Home. So Why Did Your Leg Buzz? #sho | 10 | 0.3 | 42% | 0 |
 | 2026-11-16 | Six Kids in Nani's Photo. One in Yours. #shorts | 202 | 6.7 | 51% | 15 |
-| 2026-11-16 | India Will Lose 20 Crore People. No War. #shorts | 1116 | 37.2 | 50% | 8 |
+| 2026-11-16 | India Will Lose 20 Crore People. No War. #shorts | 1118 | 37.3 | 50% | 8 |
 | 2026-11-15 | Day 3 Without UPI: Your Sabziwala Is Broke #shorts | 67 | 2.2 | 37% | 0 |
 | 2026-11-15 | 7 Days Without UPI, You Can't Even Buy Chai #shorts | 86 | 2.8 | 62% | 0 |
 | 2026-11-13 | India Was Frozen 300 Million Years Ago #shorts | 1008 | 30.5 | 46% | 5 |
@@ -93,27 +95,27 @@ Thumbnail click-through: not available from the API (HTTP 400); see YouTube Stud
 Baseline = median views of the last 20 uploads at least 7 days old. Hit = 3x baseline or more. Topic picks and scripts read this section.
 
 - Main videos: baseline 11.5 views (20 uploads); hits = 34.5+ views.
-  - HIT 10x: "What If India Had a 4-Day Work Week?" (2026-12-14, 112 views) (early, under 7 days)
-  - HIT 146x: "What If AI Took Every IT Job in India? (It's Already Started)" (2026-12-07, 1677 views)
+  - HIT 14x: "What If India Had a 4-Day Work Week?" (2026-12-14, 163 views) (early, under 7 days)
+  - HIT 146x: "What If AI Took Every IT Job in India? (It's Already Started)" (2026-12-07, 1678 views)
   - HIT 25x: "What If Mumbai Went Underwater?" (2026-12-05, 290 views)
   - HIT 4x: "What If You Could See Everyone's Future Net Worth?" (2026-11-30, 44 views)
-  - HIT 360x: "What If India's Population Started Shrinking?" (2026-11-15, 4140 views)
+  - HIT 364x: "What If India's Population Started Shrinking?" (2026-11-15, 4182 views)
   - HIT 10x: "What If the Moon Disappeared Tomorrow? | KR's What if Explained" (2026-11-07, 115 views)
-  - STREAK OPEN: the latest hit was 0 upload(s) ago. The next 5 main videos should copy its format and kind of idea with a new twist, not jump to something new.
+  - STREAK OPEN: the latest hit was 1 upload(s) ago. The next 4 main videos should copy its format and kind of idea with a new twist, not jump to something new.
 - Shorts: baseline 57.5 views (20 uploads); hits = 172.5+ views.
   - HIT 5x: "10 Ghante Kaam Karna Waste Hai? 🤯 #productivity #shorts" (2026-11-28, 302 views)
   - HIT 12x: "This Is How a Mosquito REALLY Bites You (Real Macro Footage) #shorts" (2026-11-24, 677 views)
   - HIT 4x: "7 Maggi Packets a Day for a Month? #shorts" (2026-11-22, 208 views)
   - HIT 4x: "Six Kids in Nani's Photo. One in Yours. #shorts" (2026-11-16, 202 views)
-  - HIT 19x: "India Will Lose 20 Crore People. No War. #shorts" (2026-11-16, 1116 views)
+  - HIT 19x: "India Will Lose 20 Crore People. No War. #shorts" (2026-11-16, 1118 views)
   - HIT 18x: "India Was Frozen 300 Million Years Ago #shorts" (2026-11-13, 1008 views)
-  - No open streak: the latest hit was 14 uploads ago.
+  - No open streak: the latest hit was 15 uploads ago.
 
 ## Patterns
 
 - Main videos, autopilot pipeline (6): median 0.3 views/day, median 30% viewed, median 61% still watching at 0:30.
-- Main videos, before autopilot (18): median 1.1 views/day, median 29% viewed, median 48% still watching at 0:30.
-- Shorts: median 3.4 views/day; best: "India Will Lose 20 Crore People. No War. #shorts" (37.2/day).
+- Main videos, before autopilot (19): median 1.0 views/day, median 29% viewed, median 48% still watching at 0:30.
+- Shorts: median 3.6 views/day; best: "India Will Lose 20 Crore People. No War. #shorts" (37.3/day).
 - 15 of the biggest drops happen in the first minute (at 0:07, 0:09, 0:09, 0:10, 0:11, 0:13): check what is on screen and said there.
 
 How the script stage uses this: open each main video's biggest-drop moments in the script doc, note what was said there, and avoid that pattern in the new hook and chapter openings; repeat what the best Short did.
