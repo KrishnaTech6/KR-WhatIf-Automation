@@ -1,4 +1,4 @@
-# YouTube learnings (auto-generated 2026-12-15 08:01 UTC)
+# YouTube learnings (auto-generated 2026-12-16 04:52 UTC)
 
 Channel: kr's what if explained · 24 subscribers · 24 main videos · 50 Shorts. Made by `scripts/youtube_learn.py` (learn-youtube workflow); don't edit by hand.
 
@@ -6,28 +6,28 @@ Channel: kr's what if explained · 24 subscribers · 24 main videos · 50 Shorts
 
 | Published | Title | Views | Views/day | Avg viewed | Watching at 0:30 | vs similar at 0:30 | Biggest drops |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-14 | What If India Had a 4-Day Work Week? | 36 | 36.0 | - | - | - | - |
-| 2026-12-12 | What If You Could Remember Every Second of Your Life | 7 | 2.3 | 53% (3:04) | - | - | - |
-| 2026-12-08 | What If Mumbai Went Underwater? (In Hindi) | Mumbai  | 2 | 0.3 | 5% (0:10) | - | - | - |
-| 2026-12-07 | What If AI Took Every IT Job in India? (It's Already | 1672 | 209.0 | 35% (1:55) | 59% | below (0.28) | 0:13 (-24 pts), 5:11 (-11 pts) |
-| 2026-12-05 | What If Mumbai Went Underwater? | 290 | 29.0 | 29% (1:04) | 45% | below (0.29) | 0:07 (-27 pts), 0:38 (-9 pts) |
-| 2026-12-03 | What If Everyone Stayed 25 Forever? | 11 | 0.9 | 87% (3:17) | - | - | - |
+| 2026-12-14 | What If India Had a 4-Day Work Week? | 112 | 56.0 | 57% (2:16) | - | - | - |
+| 2026-12-12 | What If You Could Remember Every Second of Your Life | 7 | 1.8 | 55% (3:11) | - | - | - |
+| 2026-12-08 | What If Mumbai Went Underwater? (In Hindi) | Mumbai  | 2 | 0.2 | 5% (0:10) | - | - | - |
+| 2026-12-07 | What If AI Took Every IT Job in India? (It's Already | 1677 | 186.3 | 35% (1:54) | 58% | below (0.27) | 0:13 (-24 pts), 5:11 (-11 pts) |
+| 2026-12-05 | What If Mumbai Went Underwater? | 290 | 26.4 | 29% (1:04) | 45% | below (0.29) | 0:07 (-27 pts), 0:38 (-9 pts) |
+| 2026-12-03 | What If Everyone Stayed 25 Forever? | 12 | 0.9 | 87% (3:17) | - | - | - |
 | 2026-12-01 | What If Money Disappeared Tonight? | 3 | 0.2 | 31% (1:59) | - | - | - |
-| 2026-11-30 | What If You Could See Everyone's Future Net Worth? | 44 | 2.9 | 22% (1:34) | 67% | below (0.34) | 0:17 (-33 pts), 1:33 (-17 pts) |
-| 2026-11-26 | What If Every Indian Got ₹1 Crore Tomorrow? | 7 | 0.4 | 45% (2:15) | - | - | - |
+| 2026-11-30 | What If You Could See Everyone's Future Net Worth? | 44 | 2.8 | 22% (1:34) | 67% | below (0.34) | 0:17 (-33 pts), 1:33 (-17 pts) |
+| 2026-11-26 | What If Every Indian Got ₹1 Crore Tomorrow? | 7 | 0.3 | 45% (2:15) | - | - | - |
 | 2026-11-23 | What If You Walked 10,000 Steps Every Day for a Year | 23 | 1.0 | 45% (2:06) | - | - | - |
-| 2026-11-21 | What If You Ate Only Maggi for 30 Days? | 28 | 1.2 | 25% (1:17) | 31% | below (0.10) | 0:09 (-46 pts), 3:25 (-8 pts) |
+| 2026-11-21 | What If You Ate Only Maggi for 30 Days? | 29 | 1.2 | 25% (1:17) | 31% | below (0.10) | 0:09 (-46 pts), 3:25 (-8 pts) |
 | 2026-11-19 | What If You Stopped Paying Your EMI? | 8 | 0.3 | 28% (1:36) | - | - | - |
 | 2026-11-17 | What If You Didn't Use Your Phone for 30 Days? | 4 | 0.1 | 13% (0:37) | - | - | - |
-| 2026-11-15 | What If India's Population Started Shrinking? | 3945 | 131.5 | 47% (2:15) | 60% | below (0.40) | 0:11 (-22 pts), 4:31 (-13 pts) |
+| 2026-11-15 | What If India's Population Started Shrinking? | 4140 | 133.5 | 48% (2:16) | 61% | below (0.40) | 0:11 (-22 pts), 4:31 (-13 pts) |
 | 2026-11-14 | What If UPI Stopped Working for One Week? | 7 | 0.2 | 6% (0:16) | - | - | - |
 | 2026-11-12 | What If You Woke Up 300 Million Years Ago? | 8 | 0.2 | 45% (2:19) | - | - | - |
 | 2026-11-11 | What If the Sun Vanished for 8 Minutes? | 10 | 0.3 | 16% (0:55) | - | - | - |
-| 2026-11-09 | What If Delhi Was Trapped Under Smog Forever? | 7 | 0.2 | 11% (0:36) | - | - | - |
+| 2026-11-09 | What If Delhi Was Trapped Under Smog Forever? | 7 | 0.2 | 29% (1:40) | - | - | - |
 | 2026-11-09 | What If India Woke Up Without the Himalayas? | 11 | 0.3 | 50% (3:05) | - | - | - |
-| 2026-11-08 | What If the Whole World Lost the Internet for One We | 13 | 0.4 | 35% (1:46) | - | - | - |
-| 2026-11-07 | What If the Moon Disappeared Tomorrow? | KR's What i | 115 | 3.0 | 17% (1:03) | 57% | below (0.18) | 0:26 (-33 pts), 1:00 (-7 pts) |
-| 2026-11-07 | What If the Electric Motor Was Never Invented? | 72 | 1.9 | 26% (1:22) | 36% | below (0.10) | 0:09 (-29 pts), 0:40 (-14 pts) |
+| 2026-11-08 | What If the Whole World Lost the Internet for One We | 13 | 0.3 | 35% (1:46) | - | - | - |
+| 2026-11-07 | What If the Moon Disappeared Tomorrow? | KR's What i | 115 | 2.9 | 17% (1:03) | 57% | below (0.18) | 0:26 (-33 pts), 1:00 (-7 pts) |
+| 2026-11-07 | What If the Electric Motor Was Never Invented? | 72 | 1.8 | 26% (1:22) | 36% | below (0.10) | 0:09 (-29 pts), 0:40 (-14 pts) |
 | 2026-11-06 | What If You Woke Up 1 Millimetre Tall Tomorrow? | KR | 70 | 1.8 | 15% (0:50) | 48% | below (0.22) | 0:10 (-26 pts), 0:47 (-16 pts) |
 | 2026-11-04 | What If Only ONE City on Earth Had Drinking Water? | 12 | 0.3 | 16% (1:56) | - | - | - |
 
@@ -35,56 +35,56 @@ Channel: kr's what if explained · 24 subscribers · 24 main videos · 50 Shorts
 
 | Published | Title | Views | Views/day | Avg viewed | Likes per 1k views |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-14 | One Less Day, 40% More Sales? #shorts | 11 | 11.0 | - | 0 |
-| 2026-12-13 | Why Your Happiest Photo Would Hurt #shorts | 1 | 0.5 | - | 0 |
-| 2026-12-13 | Your Perfect Memory Would Start Lying to You #shorts | 18 | 9.0 | 73% | 0 |
-| 2026-12-08 | He Sold His Land for an IT Job. Then AI Came. #short | 85 | 12.1 | 40% | 24 |
-| 2026-12-08 | One Email Could Hit 20 Million Indians #shorts | 68 | 9.7 | 58% | 0 |
-| 2026-12-06 | Mumbai was 7 islands… and the sea wants them back 🌊  | 23 | 2.6 | 28% | 43 |
-| 2026-12-06 | Mumbai could be underwater by 2050? 🌊 #shorts | 6 | 0.7 | 35% | 0 |
-| 2026-12-04 | Born in 1950, Still 25 #shorts | 47 | 4.3 | 51% | 64 |
-| 2026-12-03 | If Nobody Aged, Who Owns the City? #shorts | 12 | 1.0 | 69% | 0 |
+| 2026-12-14 | One Less Day, 40% More Sales? #shorts | 11 | 5.5 | - | 0 |
+| 2026-12-13 | Why Your Happiest Photo Would Hurt #shorts | 1 | 0.3 | 0% | 0 |
+| 2026-12-13 | Your Perfect Memory Would Start Lying to You #shorts | 18 | 6.0 | 73% | 0 |
+| 2026-12-08 | He Sold His Land for an IT Job. Then AI Came. #short | 85 | 10.6 | 40% | 24 |
+| 2026-12-08 | One Email Could Hit 20 Million Indians #shorts | 68 | 8.5 | 58% | 0 |
+| 2026-12-06 | Mumbai was 7 islands… and the sea wants them back 🌊  | 24 | 2.4 | 28% | 42 |
+| 2026-12-06 | Mumbai could be underwater by 2050? 🌊 #shorts | 7 | 0.7 | 35% | 0 |
+| 2026-12-04 | Born in 1950, Still 25 #shorts | 47 | 3.9 | 51% | 64 |
+| 2026-12-03 | If Nobody Aged, Who Owns the City? #shorts | 12 | 0.9 | 69% | 0 |
 | 2026-12-02 | A Whole Country Lived 6 Months Without Banks #shorts | 7 | 0.5 | 7% | 0 |
-| 2026-12-02 | What If Money Disappeared Tonight? #shorts | 35 | 2.7 | 214% | 0 |
-| 2026-12-02 | Why printing money doesn't make everyone rich | 117 | 9.0 | 37% | 0 |
+| 2026-12-02 | What If Money Disappeared Tonight? #shorts | 35 | 2.5 | 214% | 0 |
+| 2026-12-02 | Why printing money doesn't make everyone rich | 117 | 8.4 | 37% | 0 |
 | 2026-12-01 | What If Your Future Net Worth Was Visible? (Part 2/3 | 7 | 0.5 | 22% | 0 |
-| 2026-12-01 | What If You Could See Everyone's Future Net Worth? ( | 11 | 0.8 | 14% | 0 |
-| 2026-11-28 | 10 Ghante Kaam Karna Waste Hai? 🤯 #productivity #sho | 302 | 17.8 | 52% | 7 |
-| 2026-11-26 | Every Indian Got ₹1 Crore. Nobody Came to Work #shor | 137 | 7.2 | 37% | 7 |
-| 2026-11-26 | ₹1 Crore for Every Indian = Worth ₹2 Lakh? #shorts | 119 | 6.3 | 45% | 8 |
-| 2026-11-24 | This Is How a Mosquito REALLY Bites You (Real Macro  | 677 | 32.2 | 43% | 12 |
-| 2026-11-24 | What a Year of 10,000 Steps a Day Does to You #short | 42 | 2.0 | 45% | 0 |
-| 2026-11-24 | Walking 10,000 Steps a Day Won't Fix Your Weight #sh | 86 | 4.1 | 50% | 12 |
-| 2026-11-22 | 10 Days of Only Maggi Does This to Your Gut #shorts | 138 | 6.0 | 41% | 0 |
-| 2026-11-22 | 7 Maggi Packets a Day for a Month? #shorts | 208 | 9.0 | 46% | 10 |
-| 2026-11-20 | Signed As Loan Guarantor? Watch This #shorts | 44 | 1.8 | 47% | 0 |
-| 2026-11-20 | EMI Not Paid? Day 1 to Day 91 Explained #shorts | 83 | 3.3 | 50% | 0 |
+| 2026-12-01 | What If You Could See Everyone's Future Net Worth? ( | 11 | 0.7 | 14% | 0 |
+| 2026-11-28 | 10 Ghante Kaam Karna Waste Hai? 🤯 #productivity #sho | 302 | 16.8 | 52% | 7 |
+| 2026-11-26 | Every Indian Got ₹1 Crore. Nobody Came to Work #shor | 137 | 6.8 | 37% | 7 |
+| 2026-11-26 | ₹1 Crore for Every Indian = Worth ₹2 Lakh? #shorts | 119 | 6.0 | 45% | 8 |
+| 2026-11-24 | This Is How a Mosquito REALLY Bites You (Real Macro  | 677 | 30.8 | 43% | 12 |
+| 2026-11-24 | What a Year of 10,000 Steps a Day Does to You #short | 42 | 1.9 | 45% | 0 |
+| 2026-11-24 | Walking 10,000 Steps a Day Won't Fix Your Weight #sh | 86 | 3.9 | 50% | 12 |
+| 2026-11-22 | 10 Days of Only Maggi Does This to Your Gut #shorts | 138 | 5.8 | 41% | 0 |
+| 2026-11-22 | 7 Maggi Packets a Day for a Month? #shorts | 208 | 8.7 | 46% | 10 |
+| 2026-11-20 | Signed As Loan Guarantor? Watch This #shorts | 44 | 1.7 | 47% | 0 |
+| 2026-11-20 | EMI Not Paid? Day 1 to Day 91 Explained #shorts | 83 | 3.2 | 50% | 0 |
 | 2026-11-18 | 30 Days Without Your Phone = 6 Free Days #shorts | 19 | 0.7 | 40% | 0 |
-| 2026-11-17 | Your Phone's at Home. So Why Did Your Leg Buzz? #sho | 10 | 0.4 | 42% | 0 |
-| 2026-11-16 | Six Kids in Nani's Photo. One in Yours. #shorts | 202 | 7.0 | 51% | 15 |
-| 2026-11-16 | India Will Lose 20 Crore People. No War. #shorts | 1116 | 38.5 | 50% | 8 |
+| 2026-11-17 | Your Phone's at Home. So Why Did Your Leg Buzz? #sho | 10 | 0.3 | 42% | 0 |
+| 2026-11-16 | Six Kids in Nani's Photo. One in Yours. #shorts | 202 | 6.7 | 51% | 15 |
+| 2026-11-16 | India Will Lose 20 Crore People. No War. #shorts | 1116 | 37.2 | 50% | 8 |
 | 2026-11-15 | Day 3 Without UPI: Your Sabziwala Is Broke #shorts | 67 | 2.2 | 37% | 0 |
-| 2026-11-15 | 7 Days Without UPI, You Can't Even Buy Chai #shorts | 86 | 2.9 | 62% | 0 |
-| 2026-11-13 | India Was Frozen 300 Million Years Ago #shorts | 1008 | 31.5 | 46% | 5 |
-| 2026-11-12 | Don't Move. This Bug Has 70 cm Wings #shorts | 38 | 1.2 | 56% | 0 |
+| 2026-11-15 | 7 Days Without UPI, You Can't Even Buy Chai #shorts | 86 | 2.8 | 62% | 0 |
+| 2026-11-13 | India Was Frozen 300 Million Years Ago #shorts | 1008 | 30.5 | 46% | 5 |
+| 2026-11-12 | Don't Move. This Bug Has 70 cm Wings #shorts | 38 | 1.1 | 56% | 0 |
 | 2026-11-11 | The Sun Vanished. You Won't Know for 8 Minutes #shor | 39 | 1.1 | 41% | 26 |
-| 2026-11-11 | Noon , but sky full of stars #whatif #reels | 199 | 5.9 | 56% | 5 |
-| 2026-11-10 | If Earth Had Rings, Delhi Nights Never Go Dark #shor | 315 | 9.0 | 41% | 10 |
-| 2026-11-10 | Mumbai's Noon Sun Hidden for 80 Days? #shorts | 668 | 19.1 | 45% | 7 |
-| 2026-11-10 | What If the Himalayas Vanished Overnight? #shorts | 1015 | 29.0 | 51% | 8 |
-| 2026-11-09 | Kangchenjunga Vanished From My Window #shorts | 707 | 19.6 | 50% | 6 |
+| 2026-11-11 | Noon , but sky full of stars #whatif #reels | 199 | 5.7 | 56% | 5 |
+| 2026-11-10 | If Earth Had Rings, Delhi Nights Never Go Dark #shor | 315 | 8.8 | 41% | 10 |
+| 2026-11-10 | Mumbai's Noon Sun Hidden for 80 Days? #shorts | 668 | 18.6 | 45% | 7 |
+| 2026-11-10 | What If the Himalayas Vanished Overnight? #shorts | 1015 | 28.2 | 51% | 8 |
+| 2026-11-09 | Kangchenjunga Vanished From My Window #shorts | 707 | 19.1 | 50% | 6 |
 | 2026-11-09 | What If Delhi's Smog Never Lifted? #shorts | 59 | 1.6 | 60% | 0 |
-| 2026-11-09 | Who Suffers Most From Delhi's Smog? #shorts | 31 | 0.9 | 33% | 32 |
+| 2026-11-09 | Who Suffers Most From Delhi's Smog? #shorts | 31 | 0.8 | 33% | 32 |
 | 2026-11-08 | The Internet Runs Through a Garden Hose? #shorts | 46 | 1.2 | 34% | 22 |
-| 2026-11-07 | Would You Survive a Week Without Internet? #shorts | 114 | 3.0 | 48% | 35 |
-| 2026-11-07 | What if motors where never invented? #whatif | 94 | 2.5 | 39% | 11 |
-| 2026-11-07 | What if no motors were invented? #whatif #science | 60 | 1.6 | 48% | 0 |
-| 2026-11-06 | At 1 mm Tall, a Raindrop Is a Falling Boulder #short | 1270 | 32.6 | 64% | 14 |
-| 2026-11-06 | Jump Off the Eiffel Tower and Walk Away? #shorts #wh | 379 | 9.7 | 48% | 16 |
-| 2026-11-06 | Without the Moon, Delhi gets 3 months of non-stop su | 145 | 3.7 | 40% | 0 |
-| 2026-11-06 | What if the Moon got deleted? 🌙 #shorts #whatif #spa | 400 | 10.3 | 40% | 8 |
-| 2026-11-04 | What If Only ONE City Had Drinkable Water? #india #w | 134 | 3.3 | 39% | 7 |
-| 2026-11-04 | What If Every Tap Gave You Seawater Tomorrow? #short | 97 | 2.4 | 33% | 0 |
+| 2026-11-07 | Would You Survive a Week Without Internet? #shorts | 114 | 2.9 | 48% | 35 |
+| 2026-11-07 | What if motors where never invented? #whatif | 94 | 2.4 | 39% | 11 |
+| 2026-11-07 | What if no motors were invented? #whatif #science | 60 | 1.5 | 48% | 0 |
+| 2026-11-06 | At 1 mm Tall, a Raindrop Is a Falling Boulder #short | 1270 | 31.8 | 64% | 14 |
+| 2026-11-06 | Jump Off the Eiffel Tower and Walk Away? #shorts #wh | 379 | 9.5 | 48% | 16 |
+| 2026-11-06 | Without the Moon, Delhi gets 3 months of non-stop su | 145 | 3.6 | 40% | 0 |
+| 2026-11-06 | What if the Moon got deleted? 🌙 #shorts #whatif #spa | 400 | 10.0 | 40% | 8 |
+| 2026-11-04 | What If Only ONE City Had Drinkable Water? #india #w | 134 | 3.2 | 39% | 7 |
+| 2026-11-04 | What If Every Tap Gave You Seawater Tomorrow? #short | 97 | 2.3 | 33% | 0 |
 
 Thumbnail click-through: not available from the API (HTTP 400); see YouTube Studio -> Analytics -> Reach.
 
@@ -92,12 +92,12 @@ Thumbnail click-through: not available from the API (HTTP 400); see YouTube Stud
 
 Baseline = median views of the last 20 uploads at least 7 days old. Hit = 3x baseline or more. Topic picks and scripts read this section.
 
-- Main videos: baseline 11 views (20 uploads); hits = 33+ views.
-  - HIT 3x: "What If India Had a 4-Day Work Week?" (2026-12-14, 36 views) (early, under 7 days)
-  - HIT 152x: "What If AI Took Every IT Job in India? (It's Already Started)" (2026-12-07, 1672 views)
-  - HIT 26x: "What If Mumbai Went Underwater?" (2026-12-05, 290 views)
+- Main videos: baseline 11.5 views (20 uploads); hits = 34.5+ views.
+  - HIT 10x: "What If India Had a 4-Day Work Week?" (2026-12-14, 112 views) (early, under 7 days)
+  - HIT 146x: "What If AI Took Every IT Job in India? (It's Already Started)" (2026-12-07, 1677 views)
+  - HIT 25x: "What If Mumbai Went Underwater?" (2026-12-05, 290 views)
   - HIT 4x: "What If You Could See Everyone's Future Net Worth?" (2026-11-30, 44 views)
-  - HIT 359x: "What If India's Population Started Shrinking?" (2026-11-15, 3945 views)
+  - HIT 360x: "What If India's Population Started Shrinking?" (2026-11-15, 4140 views)
   - HIT 10x: "What If the Moon Disappeared Tomorrow? | KR's What if Explained" (2026-11-07, 115 views)
   - STREAK OPEN: the latest hit was 0 upload(s) ago. The next 5 main videos should copy its format and kind of idea with a new twist, not jump to something new.
 - Shorts: baseline 57.5 views (20 uploads); hits = 172.5+ views.
@@ -111,9 +111,9 @@ Baseline = median views of the last 20 uploads at least 7 days old. Hit = 3x bas
 
 ## Patterns
 
-- Main videos, autopilot pipeline (6): median 0.3 views/day, median 30% viewed, median 60% still watching at 0:30.
-- Main videos, before autopilot (18): median 1.1 views/day, median 28% viewed, median 48% still watching at 0:30.
-- Shorts: median 3.5 views/day; best: "India Will Lose 20 Crore People. No War. #shorts" (38.5/day).
+- Main videos, autopilot pipeline (6): median 0.3 views/day, median 30% viewed, median 61% still watching at 0:30.
+- Main videos, before autopilot (18): median 1.1 views/day, median 29% viewed, median 48% still watching at 0:30.
+- Shorts: median 3.4 views/day; best: "India Will Lose 20 Crore People. No War. #shorts" (37.2/day).
 - 15 of the biggest drops happen in the first minute (at 0:07, 0:09, 0:09, 0:10, 0:11, 0:13): check what is on screen and said there.
 
 How the script stage uses this: open each main video's biggest-drop moments in the script doc, note what was said there, and avoid that pattern in the new hook and chapter openings; repeat what the best Short did.
