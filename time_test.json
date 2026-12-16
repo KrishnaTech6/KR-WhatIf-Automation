@@ -230,6 +230,41 @@
    "track": "ig",
    "at": "2026-12-16T01:26+05:30",
    "window": "00-03"
+  },
+  {
+   "slug": "gold-worthless-overnight",
+   "kind": "main",
+   "track": "yt_main",
+   "at": "2026-12-16T23:50+05:30",
+   "window": "22-24"
+  },
+  {
+   "slug": "gold-worthless-overnight",
+   "kind": "short",
+   "track": "yt_short",
+   "at": "2026-12-17T22:15+05:30",
+   "window": "22-24"
+  },
+  {
+   "slug": "gold-worthless-overnight",
+   "kind": "short",
+   "track": "ig",
+   "at": "2026-12-17T10:11+05:30",
+   "window": "10-13"
+  },
+  {
+   "slug": "gold-worthless-overnight",
+   "kind": "reel",
+   "track": "yt_short",
+   "at": "2026-12-18T15:32+05:30",
+   "window": "13-16"
+  },
+  {
+   "slug": "gold-worthless-overnight",
+   "kind": "reel",
+   "track": "ig",
+   "at": "2026-12-18T15:28+05:30",
+   "window": "13-16"
   }
  ],
  "results": [
