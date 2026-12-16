@@ -106,9 +106,14 @@
   {
    "slug": "gold-worthless-overnight",
    "title": "What If Gold Became Worthless Overnight?",
-   "status": "in progress",
-   "date": "2026-12-15",
-   "note": "Krishna's pick from the 15 Dec topic options (#4). English, memes yes (2-3), global angle."
+   "status": "published",
+   "date": "2026-12-16",
+   "note": "Krishna's pick from the 15 Dec topic options (#4). English, memes yes (2-3), global angle. Scheduled via vidIQ: main 16 Dec 11:50 PM IST; Short YT 17 Dec 10:15 PM, IG 17 Dec 10:11 AM; Reel YT 18 Dec 3:32 PM, IG 18 Dec 3:28 PM. Run files on branch claude/gold-worthless-overnight.",
+   "youtube": "https://youtu.be/WnP2TYVjnc4",
+   "shorts": [
+    "https://youtube.com/shorts/VTgZz7w21Fk",
+    "https://youtube.com/shorts/SyOQ1WSEaNA"
+   ]
   }
  ]
 }
