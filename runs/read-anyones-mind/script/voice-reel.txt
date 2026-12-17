@@ -1,0 +1,16 @@
+TITLE: What If You Could Read Anyone's Mind? — Reel
+LANG: en
+ENGINE: aiawaaz
+KEY_BEATS: hook
+HARD_CUT_BEFORE:
+
+[Hook - your partner | wonder]
+Five out of twenty.
+Your partner can't read your mind... and never could.
+In one study, couples together for years guessed each other's answers.
+Five right. That's all.
+{deadpan} They were sure they'd got thirteen. (pause 0.8 reveal)
+So the person who knows you best... is mostly guessing.
+And you're guessing about them too. (pause 1.0 weight)
+Full story on YouTube: K R's What If Explained.
+But imagine you could actually hear what they think. Would you want to?

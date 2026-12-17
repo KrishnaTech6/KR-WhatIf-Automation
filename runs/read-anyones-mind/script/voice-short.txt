@@ -1,0 +1,16 @@
+TITLE: What If You Could Read Anyone's Mind? — Short
+LANG: en
+ENGINE: aiawaaz
+KEY_BEATS: hook
+HARD_CUT_BEFORE:
+
+[Hook - sixty thousand | dramatic]
+Sixty thousand thoughts a day? Wrong.
+Nobody ever found a study behind that number.
+{neutral} Scientists in Canada measured it properly. It's about a tenth of that.
+Now imagine you could read minds.
+Step onto a packed train. About a hundred people. Nobody speaking. (breath)
+{tense} You'd still hear about eleven new thoughts every second. (pause 0.8 reveal)
+Every polite face... with a voice behind it.
+And somebody is already building a machine to listen in.
+{neutral} The full story is on the channel. So next time someone says sixty thousand...

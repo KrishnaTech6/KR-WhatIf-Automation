@@ -1,1 +1,6 @@
-{"stage":"script","title":"What If You Could Read Anyone's Mind?","fails":0,"notes":"Krishna pick 17 Dec; defaults"}
+{
+ "stage": "waiting_script",
+ "title": "What If You Could Read Anyone's Mind?",
+ "fails": 0,
+ "notes": "script + 3 voice scripts ready; waiting for Krishna OK at checkpoint 1"
+}

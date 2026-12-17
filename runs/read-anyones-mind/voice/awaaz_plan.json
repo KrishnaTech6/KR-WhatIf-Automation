@@ -1,0 +1,218 @@
+{
+ "voice_id": "AIA-RZNJ-7A6J-7CSH",
+ "model": "v2",
+ "language": "en-IN",
+ "jobs": {
+  "main": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "read-anyones-mind main 01 Hook",
+     "chars": 162,
+     "text": "Everyone around you just started thinking out loud. You can read anyone's mind now. Your boss. Your partner. So why, within a week, will you want this power gone? <break time=\"0.8s\"/>",
+     "sents": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "read-anyones-mind main 02 Minute one - the noise",
+     "chars": 568,
+     "text": "Minute one. You step onto a packed train. A hundred people. Not one of them is speaking. <break time=\"0.35s\"/> And it's deafening. You've probably heard that people have sixty thousand thoughts a day. Nobody ever found a study behind that number. Researchers at Queen's University in Canada actually measured it. About six thousand two hundred a day. I ran the numbers. In one train carriage, that's about eleven new thoughts every second. <break time=\"1.0s\"/> But here's the strange part. Somebody, somewhere, is already building a machine version of this power. Not so you can read them. So it can read you.",
+     "sents": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "idx": 3,
+     "title": "read-anyones-mind main 03 Hour one - the office",
+     "chars": 341,
+     "text": "Hour one. Your boss smiles in the meeting and says, great idea. His head says something else. And you realise... you could never tell. Because you've been reading minds your whole life. Badly. In one study, couples together for years tried to guess each other's answers. They got five out of twenty. They were sure they'd got about thirteen. <break time=\"1.0s\"/>",
+     "sents": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "idx": 4,
+     "title": "read-anyones-mind main 04 Day one - the lies",
+     "chars": 635,
+     "text": "Day one. Now you can hear every lie. In movies, a detective spots a liar in seconds. In reality, people catch a lie... barely better than a coin toss. But here's the surprise. Most people aren't lying to you at all. In a big American survey, six in ten adults said they told no lie that day. Almost half of all the lies came from just one person in twenty. By evening, you know exactly who the liars are. And who only pretended to love your cooking. If that made you look at your friends a little differently, a like helps this reach someone else. Whose mind would you be most scared to hear? Your boss, your partner... or your mother? <break time=\"1.0s\"/>",
+     "sents": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    },
+    {
+     "idx": 5,
+     "title": "read-anyones-mind main 05 Week one - the world",
+     "chars": 354,
+     "text": "Week one. The whole world finds out you can do this. Job interviews stop working. Every salary talk ends in one minute. Poker players won't sit across from you. And the people closest to you start doing something strange... they think carefully around you. Which is when you understand what you actually took. Not their secrets. Their last private place.",
+     "sents": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+     ]
+    },
+    {
+     "idx": 6,
+     "title": "read-anyones-mind main 06 Twist - the decoder",
+     "chars": 1194,
+     "text": "Here's the part that isn't a what if. In twenty twenty-three, scientists at the University of Texas put three people in a brain scanner. Each listened to about sixteen hours of stories, while a computer learned how their brain reacted. Then it turned brain activity into sentences. One person heard, I don't have my driver's license yet. The machine wrote, she has not even started to learn to drive yet. <break time=\"0.8s\"/> And to block it? People just... thought about animals. In twenty twenty-five, Stanford went further. Tiny implants decoded words people only imagined saying. It even picked up numbers they were silently counting. So the scientists added a password... a phrase you think to unlock your own mind. The real question was never whether you can read minds. It's who gets to read yours. Headbands and headphones that read brain waves are already sold online. In twenty twenty-four, a review checked thirty of these companies. Twenty-nine appeared to have access to their users' brain data... with no real limits. That same year, Colorado became the first American state to protect brain data by law. Today, it mostly shows focus and sleep. The worry is what it might show... five years from now.",
+     "sents": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78
+     ]
+    },
+    {
+     "idx": 7,
+     "title": "read-anyones-mind main 07 Back on the train",
+     "chars": 463,
+     "text": "The Stanford implants were built for people who can barely speak anymore... so they can talk to their families again. Back on that train... a hundred minds go quiet. Maybe the gift was never reading minds. Maybe it's that the inside of your head... is still only yours. For now. So... would you switch it on? Yes or no. Subscribe, so the next What If finds you. Next time: what if we could finally understand animals?... But that story... is for the next What If.",
+     "sents": [
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93
+     ]
+    }
+   ]
+  },
+  "short": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "read-anyones-mind short 01 Hook - sixty thousand",
+     "chars": 495,
+     "text": "Sixty thousand thoughts a day? Wrong. Nobody ever found a study behind that number. Scientists in Canada measured it properly. It's about a tenth of that. Now imagine you could read minds. Step onto a packed train. About a hundred people. Nobody speaking. <break time=\"0.35s\"/>  You'd still hear about eleven new thoughts every second. <break time=\"0.8s\"/> Every polite face... with a voice behind it. And somebody is already building a machine to listen in. The full story is on the channel. So next time someone says sixty thousand...",
+     "sents": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  "reel": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "read-anyones-mind reel 01 Hook - your partner",
+     "chars": 418,
+     "text": "Five out of twenty. Your partner can't read your mind... and never could. In one study, couples together for years guessed each other's answers. Five right. That's all. They were sure they'd got thirteen. <break time=\"0.8s\"/> So the person who knows you best... is mostly guessing. And you're guessing about them too. <break time=\"1.0s\"/> Full story on YouTube: K R's What If Explained. But imagine you could actually hear what they think. Would you want to?",
+     "sents": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  }
+ },
+ "chars": 4630,
+ "with_reserve": 5324
+}

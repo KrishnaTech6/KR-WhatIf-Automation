@@ -1,0 +1,18 @@
+# time | file | spoken line | what to show | Pexels search (landscape unless noted)
+0:04 | metro_crowd_face | You can read anyone's mind now. | a commuter's face in a crowded metro, eyes moving, silent | crowded subway commuters silent
+0:15 | train_doors_crowd | You step onto a packed train. | train doors closing on a packed carriage | crowded train doors closing
+0:18 | train_silent_phones | Not one of them is speaking. | passengers with headphones staring at phones | commuters phones train headphones
+0:58 | meeting_boss_smile | Your boss smiles in the meeting and says, great idea. | manager nodding and smiling across a meeting table | business meeting manager nodding smiling
+1:12 | couple_sofa_phones | couples together for years | a couple on a sofa, each on their own phone | couple sofa phones evening
+1:58 | dinner_polite_taste | who only pretended to love your cooking | someone tastes a home-cooked dish, polite smile | family dinner tasting food smile
+2:22 | job_interview_desk | Job interviews stop working. | interview across a desk, interviewer closes a folder | job interview desk
+2:32 | family_pause_home | they think carefully around you | family at home, someone pauses mid-sentence, looks away | family home conversation pause
+2:52 | mri_scanner_slide | put three people in a brain scanner | a person sliding into an MRI scanner | mri scanner patient
+3:00 | headphones_listening | listened to about sixteen hours of stories | someone lying still with headphones, listening | person listening headphones eyes closed
+3:40 | eeg_headband_desk | Headbands and headphones that read brain waves | a person wearing an EEG headband at a desk | eeg headband meditation
+4:12 | hospital_hand_family | so they can talk to their families again | hospital bed, family holding an older man's hand | hospital family holding hand
+# verticals (portrait)
+S0:12 | v_train_crowd | Step onto a packed train. | crowded train, silent faces | crowded train (portrait)
+S0:22 | v_polite_smile | Every polite face... | close-up polite smile | polite smile woman (portrait)
+R0:02 | v_couple_sofa | Your partner can't read your mind | couple on a sofa on phones | couple sofa phones (portrait)
+R0:15 | v_partner_glance | the person who knows you best | partner glancing over, unsure smile | couple glance (portrait)

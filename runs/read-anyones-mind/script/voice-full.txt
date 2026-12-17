@@ -1,0 +1,72 @@
+TITLE: What If You Could Read Anyone's Mind?
+LANG: en
+ENGINE: aiawaaz
+KEY_BEATS: hook, decoder, train
+HARD_CUT_BEFORE: decoder
+
+[Hook | tense]
+Everyone around you just started thinking out loud.
+You can read anyone's mind now. Your boss. Your partner.
+So why, within a week, will you want this power gone? (pause 0.8 reveal)
+
+[Minute one - the noise | neutral]
+Minute one. You step onto a packed train.
+A hundred people. Not one of them is speaking. (breath) And it's deafening.
+You've probably heard that people have sixty thousand thoughts a day.
+{playful} Nobody ever found a study behind that number.
+{neutral} Researchers at Queen's University in Canada actually measured it. About six thousand two hundred a day.
+I ran the numbers. In one train carriage, that's about eleven new thoughts every second. (pause 1.2 music)
+{tense} But here's the strange part. Somebody, somewhere, is already building a machine version of this power.
+Not so you can read them. So it can read you.
+
+[Hour one - the office | dramatic]
+Hour one. Your boss smiles in the meeting and says, great idea.
+His head says something else. And you realise... you could never tell.
+{neutral} Because you've been reading minds your whole life. Badly.
+{wonder} In one study, couples together for years tried to guess each other's answers. They got five out of twenty.
+{deadpan} They were sure they'd got about thirteen. (pause 1.2 transition)
+
+[Day one - the lies | playful]
+Day one. Now you can hear every lie.
+In movies, a detective spots a liar in seconds.
+In reality, people catch a lie... barely better than a coin toss.
+{wonder} But here's the surprise. Most people aren't lying to you at all.
+{neutral} In a big American survey, six in ten adults said they told no lie that day.
+Almost half of all the lies came from just one person in twenty.
+{warm} By evening, you know exactly who the liars are. And who only pretended to love your cooking.
+If that made you look at your friends a little differently, a like helps this reach someone else.
+Whose mind would you be most scared to hear? Your boss, your partner... or your mother? (pause 1.2 music)
+
+[Week one - the world | neutral]
+Week one. The whole world finds out you can do this.
+Job interviews stop working. Every salary talk ends in one minute.
+Poker players won't sit across from you.
+{tense} And the people closest to you start doing something strange... they think carefully around you.
+{neutral} Which is when you understand what you actually took. Not their secrets. Their last private place.
+
+[Twist - the decoder | deep]
+Here's the part that isn't a what if.
+In twenty twenty-three, scientists at the University of Texas put three people in a brain scanner.
+Each listened to about sixteen hours of stories, while a computer learned how their brain reacted.
+Then it turned brain activity into sentences.
+One person heard, I don't have my driver's license yet.
+The machine wrote, she has not even started to learn to drive yet. (pause 0.8 reveal)
+{deadpan} And to block it? People just... thought about animals.
+{deep} In twenty twenty-five, Stanford went further. Tiny implants decoded words people only imagined saying.
+It even picked up numbers they were silently counting.
+So the scientists added a password... a phrase you think to unlock your own mind.
+
+{dramatic} The real question was never whether you can read minds. It's who gets to read yours.
+Headbands and headphones that read brain waves are already sold online.
+In twenty twenty-four, a review checked thirty of these companies. Twenty-nine appeared to have access to their users' brain data... with no real limits.
+That same year, Colorado became the first American state to protect brain data by law.
+Today, it mostly shows focus and sleep.
+{deep} The worry is what it might show... five years from now.
+
+[Back on the train | warm]
+The Stanford implants were built for people who can barely speak anymore... so they can talk to their families again.
+Back on that train... a hundred minds go quiet.
+Maybe the gift was never reading minds. Maybe it's that the inside of your head... is still only yours. For now.
+So... would you switch it on? Yes or no.
+Subscribe, so the next What If finds you.
+Next time: what if we could finally understand animals?... But that story... is for the next What If.
