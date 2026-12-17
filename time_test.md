@@ -1,4 +1,4 @@
-# Posting-time test (updated Thu 17 Dec 2026, 01:37 AM IST)
+# Posting-time test (updated Thu 17 Dec 2026, 10:29 PM IST)
 
 Each post goes out at a random time inside one window. Score = median of (views at 48 h ÷ that track's typical 48 h views); 1.00 = typical, 1.50 = 50% better. A window counts once it has 3 measured posts; until every window has, posts are spread evenly (exploring). After that 70% of posts go to the best window and the rest keep testing the others.
 
@@ -43,7 +43,5 @@ Status: exploring (needs 3 measured posts in every window).
 
 ## Coming up
 
-- Thu 17 Dec 10:11 AM · Instagram Reels · gold-worthless-overnight short (10 AM-1 PM)
-- Thu 17 Dec 10:15 PM · YouTube Shorts · gold-worthless-overnight short (10 PM-12 AM)
 - Fri 18 Dec 03:28 PM · Instagram Reels · gold-worthless-overnight reel (1-4 PM)
 - Fri 18 Dec 03:32 PM · YouTube Shorts · gold-worthless-overnight reel (1-4 PM)
