@@ -1,3 +1,7 @@
 # Topics you want next. The first line that isn't a comment is used, then removed.
 # Format:  Title | options      options (all optional): Hinglish, English, memes, global, india
 # Example: What If Mumbai Had No Monsoon? | Hinglish | memes
+What If We Could Finally Understand Animals?
+What If You Could Talk to Your Dead Grandparents Again?
+What If You Could Record Your Dreams and Watch Them?
+What If You Could Meet Yourself at 70?
