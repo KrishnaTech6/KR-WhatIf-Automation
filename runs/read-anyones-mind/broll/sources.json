@@ -1,0 +1,128 @@
+{
+ "brain_scan_screen": {
+  "url": "https://videos.pexels.com/video-files/6010766/6010766-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-brain-magnetic-resonance-imaging-result-6010766/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "smile_close": {
+  "url": "https://videos.pexels.com/video-files/3761533/3761533-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/extreme-close-up-of-a-smiling-woman-3761533/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "interview": {
+  "url": "https://videos.pexels.com/video-files/4434067/4434067-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/man-conducting-a-job-interview-4434067/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "couple_sad_v": {
+  "url": "https://videos.pexels.com/video-files/8555700/8555700-hd_1080_1920_24fps.mp4",
+  "page": "https://www.pexels.com/video/a-sad-couple-sitting-on-a-couch-8555700/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "mri_test": {
+  "url": "https://videos.pexels.com/video-files/7089364/7089364-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-man-undergoing-medical-imaging-test-7089364/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "couple_sofa": {
+  "url": "https://videos.pexels.com/video-files/5657791/5657791-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-couple-sitting-on-a-sofa-while-talking-and-using-a-smartphone-5657791/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "couple_silent": {
+  "url": "https://videos.pexels.com/video-files/4334053/4334053-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-silent-couple-having-a-misunderstanding-4334053/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "nurse": {
+  "url": "https://videos.pexels.com/video-files/6130026/6130026-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/nurse-checking-the-patient-6130026/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "mri_slide": {
+  "url": "https://videos.pexels.com/video-files/7088518/7088518-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-man-undergoing-mri-procedure-7088518/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "train_phone": {
+  "url": "https://videos.pexels.com/video-files/7251019/7251019-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/man-using-mobile-phone-inside-a-train-7251019/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "boss_smile": {
+  "url": "https://videos.pexels.com/video-files/4586954/4586954-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-man-smiling-and-nodding-4586954/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "boss_meeting": {
+  "url": "https://videos.pexels.com/video-files/4432819/4432819-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/meeting-with-the-boss-4432819/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "smile_v": {
+  "url": "https://videos.pexels.com/video-files/7049146/7049146-hd_1080_1920_30fps.mp4",
+  "page": "https://www.pexels.com/video/close-up-of-a-woman-smiling-7049146/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "doors_v": {
+  "url": "https://videos.pexels.com/video-files/7251412/7251412-hd_1080_1920_25fps.mp4",
+  "page": "https://www.pexels.com/video/train-doors-closing-7251412/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "subway_v": {
+  "url": "https://videos.pexels.com/video-files/18969031/18969031-hd_1080_1920_30fps.mp4",
+  "page": "https://www.pexels.com/video/new-york-city-subway-18969031/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "meeting": {
+  "url": "https://videos.pexels.com/video-files/7692854/7692854-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-group-of-people-in-a-meeting-7692854/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "city_crowd": {
+  "url": "https://videos.pexels.com/video-files/30350783/13009508_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/busy-street-in-mumbai-with-traffic-and-buildings-30350783/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "tokyo_street": {
+  "url": "https://videos.pexels.com/video-files/38298405/16262176_2560_1440_25fps.mp4",
+  "page": "https://www.pexels.com/video/busy-pedestrian-crossing-in-tokyo-s-urban-street-38298405/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "family_dinner": {
+  "url": "https://videos.pexels.com/video-files/6185444/6185444-uhd_2732_1440_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-family-eating-dinner-together-6185444/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "hand_hold_v": {
+  "page": "https://www.pexels.com/video/a-man-holding-another-person-s-hand-7516765/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5,
+  "url": "https://videos.pexels.com/video-files/7516765/7516765-hd_1080_1920_25fps.mp4"
+ },
+ "headphones_v": {
+  "page": "https://www.pexels.com/video/a-person-listening-to-music-using-a-wireless-headphones-6688138/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5,
+  "url": "https://videos.pexels.com/video-files/6688138/6688138-hd_1080_1920_25fps.mp4"
+ }
+}
