@@ -1,6 +1,6 @@
 {
- "stage": "waiting_final",
+ "stage": "publish_drafts",
  "title": "What If You Could Read Anyone's Mind?",
  "fails": 0,
- "notes": "MAIN 4:12, SHORT 32s, REEL 28s rendered + QA pass; thumbnail made"
+ "notes": "MAIN 4:12, SHORT 32s, REEL 28s rendered + QA pass; thumbnail made | \u27053 OK (18 Dec). Booked: main Fri 18 Dec 11:44 PM IST; Short YT Sat 19 Dec 12:57 PM, IG 1:36 PM; Reel YT Sun 20 Dec 10:13 PM, IG 10:10 AM. vidIQ uploads main 94686a00, short 7500d4ea, reel 2ad69202, thumb ea06d71e. Drafts: main 164139a8 rev 693f4387; short 9e4f83f9 rev 677c5404-be076387; reel 5c05236d rev 633fb503-d87ba0b5. Files on branch release-files/read-anyones-mind. Waiting for Krishna yes to publish."
 }
