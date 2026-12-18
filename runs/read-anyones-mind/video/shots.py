@@ -441,19 +441,19 @@ def SHOTS():
         (at(HK, "so", -0.2), s_why_gone, "cut"),
         # MINUTE ONE
         (B(M1) - 0.5, card("MINUTE ONE", "The noise"), "fade"),
-        (at(M1, "you", -0.2), layer(clip("train_phone", start=10.0), label("A PACKED TRAIN", T(M1, "train") - 0.3, y=120)), "fade"),
+        (at(M1, "you", -0.2), layer(clip("metro_crowd"), label("A PACKED TRAIN", T(M1, "train") - 0.3, y=120)), "fade"),
         (at(M1, "not", -0.3), s_roar, "cut"),
         (at(M1, "youve", -0.3), layer(clip("tokyo_street", start=2.0), dim(0.55), s_myth), "cut"),
         (at(M1, "researchers", -0.2), layer(clip("brain_scan_screen", start=8.0), dim(0.62), s_queens), "cut"),
         (at(M1, "i", -0.2), s_calc, "cut"),
         (at(M1, "but", -0.2), s_eye, "cut"),
-        (at(M1, "not", -0.3, n=2), layer(clip("train_phone", start=24.0), dim(0.35), eye_overlay), "cut"),
+        (at(M1, "not", -0.3, n=2), layer(clip("metro_crowd", push=(1.06, 1.12)), dim(0.45), eye_overlay), "cut"),
         # HOUR ONE
         (B(H1) - 0.5, card("HOUR ONE", "The office"), "fade"),
         (at(H1, "your", -0.2), layer(clip("boss_meeting", start=3.0), great_idea), "fade"),
         (at(H1, "his", -0.3), layer(clip("meeting", start=4.0), dim(0.2), scrambled), "cut"),
         (at(H1, "because", -0.2), layer(clip("meeting", start=10.0), dim(0.6), s_badly), "cut"),
-        (at(H1, "study", -0.8), layer(clip("couple_sofa", start=6.0), label("TOGETHER FOR YEARS", T(H1, "together") - 0.2, y=980, size=56)), "cut"),
+        (at(H1, "study", -0.8), layer(clip("couple_walk"), label("TOGETHER FOR YEARS", T(H1, "together") - 0.2, y=980, size=56)), "cut"),
         (at(H1, "they", -0.2), s_meme1, "cut"),
         # DAY ONE
         (B(D1) - 0.6, card("DAY ONE", "The lies"), "fade"),
@@ -471,7 +471,7 @@ def SHOTS():
         (at(W1, "the", -0.2), layer(clip("tokyo_street", start=8.0), dim(0.3), s_world), "fade"),
         (at(W1, "job", -0.3), layer(clip("interview", start=1.0), label("INTERVIEWS STOP WORKING", T(W1, "interviews") - 0.3, y=120)), "cut"),
         (at(W1, "every", -0.2), layer(clip("boss_meeting", start=6.0), label("SALARY TALK: 1 MINUTE", T(W1, "salary") - 0.3, y=120)), "cut"),
-        (at(W1, "poker", -0.3), s_meme3, "cut"),
+        (at(W1, "poker", -0.3), layer(clip("poker_photo"), label("POKER PLAYERS WON'T SIT ACROSS FROM YOU", T(W1, "poker") - 0.1, y=980, size=50)), "cut"),
         (at(W1, "and", -0.2), layer(clip("couple_silent", start=0.0), label("THEY THINK CAREFULLY AROUND YOU", T(W1, "carefully") - 0.4, y=980, size=52)), "cut"),
         (at(W1, "which", -0.3), s_curtains, "cut"),
         # TWIST (hard silence before it)

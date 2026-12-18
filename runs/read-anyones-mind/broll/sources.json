@@ -124,5 +124,23 @@
   "credit": "Pexels contributor / Pexels",
   "focus": 0.5,
   "url": "https://videos.pexels.com/video-files/6688138/6688138-hd_1080_1920_25fps.mp4"
+ },
+ "couple_walk": {
+  "url": "",
+  "page": "supplied by Krishna (photo)",
+  "credit": "supplied by Krishna",
+  "focus": 0.5
+ },
+ "poker_photo": {
+  "url": "",
+  "page": "supplied by Krishna (photo)",
+  "credit": "supplied by Krishna",
+  "focus": 0.5
+ },
+ "metro_crowd": {
+  "url": "",
+  "page": "supplied by Krishna (photo)",
+  "credit": "supplied by Krishna",
+  "focus": 0.5
  }
 }
