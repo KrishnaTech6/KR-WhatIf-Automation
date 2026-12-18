@@ -263,10 +263,12 @@ def s_curtains(c, t, t0):
 
 # ---------------------------------------------------------------- TWIST
 def s_not_whatif(c, t, t0):
-    c.drawRect(skia.Rect(0, 0, W, H), paint("#000000"))
+    explainer_bg(c, t, tint="magenta")
+    c.drawRect(skia.Rect(0, 0, W, H), paint("space", 0.55))
+    mind_head(c, W / 2, 700, 0.6, t, glow_a=0.35, ring=0.3)
     s = "THIS ISN'T A WHAT IF."
     n = int(len(s) * span(t, T(TW, "heres") - 0.2, T(TW, "if") + 0.2))
-    text(c, s[:n], W / 2, H / 2 + 20, font("extrabold", 92), 1.0)
+    text(c, s[:n], W / 2, 300, font("extrabold", 100), 1.0)
 
 
 def s_texas_proof(c, t, t0):

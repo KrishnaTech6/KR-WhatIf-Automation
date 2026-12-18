@@ -1,6 +1,6 @@
 {
- "stage": "render",
+ "stage": "waiting_final",
  "title": "What If You Could Read Anyone's Mind?",
  "fails": 0,
- "notes": "checkpoint 2 OK (Krishna 18 Dec); Krishna photos: metro_crowd, couple_walk, poker_photo (meme 3 replaced by poker photo)"
+ "notes": "MAIN 4:12, SHORT 32s, REEL 28s rendered + QA pass; thumbnail made"
 }
