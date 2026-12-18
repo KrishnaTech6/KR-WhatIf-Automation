@@ -179,9 +179,14 @@
   {
    "slug": "read-anyones-mind",
    "title": "What If You Could Read Anyone's Mind?",
-   "status": "in progress",
+   "status": "published",
    "date": "2026-12-17",
-   "note": "Krishna's pick from the 17 Dec bold-twist options (#1 Scientific). Defaults: English, India-flavoured, 4-5 min, no memes. Run files on branch claude/read-anyones-mind."
+   "note": "Krishna's pick (17 Dec, #1). English, global, memes 2. Scheduled via vidIQ: main 18 Dec 11:44 PM IST; Short YT 19 Dec 12:57 PM, IG 1:36 PM; Reel YT 20 Dec 10:13 PM, IG 10:10 AM. Files on branch release-files/read-anyones-mind.",
+   "youtube": "https://youtu.be/CeuQycoy4ow",
+   "shorts": [
+    "https://youtube.com/shorts/LEBjD6HRJSk",
+    "https://youtube.com/shorts/djvFTuAfX24"
+   ]
   }
  ]
 }
