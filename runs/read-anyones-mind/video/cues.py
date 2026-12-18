@@ -10,13 +10,10 @@ def HITS():
     return [
         (T("minute_one", "study"), X.stamp_hit(), 0.5),
         (T("minute_one", "machine"), X.glitch(), 0.4),
-        (T("day_one", "coin"), X.chime(880), 0.35),
         (T("twist", "unlock"), X.click(), 0.6),
         (T("twist", "twentynine"), X.impact(2, 0.6), 0.5),
         (T("day_one", "twenty"), X.stamp_hit(), 0.45),
         (T("twist", "wrote"), X.impact(3, 0.5), 0.4),
-        (T("twist", "counting"), X.tick(), 0.5),
-        (T("twist", "five"), X.whoosh(0.8, 4), 0.35),
         (T("back_on_the_train", "quiet"), X.chime(660), 0.3),
         (T("back_on_the_train", "animals"), X.impact(5, 0.5), 0.4),
     ]
