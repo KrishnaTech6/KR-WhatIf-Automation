@@ -40,6 +40,48 @@ GEN_MAX = 5000            # AI Awaaz hard limit per audio
 RESERVE = 0.15            # budget kept for redos
 
 
+_ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+_TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def _say(n):
+    """Cardinal number -> words (enough for scripts: up to billions)."""
+    if n < 20:
+        return [_ONES[n]]
+    if n < 100:
+        return [_TENS[n // 10]] + ([_ONES[n % 10]] if n % 10 else [])
+    for size, name in ((10**9, "billion"), (10**6, "million"), (1000, "thousand"), (100, "hundred")):
+        if n >= size:
+            return _say(n // size) + [name] + (_say(n % size) if n % size else [])
+    return []
+
+
+def _heard_forms(tok):
+    """ASR writes '60,000', '2023', 'realize', 'brainwaves', "KR's": every spoken form the script may use for it."""
+    from .script import norm
+    w = tok.lower().strip(".,?!;:'\"")
+    out = {norm(w)}
+    digits = re.sub(r"[,]", "", w)
+    m = re.fullmatch(r"(\d+)(?:st|nd|rd|th|s|%)?", digits)
+    if m:
+        n = int(m.group(1))
+        out |= {norm(x) for x in _say(n)}
+        if 1100 <= n <= 2099:                      # years: twenty twenty-three, nineteen seventy-one
+            out |= {norm(x) for x in _say(n // 100) + _say(n % 100)}
+            out.add(norm("-".join(_say(n % 100))))
+        if n % 100 and n >= 20:                    # twenty-three as one token
+            out.add(norm("-".join(_say(n % 100)[-2:])))
+        out |= {"percent"} if w.endswith("%") else set()
+    if re.search(r"iz(e|es|ed|ing)$", w):
+        out.add(norm(re.sub(r"iz(e|es|ed|ing)$", r"is\1", w)))
+    if w.startswith("kr"):
+        out |= {"k", norm(w[1:])}
+    for half in ("brain", "head", "phone", "time"):    # closed compounds
+        if w.startswith(half) and len(w) > len(half) + 2:
+            out |= {half, norm(w[len(half):])}
+    return out
+
+
 def settings():
     s = json.load(open(os.path.join(ctx.REPO, "settings.json"))).get("awaaz", {})
     return {"voice_id": s.get("voice_id", "AIA-RZNJ-7A6J-7CSH"), "model": s.get("model", "v2"),
@@ -333,7 +375,7 @@ def qa(jobs):
             fl = noise_floor(x)
             sw = [(si, w) for si in c["sents"] for w in sents[si]["words"]]
             times, _ = _match([norm(w) for _, w in sw], words, 0.35)
-            heard = {norm(w) for _, w in words}
+            heard = set().union(*[_heard_forms(w) for _, w in words]) if words else set()
             for k, si in enumerate(c["sents"]):
                 idx = [n for n, (s, _) in enumerate(sw) if s == si]
                 t0 = times[idx[0]]
@@ -558,7 +600,7 @@ def patch(job, ref, path):
     x = load(keep)
     new = load(path)
     fl = noise_floor(new)
-    a, b = speech_bounds(new, 0, len(new) / SR, fl)
+    a, b = speech_bounds(new, 0, len(new) / SR, fl, len(new) / SR)   # whole take: a pause inside the line is not its end
     new = _fade(new[int(max(0, a - 0.04) * SR):int((b + 0.08) * SR)])
     cut_a = _quiet_cut(x, max(0, r["a"] - 0.25), r["a"] + 0.02)
     cut_b = _quiet_cut(x, r["b"] - 0.02, min(len(x) / SR, r["next"]))
