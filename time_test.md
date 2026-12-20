@@ -1,4 +1,4 @@
-# Posting-time test (updated Sun 20 Dec 2026, 07:57 PM IST)
+# Posting-time test (updated Sun 20 Dec 2026, 09:27 PM IST)
 
 Each post goes out at a random time inside one window. Score = median of (views at 48 h ÷ that track's typical 48 h views); 1.00 = typical, 1.50 = 50% better. A window counts once it has 3 measured posts; until every window has, posts are spread evenly (exploring). After that 70% of posts go to the best window and the rest keep testing the others.
 
@@ -19,12 +19,12 @@ Status: exploring (needs 3 measured posts in every window).
 
 | Window (IST) | Planned | Measured | Median views @48h | Score |
 | --- | --- | --- | --- | --- |
-| 7-10 AM | 3 | 6 | 71 | 1.83 |
-| 10 AM-1 PM | 2 | 5 | 18 | 0.46 |
-| 1-4 PM | 2 | 2 | 12 | 0.29 |
-| 4-7 PM | 2 | 1 | 112 | 2.86 ⭐ |
-| 7-10 PM | 6 | 10 | 59 | 1.51 |
-| 10 PM-12 AM | 2 | 1 | 46 | 1.18 |
+| 7-10 AM | 3 | 6 | 71 | 1.86 |
+| 10 AM-1 PM | 2 | 5 | 18 | 0.47 |
+| 1-4 PM | 2 | 3 | 12 | 0.31 |
+| 4-7 PM | 2 | 1 | 112 | 2.91 ⭐ |
+| 7-10 PM | 6 | 10 | 59 | 1.54 |
+| 10 PM-12 AM | 2 | 2 | 27 | 0.70 |
 
 Status: exploring (needs 3 measured posts in every window).
 
@@ -43,7 +43,6 @@ Status: exploring (needs 3 measured posts in every window).
 
 ## Coming up
 
-- Sun 20 Dec 09:14 PM · YouTube main videos · understand-your-dog main (7-10 PM)
 - Sun 20 Dec 10:13 PM · YouTube Shorts · read-anyones-mind reel (10 PM-12 AM)
 - Mon 21 Dec 04:48 PM · YouTube Shorts · understand-your-dog short (4-7 PM)
 - Mon 21 Dec 11:34 PM · Instagram Reels · understand-your-dog short (10 PM-12 AM)
