@@ -1,6 +1,6 @@
 {
- "stage": "waiting_frames",
+ "stage": "waiting_final",
  "title": "What If You Could Understand Your Dog?",
  "fails": 0,
- "notes": "Voice passed gate (main 99.7%, short 99.0%, reel 100% heard). Frames ready for checkpoint 2. Footage 50% (Pexels, sourced without Chrome). Quality gate round 2: 7/6/7/6/6/8, fixes applied after."
+ "notes": "MAIN/SHORT/REEL rendered + QA PASS; thumbnail THUMB.jpg; waiting for Krishna at checkpoint 3."
 }

@@ -15,6 +15,7 @@ def HITS():
         (T("the_machine", "nobody"), X.stamp_hit(), 0.5),
         (T("the_twist", "whole"), X.chime(660), 0.3),
         (T("eleven_pm", "home"), X.chime(520), 0.25),
+        (T("eleven_pm", "boss"), X.buzz(0.6), 0.35),
     ]
 
 
