@@ -1,0 +1,20 @@
+# time | file name | spoken line | what to show | Pexels search (landscape unless noted)
+0:04 | dog_face_turn | Every bark. Every look. | close-up of a dog's face turning to camera, ears up | dog face close up looking at camera
+0:12 | dog_bark_door | The doorbell rings, and your dog explodes. | dog barking hard at a front door or gate | dog barking at door
+0:22 | wolf_quiet | Adult wolves hardly ever bark. | a wolf standing quietly in snow or forest, looking around | wolf standing forest
+0:45 | street_dog_walk | A big street dog you've never seen comes round the corner. | dog on a leash on a street, a large stray dog walking past | street dog walking india
+0:50 | tail_wag_slowmo | Your dog's tail is wagging. | slow-motion wagging tail from behind | dog tail wagging slow motion
+1:21 | dog_table_stare | You sit down to eat. Your dog sits too. Looks up. | dog sitting beside a dining table staring up, big eyes | dog begging food table
+1:43 | shelter_dogs | In shelters, the dogs that made that face... | dogs in shelter kennels looking up at a visitor | dog shelter kennel
+1:57 | leash_door | You say the word walk... | dog bolting to the door as a leash is picked up | dog excited leash walk door
+2:19 | dog_button | talking buttons on the floor | a dog pressing a big floor button with its paw | dog pressing button
+2:39 | tired_home | You come home after a terrible day. | tired person coming in at night, dropping a bag, dog sniffs their hand | tired man coming home dog greeting
+3:09 | dog_head_knee | your dog already knows you're not. | dog resting its head on a person's knee | dog head on lap comfort
+4:08 | nose_hand | The nose against your hand. | a dog's nose nudging a hand | dog nose nudge hand
+4:18 | dog_feet_night | Your dog curls up at your feet. | dark room, dog curling up at someone's feet, lamp off | dog sleeping at owner feet night
+4:33 | dog_doorway_wait | like your dog at the door | dog sitting at a doorway, waiting | dog waiting at door
+# portrait (verticals)
+short 0:06 | dog_greet_owner_v | its tail swung more to its right | dog greeting owner at the door, tail wagging | dog greeting owner (portrait)
+short 0:23 | gate_leash_v | at the gate | dog on a leash at a gate, another dog passing | dog leash street (portrait)
+reel 0:04 | dog_table_v | when you sit down to eat | dog by a dining table, eyes up | dog begging (portrait)
+reel 0:26 | shelter_v | in shelters | shelter dog looking up | shelter dog (portrait)

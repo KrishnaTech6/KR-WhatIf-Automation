@@ -1,0 +1,77 @@
+TITLE: What If You Could Understand Your Dog?
+LANG: en
+ENGINE: aiawaaz
+KEY_BEATS: hook, machine, home
+HARD_CUT_BEFORE: machine
+
+[Hook | tense]
+Your dog just said its first sentence.
+From today, you understand your dog. Every bark. Every look.
+And the first thing you learn... isn't about your dog. It's about you. (pause 0.8 reveal)
+
+[Seven AM - the bark | neutral]
+Seven AM. The doorbell rings, and your dog explodes.
+You expect a speech. You get three words. Stranger. Door. Now.
+{playful} Here's the strange part. Adult wolves hardly ever bark. By one count, it's about two percent of the sounds they make.
+{neutral} Your dog barks all day. And some scientists think a lot of that barking... is meant for us. (pause 1.2 music)
+{tense} But the bark is the smallest part of what your dog is saying.
+And the biggest part? You can't hear it at all.
+
+[Eight AM - the tail | playful]
+Eight AM, on your walk. A big street dog you've never seen comes round the corner.
+Your dog's tail is wagging. In movies, that means happy.
+In real life... watch which way it swings.
+{neutral} In twenty oh seven, scientists in Italy filmed thirty pet dogs.
+When a dog saw its owner, the tail swung more to its right.
+When it saw a big dog it didn't know... more to its left.
+{deadpan} So your dog just said, I don't like this one. You heard, hello.
+{neutral} And at lunch... it's going to work on you. (pause 1.2 transition)
+
+[One PM - the eyebrows | wonder]
+One PM. You sit down to eat. Your dog sits too. Looks up. And raises its eyebrows.
+That face is not an accident.
+Dogs have a small muscle above each eye that lifts the inner eyebrow. Wolves... barely have it.
+It most likely grew during the thousands of years dogs spent living beside us.
+In shelters, the dogs that made that face more often... found homes faster.
+{deadpan} So the face means one thing. It works on you. (pause 0.8 weight)
+{warm} If you've ever lost half your lunch to that face, a like helps this reach another dog lover.
+
+[Five PM - the words | neutral]
+Five PM. You say the word walk... and your dog is at the door before you finish.
+In a survey in Canada, owners said the average dog responds to about eighty-nine words and phrases. Some, to more than two hundred.
+So tell me. Apart from walk... what's the one word your dog definitely understands? Put it in the comments.
+In America, some dogs now have talking buttons on the floor. Outside. Play.
+{wonder} When scientists in San Diego tested them, the dogs reacted to the right word... even when a stranger pressed it.
+{neutral} Your dog is learning your language. (breath) How much of its language have you learned? (pause 1.2 transition)
+
+[Eight PM - the nose | neutral]
+Eight PM. You come home after a terrible day. You smile and say, I'm fine.
+Your dog isn't fooled.
+Because most of what a dog notices... comes through its nose.
+A dog's nose has up to three hundred million smell receptors. Yours has about six million.
+In twenty twenty-two, scientists in Belfast gave people a hard maths test against the clock.
+They collected breath and sweat, before and after.
+{dramatic} Trained dogs picked out the stressed sample about ninety-four percent of the time.
+{dramatic} So when you say I'm fine... your dog already knows you're not.
+
+[The machine | deep]
+Here's the part that isn't a what if.
+In twenty twenty-four, a team at the University of Michigan took an AI built for human speech... and pointed it at the barks of seventy-four dogs.
+It tried to work out which dog was barking, its breed, and whether a bark was aggressive.
+Its best scores? About seventy percent. (pause 1.0 weight)
+There's even a prize of up to ten million dollars for the first real two-way conversation with an animal.
+So far, nobody has won it.
+
+[The twist - the hard work | warm]
+So think about who's been doing the hard work.
+We've built AI and offered millions of dollars... and we're still stuck around seventy percent.
+Your dog needed nothing. It learned your words. Your moods. The smell of your worst day.
+{wonder} [softly] You wanted to understand your dog. Your dog has understood you... the whole time.
+{warm} That first sentence from this morning? You've been hearing it all day. The tail. The eyebrows. The nose against your hand. (pause 1.5 music)
+
+[Eleven PM - home | warm]
+Eleven PM. Lights off. Your dog curls up at your feet.
+No words. Just... you're home.
+Be honest. If your dog could say one sentence about you... would you want to hear it?
+Subscribe, and the next What If waits for you... like your dog at the door.
+{soft} Next time: what if your boss couldn't call you after six PM?... But that story... is for the next What If.

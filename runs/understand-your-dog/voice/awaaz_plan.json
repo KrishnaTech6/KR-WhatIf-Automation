@@ -1,0 +1,257 @@
+{
+ "voice_id": "AIA-RZNJ-7A6J-7CSH",
+ "model": "v2",
+ "language": "en-IN",
+ "jobs": {
+  "main": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "understand-your-dog main 01 Hook",
+     "chars": 170,
+     "text": "Your dog just said its first sentence. From today, you understand your dog. Every bark. Every look. And the first thing you learn... isn't about your dog. It's about you. <break time=\"0.8s\"/>",
+     "sents": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "understand-your-dog main 02 Seven AM - the bark",
+     "chars": 436,
+     "text": "Seven AM. The doorbell rings, and your dog explodes. You expect a speech. You get three words. Stranger. Door. Now. Here's the strange part. Adult wolves hardly ever bark. By one count, it's about two percent of the sounds they make. Your dog barks all day. And some scientists think a lot of that barking... is meant for us. <break time=\"1.0s\"/> But the bark is the smallest part of what your dog is saying. And the biggest part? You can't hear it at all.",
+     "sents": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "idx": 3,
+     "title": "understand-your-dog main 03 Eight AM - the tail",
+     "chars": 471,
+     "text": "Eight AM, on your walk. A big street dog you've never seen comes round the corner. Your dog's tail is wagging. In movies, that means happy. In real life... watch which way it swings. In twenty oh seven, scientists in Italy filmed thirty pet dogs. When a dog saw its owner, the tail swung more to its right. When it saw a big dog it didn't know... more to its left. So your dog just said, I don't like this one. You heard, hello. And at lunch... it's going to work on you. <break time=\"1.0s\"/>",
+     "sents": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "idx": 4,
+     "title": "understand-your-dog main 04 One PM - the eyebrows",
+     "chars": 503,
+     "text": "One PM. You sit down to eat. Your dog sits too. Looks up. And raises its eyebrows. That face is not an accident. Dogs have a small muscle above each eye that lifts the inner eyebrow. Wolves... barely have it. It most likely grew during the thousands of years dogs spent living beside us. In shelters, the dogs that made that face more often... found homes faster. So the face means one thing. It works on you. <break time=\"0.8s\"/> If you've ever lost half your lunch to that face, a like helps this reach another dog lover.",
+     "sents": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+     ]
+    },
+    {
+     "idx": 5,
+     "title": "understand-your-dog main 05 Five PM - the words",
+     "chars": 589,
+     "text": "Five PM. You say the word walk... and your dog is at the door before you finish. In a survey in Canada, owners said the average dog responds to about eighty-nine words and phrases. Some, to more than two hundred. So tell me. Apart from walk... what's the one word your dog definitely understands? Put it in the comments. In America, some dogs now have talking buttons on the floor. Outside. Play. When scientists in San Diego tested them, the dogs reacted to the right word... even when a stranger pressed it. Your dog is learning your language. <break time=\"0.35s\"/> How much of its language have you learned? <break time=\"1.0s\"/>",
+     "sents": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67
+     ]
+    },
+    {
+     "idx": 6,
+     "title": "understand-your-dog main 06 Eight PM - the nose",
+     "chars": 540,
+     "text": "Eight PM. You come home after a terrible day. You smile and say, I'm fine. Your dog isn't fooled. Because most of what a dog notices... comes through its nose. A dog's nose has up to three hundred million smell receptors. Yours has about six million. In twenty twenty-two, scientists in Belfast gave people a hard maths test against the clock. They collected breath and sweat, before and after. Trained dogs picked out the stressed sample about ninety-four percent of the time. So when you say I'm fine... your dog already knows you're not.",
+     "sents": [
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+     ]
+    },
+    {
+     "idx": 7,
+     "title": "understand-your-dog main 07 The machine",
+     "chars": 448,
+     "text": "Here's the part that isn't a what if. In twenty twenty-four, a team at the University of Michigan took an AI built for human speech... and pointed it at the barks of seventy-four dogs. It tried to work out which dog was barking, its breed, and whether a bark was aggressive. Its best scores? About seventy percent. <break time=\"1.0s\"/> There's even a prize of up to ten million dollars for the first real two-way conversation with an animal. So far, nobody has won it.",
+     "sents": [
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88
+     ]
+    },
+    {
+     "idx": 8,
+     "title": "understand-your-dog main 08 The twist - the hard work",
+     "chars": 437,
+     "text": "So think about who's been doing the hard work. We've built AI and offered millions of dollars... and we're still stuck around seventy percent. Your dog needed nothing. It learned your words. Your moods. The smell of your worst day. [softly] You wanted to understand your dog. Your dog has understood you... the whole time. That first sentence from this morning? You've been hearing it all day. The tail. The eyebrows. The nose against your hand. <break time=\"1.0s\"/>",
+     "sents": [
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103
+     ]
+    },
+    {
+     "idx": 9,
+     "title": "understand-your-dog main 09 Eleven PM - home",
+     "chars": 354,
+     "text": "Eleven PM. Lights off. Your dog curls up at your feet. No words. Just... you're home. Be honest. If your dog could say one sentence about you... would you want to hear it? Subscribe, and the next What If waits for you... like your dog at the door. Next time: what if your boss couldn't call you after six PM?... But that story... is for the next What If.",
+     "sents": [
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117
+     ]
+    }
+   ]
+  },
+  "short": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "understand-your-dog short 01 Hook - the tail",
+     "chars": 510,
+     "text": "Thirty dogs showed you've been reading tails wrong. Scientists in Italy filmed them in twenty oh seven. When a dog saw its owner, its tail swung more to its right. When it saw a big dog it didn't know... more to its left. <break time=\"0.8s\"/> Later, dogs watched videos of other dogs wagging. A tail swinging left made their hearts beat faster. So at the gate, your dog said, I don't like this one. You heard... hello. The full video follows your dog for a whole day, on the channel. So next time your dog's tail wags, remember...",
+     "sents": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  "reel": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "understand-your-dog reel 01 Hook - the eyebrows",
+     "chars": 527,
+     "text": "That face you can't say no to? Wolves can't really make it. Your dog can. Watch it when you sit down to eat. The inner eyebrows lift. The eyes look bigger. <break time=\"0.35s\"/> A small muscle above each eye lifts the inner eyebrow. It most likely grew during the thousands of years dogs spent living beside us. So that look isn't just begging. It's your dog's way of saying... please. <break time=\"1.0s\"/> And in shelters, the dogs that made that face more often... found homes faster. Full video on YouTube: K R's What If Explained. Has that face ever worked on you?",
+     "sents": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  }
+ },
+ "chars": 4985,
+ "with_reserve": 5732
+}

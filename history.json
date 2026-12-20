@@ -100,8 +100,100 @@
    "note": "Voice: Krishna's own recording. Scheduled (times set by Krishna): YouTube main 26 Nov 14:05 IST, Short 16:30, Reel 19:30; Instagram tasks trig_01MeWXskwiQWBFnwGZkqtRsa (short 16:30), trig_013NeqjQ63qez5ht3Vvx1UEt (reel 19:30). Run files on branch claude/every-indian-1-crore. Instagram Short posted 26 Nov 16:32 IST. Instagram Reel posted 26 Nov 19:31 IST.",
    "instagram": [
     "https://www.instagram.com/reel/DgM83JrKYSQ/",
-  "https://www.instagram.com/reel/DgNRbHXTXkI/"
+    "https://www.instagram.com/reel/DgNRbHXTXkI/"
    ]
+  },
+  {
+   "slug": "gold-worthless-overnight",
+   "title": "What If Gold Became Worthless Overnight?",
+   "status": "published",
+   "date": "2026-12-16",
+   "note": "Krishna's pick from the 15 Dec topic options (#4). English, memes yes (2-3), global angle. Scheduled via vidIQ: main 16 Dec 11:50 PM IST; Short YT 17 Dec 10:15 PM, IG 17 Dec 10:11 AM; Reel YT 18 Dec 3:32 PM, IG 18 Dec 3:28 PM. Run files on branch claude/gold-worthless-overnight.",
+   "youtube": "https://youtu.be/WnP2TYVjnc4",
+   "shorts": [
+    "https://youtube.com/shorts/VTgZz7w21Fk",
+    "https://youtube.com/shorts/SyOQ1WSEaNA"
+   ]
+  },
+  {
+   "slug": "india-4-day-work-week",
+   "title": "What If India Had a 4-Day Work Week?",
+   "status": "published",
+   "date": "2026-12-14",
+   "youtube": "https://youtu.be/FrM4xMPzMCQ",
+   "shorts": [
+    "https://youtube.com/shorts/SZAQPurWrhc",
+    "https://youtube.com/shorts/OjVOZbpK4qI"
+   ],
+   "note": "Scheduled via vidIQ (random test times incl. new night windows): YT main 14 Dec 11:09 AM IST, Short YT 15 Dec 12:42 AM, Reel YT 16 Dec 11:25 AM; IG Short 15 Dec 11:23 PM, IG Reel 16 Dec 01:26 AM. Files on branch release-files/india-4-day-work-week (Release API blocked)."
+  },
+  {
+   "title": "What If You Woke Up at 5 AM for 30 Days?",
+   "status": "ready",
+   "slug": "woke-up-5am-30-days",
+   "date": "2026-11-18",
+   "note": "Direct public upload (no pre-scheduling): main Wed 25 Nov 6:05 PM IST, Short 25 Nov 9:06 PM, Reel Thu 26 Nov 8:12 PM; Instagram Short/Reel at the same times. Tasks trig_01FMcVUfCeFhYhg7HxYfE7Uu / trig_01VVw7TdaC1jWKSnqF5ysibH / trig_01VtnN1SdyGh7BfTAkCULYYp."
+  },
+  {
+   "title": "What If You Stopped Paying Your EMI?",
+   "status": "published",
+   "slug": "stopped-paying-emi",
+   "note": "Scheduled: YouTube main Thu 19 Nov 6:07 PM IST, Short Fri 20 Nov 9:08 AM, Reel Fri 20 Nov 8:01 PM; Instagram tasks trig_01NyLQqK21TaMXnVhf3eg1E1 (short) + trig_018mKkaLuLwxHvDr7GpZ3kJ6 (reel); main comment failed (403 while private), retried by the Short task. Thumbnail A (newspaper style).",
+   "date": "2026-11-19",
+   "youtube": "https://youtu.be/7WDEIAyEExg",
+   "shorts": [
+    "https://youtube.com/shorts/O3sy6S0j8tA",
+    "https://youtube.com/shorts/F1sJxDTOLes"
+   ],
+   "instagram": []
+  },
+  {
+   "title": "What If You Ate Only Maggi for 30 Days?",
+   "status": "published",
+   "slug": "only-maggi-30-days",
+   "note": "Scheduled: main Sat 21 Nov 18:06 IST, Short Sun 22 Nov 09:10, Reel 20:12; Instagram via scheduled tasks at the same D2 times; main comment failed (403 while private), retried by the Short IG task",
+   "date": "2026-11-21",
+   "youtube": "https://youtu.be/g-h2MsIX3-k",
+   "shorts": [
+    "https://youtube.com/shorts/cbKMLmD8dok",
+    "https://youtube.com/shorts/QvCQcQaYeEE"
+   ],
+   "instagram": []
+  },
+  {
+   "title": "What If You Walked 10,000 Steps Every Day for a Year?",
+   "status": "published",
+   "slug": "walked-10000-steps-year",
+   "date": "2026-11-23",
+   "youtube": "https://youtu.be/D7XMkWJcQDM",
+   "shorts": [
+    "https://youtube.com/shorts/N2F-1NzVZbY",
+    "https://youtube.com/shorts/z02tQRHJ91w"
+   ],
+   "instagram": [
+    "https://www.instagram.com/reel/DgHBjZGBPR5/",
+    "https://www.instagram.com/reel/DgIL5l6s_5a/"
+   ],
+   "note": "Scheduled: YouTube main Mon 23 Nov 18:03 IST, Short Tue 24 Nov 09:08, Reel Tue 24 Nov 20:06; Instagram tasks trig_01VGPLdmi7VAcGGMM184qEFN (short) + trig_018hTn8kCiYjM8xX7ZxoRfBH (reel); main comment failed 403 while private - the Short IG task retries it."
+  },
+  {
+   "slug": "read-anyones-mind",
+   "title": "What If You Could Read Anyone's Mind?",
+   "status": "published",
+   "date": "2026-12-17",
+   "note": "Krishna's pick (17 Dec, #1). English, global, memes 2. Scheduled via vidIQ: main 18 Dec 11:44 PM IST; Short YT 19 Dec 12:57 PM, IG 1:36 PM; Reel YT 20 Dec 10:13 PM, IG 10:10 AM. Files on branch release-files/read-anyones-mind.",
+   "youtube": "https://youtu.be/CeuQycoy4ow",
+   "shorts": [
+    "https://youtube.com/shorts/LEBjD6HRJSk",
+    "https://youtube.com/shorts/djvFTuAfX24"
+   ]
+  },
+  {
+   "slug": "understand-your-dog",
+   "title": "What If You Could Understand Your Dog?",
+   "status": "in progress",
+   "date": "2026-12-20",
+   "note": "Krishna's pick (20 Dec, #1, teased by Read Anyone's Mind). English, India, 4-5 min, no memes. Style atlas."
   }
  ]
 }

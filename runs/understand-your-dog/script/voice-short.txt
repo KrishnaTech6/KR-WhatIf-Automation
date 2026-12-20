@@ -1,0 +1,15 @@
+TITLE: What If You Could Understand Your Dog? — Short
+LANG: en
+ENGINE: aiawaaz
+KEY_BEATS: hook
+HARD_CUT_BEFORE:
+
+[Hook - the tail | dramatic]
+Thirty dogs showed you've been reading tails wrong.
+{neutral} Scientists in Italy filmed them in twenty oh seven.
+When a dog saw its owner, its tail swung more to its right.
+When it saw a big dog it didn't know... more to its left. (pause 0.8 reveal)
+{tense} Later, dogs watched videos of other dogs wagging. A tail swinging left made their hearts beat faster.
+{deadpan} So at the gate, your dog said, I don't like this one. You heard... hello.
+{neutral} The full video follows your dog for a whole day, on the channel.
+So next time your dog's tail wags, remember...
