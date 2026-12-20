@@ -3,6 +3,7 @@ main  -> video/anchors.json        (beat spans + word times; timeline.py switche
 short -> video/anchors_short.json  (script words as written + heard start times; used by vertical.py)
 """
 import difflib
+import re
 import json
 import os
 
@@ -46,7 +47,72 @@ def transcribe(path):
                 cur[1] += tok
         if cur:
             words.append(cur)
-    return words, len(x) / sr
+    return spoken_form(words), len(x) / sr
+
+
+_ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen " \
+        "seventeen eighteen nineteen".split()
+_TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def _under100(n):
+    return _ONES[n] if n < 20 else _TENS[n // 10] + ("-" + _ONES[n % 10] if n % 10 else "")
+
+
+def _num_words(n):
+    """1234567 -> ['one', 'million', 'two', 'hundred', 'thirty-four', 'thousand', ...] (as the scripts spell them)."""
+    if n < 100:
+        return [_under100(n)]
+    for size, name in ((10 ** 9, "billion"), (10 ** 6, "million"), (1000, "thousand"), (100, "hundred")):
+        if n >= size:
+            q, r = divmod(n, size)
+            return _num_words(q) + [name] + (_num_words(r) if r else [])
+    return [str(n)]
+
+
+def _year_words(n):
+    hi, lo = divmod(n, 100)
+    return [_under100(hi)] + (["oh", _ONES[lo]] if 0 < lo < 10 else [_under100(lo)] if lo else ["hundred"])
+
+
+def spoken_form(words):
+    """The ASR writes numbers as digits ('7 a.m.', '2007', '70%', '6pm?'); the voice scripts spell them out
+    ('seven AM', 'twenty oh seven', 'seventy percent'). Rewrite the heard words the way the scripts spell them,
+    so word-match QA and anchors don't count every number as unheard (Dec 2026)."""
+    out = []
+    for t, w in words:
+        m = re.fullmatch(r"([^\w]*)(\d+(?:,\d{3})*(?:\.\d+)?)(%|[ap]\.?m\.?)?([^\w]*)", w, re.I)
+        if not m:
+            lw = w.lower().strip(".,?!")
+            if lw in ("a.m", "p.m", "a.m.", "p.m.") or (lw in ("am", "pm") and out):
+                out.append([t, lw.replace(".", "").upper()]); continue
+            if lw.rstrip(".") in ("m",) and out and out[-1][1].lower() in ("p", "a"):
+                out[-1][1] = out[-1][1].upper() + "M"; continue
+            if re.fullmatch(r"[A-Z]{2,3}", w.strip(".,?!")) and w.strip(".,?!") not in ("AI", "AM", "PM", "OK"):
+                for k, ch in enumerate(w.strip(".,?!")):          # 'KR s' -> 'K', "R's" (scripts spell acronyms)
+                    out.append([t + 0.12 * k, ch])
+                continue
+            if lw == "s" and out and re.fullmatch(r"[A-Z]", out[-1][1]):
+                out[-1][1] += "'s"; continue
+            if lw == "cent" and out and out[-1][1].lower() == "per":
+                out[-1][1] = "percent"; continue
+            out.append([t, w]); continue
+        num = m.group(2).replace(",", "")
+        if "." in num:
+            a, b = num.split(".")
+            toks = _num_words(int(a)) + ["point"] + [_ONES[int(d)] for d in b]
+        else:
+            n = int(num)
+            toks = _year_words(n) if 1900 <= n <= 2099 and "," not in m.group(2) and not m.group(3) else _num_words(n)
+        suf = (m.group(3) or "").lower().replace(".", "")
+        if suf == "%":
+            toks.append("percent")
+        elif suf in ("am", "pm"):
+            toks.append(suf.upper())
+        toks[-1] += m.group(4) or ""
+        for k, tok in enumerate(toks):
+            out.append([t + 0.18 * k, tok])
+    return out
 
 
 def _match(script_words, words, step):
