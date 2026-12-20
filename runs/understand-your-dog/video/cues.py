@@ -8,13 +8,19 @@ from krwi.timeline import T, at, B, E  # noqa: F401   match_flare(), heartbeat()
 
 def HITS():
     return [
-        # (T("hook", "gone"), X.impact(1, 0.8), 0.6),
-        # (at("hook", "scariest", 0.0), X.heartbeat(), 0.6),
+        (T("hook", "sentence"), X.chime(880), 0.35),
+        (T("one_pm", "faster"), X.stamp_hit(), 0.45),
+        (T("five_pm", "stranger"), X.click(), 0.5),
+        (T("eight_pm", "ninetyfour"), X.impact(2, 0.5), 0.45),
+        (T("the_machine", "nobody"), X.stamp_hit(), 0.5),
+        (T("the_twist", "whole"), X.chime(660), 0.3),
+        (T("eleven_pm", "home"), X.chime(520), 0.25),
     ]
 
 
 def AMB():
     return [
-        # (kind in swamp | rain | fire | wind | room, start, end, gain)
-        # ("room", B("payoff"), E("payoff"), 0.5),
+        ("room", B("seven_am"), T("seven_am", "strange"), 0.35),
+        ("wind", T("seven_am", "strange"), T("seven_am", "barks"), 0.3),
+        ("room", B("eleven_pm"), E("eleven_pm"), 0.3),
     ]
