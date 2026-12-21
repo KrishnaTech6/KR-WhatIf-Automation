@@ -335,6 +335,41 @@
    "track": "ig",
    "at": "2026-12-22T17:39+05:30",
    "window": "16-19"
+  },
+  {
+   "slug": "india-social-media-ban-16",
+   "kind": "main",
+   "track": "yt_main",
+   "at": "2026-12-22T08:28+05:30",
+   "window": "07-10"
+  },
+  {
+   "slug": "india-social-media-ban-16",
+   "kind": "short",
+   "track": "yt_short",
+   "at": "2026-12-23T23:37+05:30",
+   "window": "22-24"
+  },
+  {
+   "slug": "india-social-media-ban-16",
+   "kind": "short",
+   "track": "ig",
+   "at": "2026-12-23T16:06+05:30",
+   "window": "16-19"
+  },
+  {
+   "slug": "india-social-media-ban-16",
+   "kind": "reel",
+   "track": "yt_short",
+   "at": "2026-12-24T14:28+05:30",
+   "window": "13-16"
+  },
+  {
+   "slug": "india-social-media-ban-16",
+   "kind": "reel",
+   "track": "ig",
+   "at": "2026-12-24T13:05+05:30",
+   "window": "13-16"
   }
  ],
  "results": [
