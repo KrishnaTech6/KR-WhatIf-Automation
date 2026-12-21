@@ -1,0 +1,278 @@
+{
+ "voice_id": "AIA-RZNJ-7A6J-7CSH",
+ "model": "v2",
+ "language": "en-IN",
+ "jobs": {
+  "main": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "india-social-media-ban-16 main 01 Hook",
+     "chars": 233,
+     "text": "Midnight. Your younger brother's Instagram... is gone. India just banned social media for everyone under sixteen. Every account, overnight. One country already tried it. Within days, about four point seven million accounts were shut. <break time=\"0.8s\"/>",
+     "sents": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "india-social-media-ban-16 main 02 The question - the court",
+     "chars": 205,
+     "text": "So did it give kids their childhood back? <break time=\"0.35s\"/> Or did they just find a way in? This is not just an idea. In December twenty twenty-five, the Madras High Court asked India's government to consider exactly this.",
+     "sents": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "idx": 3,
+     "title": "india-social-media-ban-16 main 03 Day one - the face scan",
+     "chars": 538,
+     "text": "Day one. Seven in the morning. Your brother opens Instagram out of habit. It asks him to prove his age. A face scan. <break time=\"1.0s\"/> He fails. Here is the strange part. Nobody fines him. Nobody fines your parents. Only the company can be fined... for not keeping him out. And YouTube? He can still watch. He just cannot log in. That is exactly how Australia did it, on the tenth of December, twenty twenty-five. <break time=\"1.0s\"/> But Australia is not the strangest part of this story. India has already passed a law that goes further... and almost nobody has noticed it.",
+     "sents": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "idx": 4,
+     "title": "india-social-media-ban-16 main 04 Week one - the workaround",
+     "chars": 330,
+     "text": "Week one. In the movies, a ban means the app simply disappears. In real life... your brother does not need a hacker. He needs you. He asks you to scan your face for him. Just once. In Australia, some kids did exactly that. An older brother, an older sister, sometimes a parent... and they were back in. So did the ban work at all?",
+     "sents": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    },
+    {
+     "idx": 5,
+     "title": "india-social-media-ban-16 main 05 Month three - the number",
+     "chars": 572,
+     "text": "Month three. Australia checked. Before the ban, eighty-six percent of kids aged ten to fifteen used these apps. Three months later... eighty-two. <break time=\"0.8s\"/> Eight in ten... still scrolling. But one thing did change. Three months in, one in three parents... had no idea their child was still on social media. More than before the ban. The ban did not take the phone away. It took the parents out of the loop. <break time=\"1.0s\"/> If this is your house right now... a like helps this reach another family. And tell me honestly in the comments. At fifteen, would you have found a way around it? Yes or no.",
+     "sents": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+     ]
+    },
+    {
+     "idx": 6,
+     "title": "india-social-media-ban-16 main 06 Month six - the study hour",
+     "chars": 555,
+     "text": "Month six. Now think about a phone in a small town. In rural India, three in four teens who can use a smartphone were on social media in a single week. But more than half of them also used it to study. A biology class on YouTube. A maths doubt, late at night. That part survives. Watching a lesson does not need an account. And the mood? Australia's online safety regulator found little to no change in kids' wellbeing after three months. So most kids kept scrolling... and felt about the same. <break time=\"1.0s\"/> Which brings us to the law almost nobody in India has read.",
+     "sents": [
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+     ]
+    },
+    {
+     "idx": 7,
+     "title": "india-social-media-ban-16 main 07 The twist - eighteen",
+     "chars": 542,
+     "text": "India already passed a version of this. In November, twenty twenty-five. And it is not sixteen. <break time=\"1.0s\"/> It is eighteen. Under India's new data protection rules, an app must get a parent's verified permission before it uses the data of anyone under eighteen. The parent is checked through an ID... or DigiLocker. And it all applies by the middle of twenty twenty-seven. <break time=\"1.0s\"/> It is not a ban on the app. It is a lock. And the key... sits with your parents. [thoughtful] Would parents use it? In one survey of city parents, nearly three in four asked for exactly this.",
+     "sents": [
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84
+     ]
+    },
+    {
+     "idx": 8,
+     "title": "india-social-media-ban-16 main 08 Year one - the dinner table",
+     "chars": 555,
+     "text": "Year one. In early research from Australia, the few kids who truly logged off said life felt... a little better. Maybe that is the real lesson. A law can take an app away. Only people can give the time back. So picture your brother at dinner. The phone, face down. Not because a law said so... because someone asked. Sixteen? Eighteen? Or no ban at all? One word in the comments. A new What If lands every couple of days. Subscribe, so the next one finds you. <break time=\"1.0s\"/> Next time: what if your salary stopped tomorrow?... But that story... is for the next What If.",
+     "sents": [
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103
+     ]
+    }
+   ]
+  },
+  "short": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "india-social-media-ban-16 short 01 Hook",
+     "chars": 110,
+     "text": "Australia banned social media for under-sixteens. About four point seven million accounts... shut within days.",
+     "sents": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "india-social-media-ban-16 short 02 The catch",
+     "chars": 301,
+     "text": "So the kids just... stopped scrolling? <break time=\"0.35s\"/> No. Three months later, Australia checked. Some fooled the face scan. Some asked an older brother or sister to do it for them. Before the ban, eighty-six percent of kids aged ten to fifteen used these apps. After... eighty-two. <break time=\"0.8s\"/> Eight in ten... still scrolling.",
+     "sents": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "idx": 3,
+     "title": "india-social-media-ban-16 short 03 The turn",
+     "chars": 131,
+     "text": "Now imagine India tries the same thing. India has already passed a law that goes even further... with an age almost nobody expects. <break time=\"0.8s\"/>",
+     "sents": [
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "idx": 4,
+     "title": "india-social-media-ban-16 short 04 Loop",
+     "chars": 83,
+     "text": "The whole story, month by month, is on the channel. And it all started the night...",
+     "sents": [
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  "reel": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "india-social-media-ban-16 reel 01 Hook",
+     "chars": 36,
+     "text": "One in three parents... had no idea.",
+     "sents": [
+      0,
+      1
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "india-social-media-ban-16 reel 02 The brother",
+     "chars": 596,
+     "text": "Picture your younger brother. Fifteen. India bans social media for everyone under sixteen. His account is frozen. So he comes to you. Scan your face for me. Just once. In Australia, where this really happened, some kids got past the age check with help from an older sibling... or a parent. And three months after the ban, the share of parents who had no idea their child was on social media went up. To one in three. <break time=\"1.0s\"/> The ban did not take the phone away. It took the parents out of the loop. So who should decide? The government... or your family? Full story on YouTube: K R's What If Explained.",
+     "sents": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  }
+ },
+ "chars": 4787,
+ "with_reserve": 5505
+}
