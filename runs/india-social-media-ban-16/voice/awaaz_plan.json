@@ -168,11 +168,12 @@
     {
      "idx": 1,
      "title": "india-social-media-ban-16 short 01 Hook",
-     "chars": 87,
-     "text": "Four point seven million teen accounts, gone. Most of those kids kept scrolling anyway.",
+     "chars": 77,
+     "text": "Four point seven million accounts shut. Your little brother? Still scrolling.",
      "sents": [
       0,
-      1
+      1,
+      2
      ]
     },
     {
@@ -181,14 +182,14 @@
      "chars": 319,
      "text": "This was Australia's social media ban for under-sixteens. Three months in, Australia went and checked. Before the ban, eighty-six percent of kids aged ten to fifteen were on these apps. After it... eighty-two. <break time=\"0.8s\"/> So how? Some fooled the face scan. Others just asked an older brother or sister to scan their face for them.",
      "sents": [
-      2,
       3,
       4,
       5,
       6,
       7,
       8,
-      9
+      9,
+      10
      ]
     },
     {
@@ -197,8 +198,8 @@
      "chars": 136,
      "text": "Now imagine India trying the same thing. Except India has already passed a law on this, and the age it picked isn't the one you'd guess. <break time=\"0.8s\"/>",
      "sents": [
-      10,
-      11
+      11,
+      12
      ]
     },
     {
@@ -207,8 +208,8 @@
      "chars": 60,
      "text": "The full story is on the channel. And it all started with...",
      "sents": [
-      12,
-      13
+      13,
+      14
      ]
     }
    ]
@@ -219,11 +220,12 @@
     {
      "idx": 1,
      "title": "india-social-media-ban-16 reel 01 Hook",
-     "chars": 81,
-     "text": "One in three parents had no idea. Their kid was still online, even after the ban.",
+     "chars": 99,
+     "text": "One in three parents had no idea their kid was still online. Would you? And that was after the ban.",
      "sents": [
       0,
-      1
+      1,
+      2
      ]
     },
     {
@@ -232,7 +234,6 @@
      "chars": 547,
      "text": "Australia banned social media for everyone under sixteen, and millions of accounts got locked. But kids found their way back in. Some fooled the face scan. Some got an older brother or sister to do the scan for them... and sometimes, a parent did. Three months later, that was the number. More parents in the dark than before the ban. <break time=\"1.0s\"/> The phone didn't go away. It just went under the blanket, where nobody's looking. So if India tried this, who should really decide? The government, or your family? Full story on YouTube: K R's What If Explained.",
      "sents": [
-      2,
       3,
       4,
       5,
@@ -243,12 +244,13 @@
       10,
       11,
       12,
-      13
+      13,
+      14
      ]
     }
    ]
   }
  },
- "chars": 5205,
- "with_reserve": 5985
+ "chars": 5213,
+ "with_reserve": 5994
 }
