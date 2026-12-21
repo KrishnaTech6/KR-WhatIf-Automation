@@ -5,63 +5,62 @@ KEY_BEATS: hook, twist
 HARD_CUT_BEFORE: twist
 
 [Hook | tense]
-Midnight. Your younger brother's Instagram... is gone.
-India just banned social media for everyone under sixteen. Every account, overnight.
-Australia already tried it. Within days, about four point seven million accounts were shut. (pause 0.8 reveal)
+It's eleven fifty-eight on a school night.
+Your younger brother is still on Instagram. One more reel, then sleep.
+At midnight, the app logs him out. India has just banned social media for anyone under sixteen. (pause 0.6 reveal)
 
 [The question - the court | neutral]
-So did it give kids their childhood back? (breath) Or did they just find a way in?
-This is not just an idea. In December twenty twenty-five, the Madras High Court asked India's government to consider exactly this.
+Sounds extreme? Australia already did exactly this. Within days, around four point seven million accounts were shut down.
+Oh, and India has quietly passed its own law on this already. I'll come back to that.
+And the Madras High Court has asked our government to look at Australia's version.
+So what actually happens in your house the morning after? Australia's spent a year finding out.
 
 [Day one - the face scan | tense]
-Day one. Seven in the morning. Your brother opens Instagram out of habit.
-It asks him to prove his age. A face scan. (beat) He fails.
-Here is the strange part. Nobody fines him. Nobody fines your parents.
-Only the company can be fined... for not keeping him out.
-And YouTube? He can still watch. He just cannot log in.
-That is exactly how Australia did it. (pause 1.2 music)
-{dramatic} But Australia is not the strangest part of this story.
-India has already passed a law that goes further... and almost nobody has noticed it.
+Day one. Your brother wakes up, opens Instagram out of pure habit, and gets a message asking him to prove his age.
+He tries the face scan. The app looks at him, decides he's fifteen, and locks him out.
+And no, he isn't in trouble. Neither are your parents.
+Under Australia's rules, nobody fines the kid or the family. The only one who pays is the company, if it fails to keep him out.
+YouTube still works, by the way. He can still watch videos. He just can't log in. (pause 0.8 music)
+So by lunch, he's worked out the obvious next step. And it involves you.
 
 [Week one - the workaround | playful]
-Week one. In the movies, a ban means the app simply disappears.
-In real life... your brother does not need a hacker. He needs you.
-He asks you to scan your face for him. Just once.
-In Australia, some kids did exactly that. An older brother, an older sister, sometimes a parent... and they were back in.
-{tense} So did the ban work at all?
+Week one. You'd think a ban means the app just vanishes. It doesn't.
+Your brother doesn't need a hacker. He needs your face. One scan, he promises, and he'll never ask again.
+And this isn't me guessing. In Australia, some kids got past the age check exactly like this.
+An older brother or sister did the scan for them... and sometimes, a parent did.
+So did the ban actually work? Australia went and checked.
 
 [Month three - the number | wonder]
-Month three. Australia checked.
-Before the ban, eighty-six percent of kids aged ten to fifteen used these apps.
-Three months later... eighty-two. (pause 0.8 reveal)
-Eight in ten... still scrolling.
-But one thing did change. Three months in, one in three parents... had no idea their child was still on social media. More than before the ban.
-The ban did not take the phone away. It took the parents out of the loop. (pause 1.2 music)
-{warm} If this is your house right now... a like helps this reach another family.
-And tell me honestly in the comments. At fifteen, would you have found a way around it? Yes or no.
+Month three. Before the ban, eighty-six percent of Australian kids aged ten to fifteen were using these apps.
+Three months later, it was eighty-two. (pause 0.8 reveal) Eight in ten kids, still scrolling.
+But honestly? The next number worries me more.
+Three months in, one in three parents had no idea their child was still on social media. That's more than before the ban.
+The phone didn't go away. It just went under the blanket, where nobody's watching. (pause 1.0 music)
+If that sounds like your house right now, hit like. It helps this reach another family.
+And be honest in the comments. At fifteen, would you have found a way around it? Yes or no.
 
 [Month six - the study hour | soft]
-Month six. Now think about a phone in a small town.
-In rural India, three in four teens who can use a smartphone were on social media in a single week.
-But more than half of them also used it to study.
-A biology class on YouTube. A maths doubt, late at night.
-That part survives. Watching a lesson does not need an account.
-{tense} And the mood? Australia's online safety regulator found little to no change in kids' wellbeing after three months.
-So most kids kept scrolling... and felt about the same. (pause 1.0 transition)
-Which brings us to the law almost nobody in India has read.
+Month six. Now step away from the big cities for a second.
+In rural India, three in four teenagers who can use a smartphone were on social media in a single week.
+But more than half of them also used that same phone to study.
+That's a biology class on YouTube, or a maths doubt someone finally gets at eleven at night.
+And that part survives the ban, because you don't need an account to watch a lesson.
+{tense} What about how kids actually feel? Australia's online safety regulator looked at that too.
+After three months? Barely any change. Most kids kept scrolling, and felt pretty much the same.
+Now, remember that Indian law I mentioned?
 
 [The twist - eighteen | deep]
-India already passed a version of this. In November, twenty twenty-five.
-And it is not sixteen. (beat) It is eighteen.
-Under India's new data protection rules, an app must get a parent's verified permission before it uses the data of anyone under eighteen.
-The parent is checked through an ID... or DigiLocker. And it all applies by the middle of twenty twenty-seven. (pause 1.0 weight)
-It is not a ban on the app. It is a lock. And the key... sits with your parents.
-[thoughtful] Would parents use it? In one survey of city parents, nearly three in four asked for exactly this.
+India passed it in November twenty twenty-five. Hardly anyone noticed, because nobody called it a ban.
+It's tucked inside the new data protection rules. And the age isn't sixteen. (beat) It's eighteen.
+By the middle of twenty twenty-seven, an app will need a parent's verified permission before it can use the data of anyone under eighteen.
+The parent gets checked through an ID, or DigiLocker. (pause 1.0 weight)
+So India didn't ban anything. It put a lock on the door, and gave your parents the key.
+[thoughtful] Would they use it? In one survey of city parents, nearly three in four said this is exactly what they wanted.
 
 [Year one - the dinner table | warm]
-Year one. In early research from Australia, the few kids who truly logged off said life felt... a little better.
-Maybe that is the real lesson. A law can take an app away. Only people can give the time back.
-So picture your brother at dinner. The phone, face down. Not because a law said so... because someone asked.
-Sixteen? Eighteen? Or no ban at all? One word in the comments.
-A new What If lands every couple of days. Subscribe, so the next one finds you. (pause 1.0 music)
+Year one. Early research from Australia found something small but real. The few kids who properly logged off said life felt a little better.
+A law can take an app away, but it can't give anyone their evenings back. That part's still up to us.
+Your brother at dinner, phone face down next to his plate, just because someone asked him.
+So where do you land? Sixteen, eighteen, or no ban at all? One word in the comments.
+There's a new What If every couple of days. Subscribe if you want the next one. (pause 1.0 music)
 Next time: what if your salary stopped tomorrow?... But that story... is for the next What If.
