@@ -1,4 +1,4 @@
-# Posting-time test (updated Mon 21 Dec 2026, 08:10 PM IST)
+# Posting-time test (updated Tue 22 Dec 2026, 01:35 AM IST)
 
 Each post goes out at a random time inside one window. Score = median of (views at 48 h ÷ that track's typical 48 h views); 1.00 = typical, 1.50 = 50% better. A window counts once it has 3 measured posts; until every window has, posts are spread evenly (exploring). After that 70% of posts go to the best window and the rest keep testing the others.
 
@@ -43,7 +43,6 @@ Status: exploring (needs 3 measured posts in every window).
 
 ## Coming up
 
-- Mon 21 Dec 11:34 PM · Instagram Reels · understand-your-dog short (10 PM-12 AM)
 - Tue 22 Dec 08:28 AM · YouTube main videos · india-social-media-ban-16 main (7-10 AM)
 - Tue 22 Dec 03:54 PM · YouTube Shorts · understand-your-dog reel (1-4 PM)
 - Tue 22 Dec 05:39 PM · Instagram Reels · understand-your-dog reel (4-7 PM)
