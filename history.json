@@ -202,10 +202,15 @@
     },
     {
       "title": "What If India Banned Social Media for Under-16s?",
-      "status": "in progress",
+      "status": "published",
       "slug": "india-social-media-ban-16",
-      "date": "2026-12-21",
-      "picked_by": "Krishna (option #2 of second set)"
+      "date": "2026-12-22",
+      "picked_by": "Krishna (option #2 of second set)",
+      "youtube": "https://youtu.be/iFVEKhhiaDw",
+      "shorts": [
+        "https://youtube.com/shorts/p1oy_eO_mUI",
+        "https://youtube.com/shorts/oA-cgiO53zM"
+      ]
     }
   ]
 }

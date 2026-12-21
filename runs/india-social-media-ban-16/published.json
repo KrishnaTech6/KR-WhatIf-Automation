@@ -1,0 +1,21 @@
+{
+ "main": "https://youtu.be/iFVEKhhiaDw",
+ "main_id": "iFVEKhhiaDw",
+ "shorts": [
+  "https://youtube.com/shorts/p1oy_eO_mUI",
+  "https://youtube.com/shorts/oA-cgiO53zM"
+ ],
+ "vidiq_posts": {
+  "main": "3d673d87-2514-492d-aa50-bcb288fe4737",
+  "short": "4f5da473-367d-4cb5-9559-98a9201bc3c6",
+  "reel": "959a2886-3d6c-46ed-81c0-9998edc3c2ae"
+ },
+ "release_ist": {
+  "main": "Tue 22 Dec 08:28 AM",
+  "short_yt": "Wed 23 Dec 11:37 PM",
+  "short_ig": "Wed 23 Dec 04:06 PM",
+  "reel_yt": "Thu 24 Dec 02:28 PM",
+  "reel_ig": "Thu 24 Dec 01:05 PM"
+ },
+ "files_cleaned": false
+}
