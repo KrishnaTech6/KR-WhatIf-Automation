@@ -1,4 +1,4 @@
-# Posting-time test (updated Tue 22 Dec 2026, 01:35 AM IST)
+# Posting-time test (updated Tue 22 Dec 2026, 11:19 PM IST)
 
 Each post goes out at a random time inside one window. Score = median of (views at 48 h ÷ that track's typical 48 h views); 1.00 = typical, 1.50 = 50% better. A window counts once it has 3 measured posts; until every window has, posts are spread evenly (exploring). After that 70% of posts go to the best window and the rest keep testing the others.
 
@@ -6,12 +6,12 @@ Each post goes out at a random time inside one window. Score = median of (views 
 
 | Window (IST) | Planned | Measured | Median views @48h | Score |
 | --- | --- | --- | --- | --- |
-| 7-10 AM | 1 | 1 | 7 | 1.00 |
-| 10 AM-1 PM | 1 | 1 | 115 | 17.22 |
+| 7-10 AM | 1 | 1 | 7 | 0.98 |
+| 10 AM-1 PM | 1 | 1 | 115 | 16.79 |
 | 1-4 PM | 1 | 1 | 1 | 0.15 |
-| 4-7 PM | 4 | 5 | 3 | 0.45 |
-| 7-10 PM | 1 | 2 | 497 | 74.66 ⭐ |
-| 10 PM-12 AM | 2 | 3 | 3 | 0.45 |
+| 4-7 PM | 4 | 5 | 3 | 0.43 |
+| 7-10 PM | 1 | 3 | 174 | 25.45 ⭐ |
+| 10 PM-12 AM | 2 | 3 | 3 | 0.44 |
 
 Status: exploring (needs 3 measured posts in every window).
 
@@ -19,12 +19,12 @@ Status: exploring (needs 3 measured posts in every window).
 
 | Window (IST) | Planned | Measured | Median views @48h | Score |
 | --- | --- | --- | --- | --- |
-| 7-10 AM | 3 | 6 | 71 | 1.97 |
-| 10 AM-1 PM | 2 | 6 | 24 | 0.67 |
-| 1-4 PM | 3 | 3 | 12 | 0.33 |
-| 4-7 PM | 2 | 1 | 112 | 3.08 ⭐ |
-| 7-10 PM | 6 | 10 | 59 | 1.62 |
-| 10 PM-12 AM | 3 | 2 | 27 | 0.74 |
+| 7-10 AM | 3 | 6 | 71 | 1.86 |
+| 10 AM-1 PM | 2 | 7 | 31 | 0.81 |
+| 1-4 PM | 3 | 3 | 12 | 0.31 |
+| 4-7 PM | 2 | 1 | 112 | 2.91 ⭐ |
+| 7-10 PM | 6 | 10 | 59 | 1.54 |
+| 10 PM-12 AM | 3 | 2 | 27 | 0.70 |
 
 Status: exploring (needs 3 measured posts in every window).
 
@@ -43,9 +43,6 @@ Status: exploring (needs 3 measured posts in every window).
 
 ## Coming up
 
-- Tue 22 Dec 08:28 AM · YouTube main videos · india-social-media-ban-16 main (7-10 AM)
-- Tue 22 Dec 03:54 PM · YouTube Shorts · understand-your-dog reel (1-4 PM)
-- Tue 22 Dec 05:39 PM · Instagram Reels · understand-your-dog reel (4-7 PM)
 - Wed 23 Dec 04:06 PM · Instagram Reels · india-social-media-ban-16 short (4-7 PM)
 - Wed 23 Dec 11:37 PM · YouTube Shorts · india-social-media-ban-16 short (10 PM-12 AM)
 - Thu 24 Dec 01:05 PM · Instagram Reels · india-social-media-ban-16 reel (1-4 PM)
