@@ -1,0 +1,278 @@
+{
+ "voice_id": "AIA-RZNJ-7A6J-7CSH",
+ "model": "v2",
+ "language": "en-IN",
+ "jobs": {
+  "main": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "every-mother-on-strike main 01 Hook",
+     "chars": 148,
+     "text": "Your mother just quit. This morning, every mother in India went on strike. <break time=\"0.6s\"/> Yours is on the sofa, feet up, reading the newspaper. The stove is cold.",
+     "sents": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "every-mother-on-strike main 02 The question - the packet",
+     "chars": 316,
+     "text": "Your father's in the kitchen, holding a packet of dal like somebody forgot to include the instructions. A whole country really did try this once, by the way. By evening, the shops had run out of one very specific food. I'll tell you which. And you're thinking, relax, we'll just order something. So is everyone else.",
+     "sents": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "idx": 3,
+     "title": "every-mother-on-strike main 03 Day one - the whistles",
+     "chars": 405,
+     "text": "Day one. How hard can it be? Dal goes in the cooker, lid goes on, and your father shouts a question from the kitchen. How many whistles? <break time=\"1.0s\"/> She turns the page. The rotis aren't going well either. One's nearly round. One is, very clearly, Australia. <break time=\"1.0s\"/> On a normal day, eight in ten women and girls in India do housework. For men and boys, it's about one in four. So go easy on your father. It's his first day.",
+     "sents": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "idx": 4,
+     "title": "every-mother-on-strike main 04 The first night - the order",
+     "chars": 367,
+     "text": "By eight at night, everybody gives up and opens the same two apps. Those apps deliver roughly fifty lakh food orders a day. India has more than thirty crore homes. So if every home orders dinner tonight... about one in sixty gets it. <break time=\"0.8s\"/> The other fifty-nine go back to staring at that packet. And this is still only your kitchen. By day three, it gets out of the house.",
+     "sents": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "idx": 5,
+     "title": "every-mother-on-strike main 05 Day three - the school and the",
+     "chars": 503,
+     "text": "Day three. Plenty of mothers have a second job, the kind that pays. They've stopped that too. More than half of India's school teachers are women. So at the school down your road, one teacher is watching four classes at once. In government schools, lunch hasn't come. Around nine in ten of the people who cook it are women. Then the milk slows down, because most of the people looking after India's cows and buffaloes are women as well. Your father drinks his tea black, and doesn't say a word about it.",
+     "sents": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    },
+    {
+     "idx": 6,
+     "title": "every-mother-on-strike main 06 Nineteen seventy-five - the da",
+     "chars": 788,
+     "text": "So, that country. It's Iceland, in October nineteen seventy-five. About nine in ten women stopped work on the same day, at home and at the office. You could get fired for going on strike. So they called it a day off. Schools and fish factories shut. Fathers had to take their children to work, and people remember hearing kids in the background of the radio news. And the food that ran out? Sausages. <break time=\"0.8s\"/> Turns out that's what a country full of fathers cooks. That was one day. A year later, Iceland had an equality law. Five years later, it became the first country in the world to elect a woman as president. If you've been picturing one particular face this whole time, leave a like for her. <break time=\"1.0s\"/> And tell me in the comments. What's the one thing in your house that only your mother can find?",
+     "sents": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+     ]
+    },
+    {
+     "idx": 7,
+     "title": "every-mother-on-strike main 07 Week one - the job",
+     "chars": 486,
+     "text": "Week one. The mothers send in their demand. They want a salary. Fair enough, says your father. He gets a pen and writes down the job. Every day of the year, nights included. No Sundays. No sick leave. Cook, nurse, teacher, alarm clock, and the only person who knows where the Aadhaar cards are. Current salary, zero. <break time=\"0.8s\"/> Plus one forwarded message on Mother's Day. So what do you even pay someone for this? Somebody in India has worked it out. I just wish it had been for a happier reason.",
+     "sents": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+     ]
+    },
+    {
+     "idx": 8,
+     "title": "every-mother-on-strike main 08 The twist - the price",
+     "chars": 654,
+     "text": "In June twenty twenty-six, the Supreme Court said a homemaker's work is worth at least thirty thousand rupees a month. The judges called these women nation builders. But they weren't sitting there fixing salaries. <break time=\"1.0s\"/> A homemaker in Haryana had died in a road accident, and the court had to decide what her family had lost. That's what the thirty thousand is for. Accident claims. <break time=\"1.0s\"/> We do work out what she's worth. We just wait until she's gone. <break time=\"1.0s\"/> [thoughtful] So if she's in the next room, do the sum tonight. Thirty thousand a month, for twenty-five years, is ninety lakh rupees. And if she isn't, you already know that number's too small. She never sent you the bill. <break time=\"1.0s\"/>",
+     "sents": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+     ]
+    },
+    {
+     "idx": 9,
+     "title": "every-mother-on-strike main 09 The last morning - the spoon",
+     "chars": 533,
+     "text": "Then one morning, you wake up and you can hear the cooker. She's back in the kitchen. But your father's in there too, and nobody's shouting. How many whistles? Three, she says. <break time=\"1.0s\"/> Then she hands you the spoon, and goes back to her newspaper. So be honest. If she went on strike tomorrow, how long would your house last? One day, three days, or a week? Subscribe for the next What If, and watch it with whoever you'd ask about the whistles. <break time=\"1.0s\"/> Next time: what if your salary stopped tomorrow?... But that story... is for the next What If.",
+     "sents": [
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93
+     ]
+    }
+   ]
+  },
+  "short": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "every-mother-on-strike short 01 Hook",
+     "chars": 70,
+     "text": "Ninety percent of a country's women quit for a day. Your home is next.",
+     "sents": [
+      0,
+      1
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "every-mother-on-strike short 02 The day off",
+     "chars": 413,
+     "text": "This was Iceland, nineteen seventy-five. About nine in ten women stopped. No cooking, no office, no looking after the kids. You could get fired for going on strike. So they called it a day off. Fathers turned up at work with their children. People remember hearing kids in the background of the radio news. And by evening, the shops were running out of sausages. <break time=\"0.8s\"/> Because that's what the fathers knew how to cook.",
+     "sents": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "idx": 3,
+     "title": "every-mother-on-strike short 03 The turn",
+     "chars": 126,
+     "text": "That was one tiny country. Now try it in India. More than thirty crore homes, and every mother's on the sofa with her feet up. <break time=\"0.8s\"/>",
+     "sents": [
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "idx": 4,
+     "title": "every-mother-on-strike short 04 Loop",
+     "chars": 70,
+     "text": "The whole story is on the channel. And if you think it can't happen...",
+     "sents": [
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  "reel": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "every-mother-on-strike reel 01 Hook",
+     "chars": 54,
+     "text": "You'd quit your mother's job in one day. It pays zero.",
+     "sents": [
+      0,
+      1
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "every-mother-on-strike reel 02 The advert",
+     "chars": 335,
+     "text": "Here's what the advert would say. Every day of the year, nights included. No Sundays. No sick leave. You'll be the cook, the nurse, the alarm clock, and the only person who knows where anything is. For women who do it, the housework alone is nearly five hours a day. Starting salary, zero. <break time=\"0.6s\"/> Salary after twenty-five years... also zero.",
+     "sents": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "idx": 3,
+     "title": "every-mother-on-strike reel 03 The turn",
+     "chars": 250,
+     "text": "Your mother's been doing it anyway. <break time=\"1.0s\"/> This year, India's Supreme Court actually put a price on that job. What it came to, and why they had to work it out, is in the full video. So what would you pay her? Full story on YouTube: K R's What If Explained.",
+     "sents": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  }
+ },
+ "chars": 5518,
+ "with_reserve": 6345
+}

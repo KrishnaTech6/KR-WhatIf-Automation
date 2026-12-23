@@ -1,0 +1,19 @@
+TITLE: What If Every Mother in India Went on Strike? — Reel
+LANG: en
+ENGINE: aiawaaz
+KEY_BEATS: hook
+HARD_CUT_BEFORE:
+
+[Hook | playful]
+You'd quit your mother's job in one day. It pays zero.
+
+[The advert | playful]
+Here's what the advert would say. Every day of the year, nights included. No Sundays. No sick leave.
+You'll be the cook, the nurse, the alarm clock, and the only person who knows where anything is.
+For women who do it, the housework alone is nearly five hours a day.
+Starting salary, zero. (pause 0.6 reveal) Salary after twenty-five years... also zero.
+
+[The turn | warm]
+Your mother's been doing it anyway. (pause 1.2 weight)
+This year, India's Supreme Court actually put a price on that job. What it came to, and why they had to work it out, is in the full video.
+So what would you pay her? Full story on YouTube: K R's What If Explained.

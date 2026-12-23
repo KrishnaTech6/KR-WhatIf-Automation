@@ -1,0 +1,21 @@
+TITLE: What If Every Mother in India Went on Strike? — Short
+LANG: en
+ENGINE: aiawaaz
+KEY_BEATS: hook
+HARD_CUT_BEFORE:
+
+[Hook | dramatic]
+Ninety percent of a country's women quit for a day. Your home is next.
+
+[The day off | playful]
+This was Iceland, nineteen seventy-five. About nine in ten women stopped. No cooking, no office, no looking after the kids.
+You could get fired for going on strike. So they called it a day off.
+Fathers turned up at work with their children. People remember hearing kids in the background of the radio news.
+And by evening, the shops were running out of sausages. (pause 0.8 reveal) Because that's what the fathers knew how to cook.
+
+[The turn | tense]
+That was one tiny country. Now try it in India.
+More than thirty crore homes, and every mother's on the sofa with her feet up. (pause 0.8 reveal)
+
+[Loop | neutral]
+The whole story is on the channel. And if you think it can't happen...
