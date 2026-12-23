@@ -35,7 +35,7 @@ def CamC(c, zoom=1.0, cx=W / 2, cy=H / 2, t=0.0):
 
 
 # ---------------------------------------------------------------- people
-def figure(k, x, y, s, i=0, old=False, child=False, female=False, cloth=None, mono=None):
+def figure(k, x, y, s, i=0, old=False, child=False, female=False, cloth=None, mono=None, bindi=True):
     """One faceless paper person drawn on k (feet at x, y). mono = a single colour for sepia / silhouettes."""
     if child:
         s = s * 0.62
@@ -59,6 +59,14 @@ def figure(k, x, y, s, i=0, old=False, child=False, female=False, cloth=None, mo
     k.drawCircle(x, y - 314 * s, 38 * s, paint(skin))
     k.drawCircle(x, y - 332 * s, 37 * s, paint(hair))
     k.drawCircle(x, y - 310 * s, 33 * s, paint(skin))
+    if not mono:                                   # a real little face: brows, eyes, smile
+        for sg in (-1, 1):
+            k.drawCircle(x + sg * 13 * s, y - 312 * s, 4.6 * s, paint("#22181C"))
+            k.drawLine(x + sg * 7 * s, y - 324 * s, x + sg * 19 * s, y - 325 * s, paint(hair, stroke=3.4 * s))
+        m_ = skia.Path(); m_.moveTo(x - 10 * s, y - 295 * s); m_.quadTo(x, y - 286 * s, x + 10 * s, y - 295 * s)
+        k.drawPath(m_, paint("#6B2E24", stroke=3.4 * s))
+        if female:
+            k.drawCircle(x, y - 326 * s, 3.4 * s, paint("#C0392B")) if bindi else None
     if old and not mono:
         k.drawCircle(x, y - 352 * s, 17 * s, paint(hair)) if female else None
         # spectacles
@@ -406,3 +414,30 @@ def salary_slip(c, x, y, s, t, p=1.0, key="slip"):
 
 
 
+
+
+def sc_india(c, x, y, s, t, key="sci"):
+    """The Supreme Court of India: long red-and-cream colonnade, central dome, flag. (x, y) = ground, centre."""
+    x, y, a = _j(key, t, x, y, 1.5)
+
+    def d(k):
+        k.drawRect(skia.Rect(x - 470 * s, y - 40 * s, x + 470 * s, y), paint("#C9B48E"))
+        for sg in (-1, 1):
+            k.drawRect(skia.Rect(x + sg * 450 * s if sg < 0 else x + 130 * s, y - 230 * s, x - 130 * s if sg < 0 else x + 450 * s, y - 40 * s), paint("#B5533C"))
+            for i in range(6):
+                cx = x + sg * (165 + i * 52) * s
+                k.drawRect(skia.Rect(cx - 9 * s, y - 215 * s, cx + 9 * s, y - 40 * s), paint("#F4EFE3"))
+            k.drawRect(skia.Rect(x + (-465 if sg < 0 else 120) * s, y - 250 * s, x + (-120 if sg < 0 else 465) * s, y - 222 * s), paint("#F4EFE3"))
+        k.drawRect(skia.Rect(x - 150 * s, y - 300 * s, x + 150 * s, y - 40 * s), paint("#B5533C"))
+        for i in range(5):
+            cx = x + (i - 2) * 58 * s
+            k.drawRect(skia.Rect(cx - 12 * s, y - 285 * s, cx + 12 * s, y - 40 * s), paint("#F4EFE3"))
+        k.drawRect(skia.Rect(x - 165 * s, y - 325 * s, x + 165 * s, y - 295 * s), paint("#F4EFE3"))
+        k.drawRect(skia.Rect(x - 105 * s, y - 375 * s, x + 105 * s, y - 322 * s), paint("#E9DFC9"))
+        dm = skia.Path(); dm.addArc(skia.Rect(x - 115 * s, y - 490 * s, x + 115 * s, y - 260 * s), 180, 180); dm.close()
+        k.drawPath(dm, paint("#E9DFC9")); halftone(k, dm, "#6B4A2A", 0.25)
+        k.drawLine(x, y - 490 * s, x, y - 610 * s, paint("#4A4A55", stroke=7 * s))
+        for i, col_ in enumerate(["#E07A1F", "#FFFFFF", "#2E8B57"]):
+            k.drawRect(skia.Rect(x + 3 * s, y - (610 - i * 18) * s, x + 85 * s, y - (592 - i * 18) * s), paint(col_))
+    cutout(c, d, border=7, shadow=(6, 10))
+    torn_strip(c, x, y + 55 * s, 560 * s, 78 * s, seed=12); type_text(c, "SUPREME COURT", x, y + 55 * s, 46 * s, 1.0)

@@ -377,21 +377,24 @@ def son_curtain(c, t, x, y, s, walk=0.0, mouth="shut", look=(0.9, 0.1), arm=0.0)
         drip(c, x + (-120 + i * 60) * s, y - (520 - 500 * ph) * s, 0.9, 0.9 * (1 - ph * 0.4))
 
 
-def dad(c, x, y, s, t, key="dad", mouth="shut", look=(0, 0), arms=("down", "down"), apron=True, flip=1, dark=0.0):
+def dad(c, x, y, s, t, key="dad", mouth="shut", look=(0, 0), arms=("down", "down"), apron=True, flip=1, dark=0.0,
+        shirt="#5C86A8", check=True, trousers="#4B4F63", glasses=False, grey=True, tie=None, legs=True):
     """The father: check shirt, moustache, greying sides, her apron. (x, y) = feet. arms: down | up | hold | ask."""
     dx, dy, _ = jit(key, t, 1.2)
 
     def d(k):
         k.save(); k.translate(x + dx, y + dy); k.scale(s * flip, s)
         for sg in (-1, 1):
-            limb(k, ((sg * 38, -300), (sg * 44, -160), (sg * 42, -26)), 84, 62, "#4B4F63", "#1E2130")
+            limb(k, ((sg * 38, -300), (sg * 44, -160), (sg * 42, -26)), 84, 62, trousers, "#1E2130")
             k.drawPath(path(("M", sg * 42 - 30, -28), ("L", sg * 42 + 24, -28), ("C", sg * 42 + 62, -22, sg * 42 + 66, 2, sg * 42 + 58, 4), ("L", sg * 42 - 32, 4), ("Z",)), paint("#6B3820"))
         sh = path(("M", -118, -566), ("C", -90, -606, -46, -612, 0, -612), ("C", 46, -612, 92, -606, 120, -566), ("L", 112, -270), ("L", -110, -270), ("Z",))
-        k.drawPath(sh, paint("#5C86A8")); k.save(); k.clipPath(sh, doAntiAlias=True)
-        for i in range(9):
+        k.drawPath(sh, paint(shirt)); k.save(); k.clipPath(sh, doAntiAlias=True)
+        for i in range(9 if check else 0):
             k.drawLine(-120 + i * 30, -620, -120 + i * 30, -260, paint("#E9EEF2", 0.45, stroke=4)); k.drawLine(-130, -600 + i * 38, 130, -600 + i * 38, paint("#2F4F6B", 0.4, stroke=4))
         k.drawRect(skia.Rect(60, -620, 130, -260), paint("#22384C", 0.22)); k.restore()
-        k.drawPath(path(("M", -46, -612), ("L", 0, -560), ("L", 46, -612), ("L", 30, -634), ("L", -30, -634), ("Z",)), paint("#7FA3BF"))
+        k.drawPath(path(("M", -46, -612), ("L", 0, -560), ("L", 46, -612), ("L", 30, -634), ("L", -30, -634), ("Z",)), paint("#7FA3BF" if check else "#FBF7EC"))
+        if tie:
+            k.drawPath(path(("M", -14, -574), ("L", 14, -574), ("L", 24, -380), ("L", 0, -346), ("L", -24, -380), ("Z",)), paint(tie))
         limb(k, ((0, -690), (0, -650), (0, -612)), 80, 84, SKD)
         if apron:
             ap = path(("M", -62, -520), ("L", 62, -520), ("C", 70, -440, 104, -420, 112, -400), ("L", 104, -190), ("Q", 0, -170, -104, -190), ("L", -112, -400), ("C", -104, -420, -70, -440, -62, -520), ("Z",))
@@ -404,10 +407,15 @@ def dad(c, x, y, s, t, key="dad", mouth="shut", look=(0, 0), arms=("down", "down
             sx = sg * 112
             p = {"down": ((sx, -552), (sx + sg * 48, -430), (sx + sg * 26, -318)), "up": ((sx, -552), (sx + sg * 110, -520), (sx + sg * 92, -676)),
                  "hold": ((sx, -552), (sx + sg * 70, -440), (sg * 46, -424)), "ask": ((sx, -552), (sx + sg * 60, -420), (sx + sg * 150, -470))}[a]
-            limb(k, p, 70, 44, SK, SKD); limb(k, (p[0], ((p[0][0] + p[1][0]) / 2, (p[0][1] + p[1][1]) / 2), ((p[0][0] + 2 * p[1][0] + p[2][0]) / 4 * 0.6 + p[0][0] * 0.4, (p[0][1] + 2 * p[1][1] + p[2][1]) / 4 * 0.6 + p[0][1] * 0.4)), 80, 72, "#5C86A8")
+            limb(k, p, 70, 44, SK, SKD); limb(k, (p[0], ((p[0][0] + p[1][0]) / 2, (p[0][1] + p[1][1]) / 2), ((p[0][0] + 2 * p[1][0] + p[2][0]) / 4 * 0.6 + p[0][0] * 0.4, (p[0][1] + 2 * p[1][1] + p[2][1]) / 4 * 0.6 + p[0][1] * 0.4)), 80, 72, shirt)
             hx, hy = p[2]
             hand(k, hx, hy + (10 if a == "down" else -8), 30, {"down": 180, "up": sg * 12, "hold": -sg * 70, "ask": sg * 60}[a], SK, SKD)
-        k.save(); k.scale(1, 1); son_head(k, 0, -766, 96, t, mouth=mouth, look=look, foamy=False, dad=True, rot=2 * math.sin(t * 2), age=50); k.restore()
+        k.save(); k.scale(1, 1); son_head(k, 0, -766, 96, t, mouth=mouth, look=look, foamy=False, dad=grey, rot=2 * math.sin(t * 2), age=50)
+        if glasses:
+            for sg in (-1, 1):
+                k.drawCircle(sg * 36, -774, 27, paint("#22181C", stroke=6))
+            k.drawLine(-9, -774, 9, -774, paint("#22181C", stroke=6))
+        k.restore()
         k.restore()
     cutout(c, d, border=6, shadow=(6, 9))
 
@@ -460,3 +468,35 @@ def fever_scene(c, t, x, y, s, w=W, h=H):
     cutout(c, bed, border=6, shadow=(5, 8))
     cutout(c, lambda k: (k.drawCircle(x - 200 * s, y - 640 * s, 84 * s, paint("#F4EFE3")), k.drawLine(x - 200 * s, y - 640 * s, x - 146 * s, y - 640 * s, paint(INK, stroke=9)), k.drawLine(x - 200 * s, y - 640 * s, x - 200 * s, y - 706 * s, paint(INK, stroke=6))), border=5)
     type_text(c, "3 AM", x - 200 * s, y - 520 * s, 48 * s, 1.0, color="#F4EFE3")
+
+
+def fair(fn):
+    """Draw fn with Icelandic colouring (fair skin, light-brown hair)."""
+    g = globals(); keep = g["SK"], g["SKD"], g["HAIR"]
+    g["SK"], g["SKD"], g["HAIR"] = "#EBC0A0", "#C48F70", "#8A5E34"
+    try:
+        fn()
+    finally:
+        g["SK"], g["SKD"], g["HAIR"] = keep
+
+
+def kid(c, x, y, s, t, key, cloth="#C0392B", girl=False, look=(0, 0), hop=0.0):
+    """A small child with a proper face (x, y = feet)."""
+    dx, dy, _ = jit(key, t, 1.2)
+
+    def d(k):
+        k.save(); k.translate(x + dx, y + dy - hop); k.scale(s, s)
+        for sg in (-1, 1):
+            limb(k, ((sg * 26, -120), (sg * 28, -70), (sg * 27, -14)), 42, 34, "#3D4A63", "#1E2130")
+            k.drawOval(skia.Rect(sg * 30 - 26, -20, sg * 30 + 26, 6), paint("#6B3820"))
+            up = sg > 0
+            limb(k, ((sg * 56, -262), (sg * 100, -230 if not up else -270), (sg * (92 if not up else 118), -160 if not up else -360)), 36, 28, cloth)
+            k.drawCircle(sg * (92 if not up else 118), -150 if not up else -372, 18, paint(SK))
+        b = path(("M", -60, -282), ("Q", 0, -304, 60, -282), ("L", 74 if girl else 60, -100), ("L", -74 if girl else -60, -100), ("Z",))
+        k.drawPath(b, paint(cloth)); halftone(k, b, "#000000", 0.16, step=14)
+        if girl:
+            for sg in (-1, 1):
+                k.drawPath(path(("M", sg * 66, -400), ("C", sg * 118, -390, sg * 120, -310, sg * 96, -270), ("C", sg * 80, -300, sg * 76, -340, sg * 60, -360), ("Z",)), paint(HAIR))
+        son_head(k, 0, -366, 80, t, mouth="shout", look=look, foamy=False, age=7, rot=4 * math.sin(t * 4 + x), wide=1.2)
+        k.restore()
+    cutout(c, d, border=6, shadow=(5, 8))

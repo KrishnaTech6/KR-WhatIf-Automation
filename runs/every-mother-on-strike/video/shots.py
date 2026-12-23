@@ -303,7 +303,7 @@ def s_housework(c, t, t0):
     collage_bg(c, t)
     te, tq = T(D1, "eight"), T(D1, "roughly")
     tm = T(D1, "men")
-    for row, (n, when, fem, y) in enumerate([(8, te, True, 560), (2.7, tq, False, 1010)]):
+    for row, (n, when, fem, y) in enumerate([(8, te, True, 520), (2.7, tq, False, 930)]):
         if row == 1 and t < tm - 0.4:
             break
         for i in range(10):
@@ -311,16 +311,18 @@ def s_housework(c, t, t0):
             on = i < n and t > when - 0.2 + i * 0.05
             part = n - int(n) if (i == int(n) and n != int(n)) else 1
             person(c, x, y, 1.0, t, key=f"hw{row}{i}", i=i, female=fem, mono=None if (on and part == 1) else "#A79C8A")
+            if on and part < 1:                     # the third man is only partly filled in: 2.7 of 10
+                c.save(); c.clipRect(skia.Rect(x - 80, y - 400, x - 46 + 92 * part, y + 20)); person(c, x, y, 1.0, t, key=f"hw{row}{i}", i=i, female=fem); c.restore()
             if on and part == 1:
                 c.drawLine(x + 48, y - 230, x + 60, y - 20, paint("#8B6B3A", stroke=9))
                 cutout(c, lambda k, x=x, y=y: k.drawRect(skia.Rect(x + 34, y - 50, x + 86, y), paint("#E8B13A")), border=3, shadow=(2, 3))
-    index_card(c, 260, 320, 400, 250, rot=-4, seed=61)
+    index_card(c, 260, 330, 400, 250, rot=-4, seed=61)
     type_text(c, "WOMEN + GIRLS", 260, 250, 36, 1.0); type_text(c, "8 IN 10", 260, 350, 92, span(t, te - 0.1, te + 0.3), color=RED_INK)
     if t > tm - 0.4:
-        index_card(c, 260, 800, 400, 250, rot=3, seed=62)
-        type_text(c, "MEN + BOYS", 260, 730, 36, 1.0); type_text(c, "1 IN 4", 260, 830, 92, span(t, tq - 0.1, tq + 0.3), color=RED_INK)
+        index_card(c, 260, 760, 400, 250, rot=3, seed=62)
+        type_text(c, "MEN + BOYS", 260, 690, 36, 1.0); type_text(c, "1 IN 4", 260, 790, 92, span(t, tq - 0.1, tq + 0.3), color=RED_INK)
     headline(c, "WHO DID ANY HOUSEWORK THAT DAY", 1130, 85, 48, span(t, t0, t0 + 0.6), seed=63)
-    src("Time Use Survey 2024 · age 6+", t0 + 0.5, x=330, y=H - 45)(c, t, t0)
+    src("Time Use Survey 2024 · age 6+", t0 + 0.5, x=1600, y=H - 50)(c, t, t0)
 
 
 # ---------------------------------------------------------------- FIRST NIGHT
@@ -372,21 +374,22 @@ def s_secondjob(c, t, t0):
 
 
 def s_doors(c, t, t0):
-    """One sir, four classes."""
+    """One sir, four classes: he runs from door to door, and somebody leans out of every one of them."""
     room(c, t, wall="#C9D6B8", floor="#A97F4F")
-    for i in range(4):
-        x = 300 + i * 440
-        cutout(c, lambda k, x=x: (k.drawRect(skia.Rect(x - 130, 330, x + 130, 860), paint("#3C6E71")), k.drawRect(skia.Rect(x - 90, 390, x + 90, 560), paint("#F4EFE3"))), border=5)
-        type_text(c, f"CLASS {i + 5}", x, 475, 44, 1.0, color=RED_INK)
     u = (t - t0) * 0.62
-    tri = abs((u % 2) - 1) if False else (1 - abs((u % 2.0) - 1.0))
-    x = 220 + tri * 1480
-    bob = abs(math.sin(t * 11)) * 26
-    person(c, x, 985 - bob, 1.35, t, key="sir", i=1, cloth="#F4EFE3")
+    tri = 1 - abs((u % 2.0) - 1.0); x = 220 + tri * 1480; d = -1 if (u % 2) < 1 else 1
+    for i in range(4):
+        dx_ = 300 + i * 440
+        cutout(c, lambda k, x=dx_: (k.drawRect(skia.Rect(x - 130, 370, x + 130, 860), paint("#2F5759")), k.drawRect(skia.Rect(x - 112, 390, x + 112, 860), paint("#17302F"))), border=5)
+        if abs(dx_ - x) > 230:                     # sir's elsewhere: the class is out of control
+            c.save(); c.clipRect(skia.Rect(dx_ - 112, 390, dx_ + 112, 860))
+            kid(c, dx_ + 10, 900, 0.9, t, f"dk{i}", cloth="#F4EFE3", girl=i % 2 == 1, look=(0.8 if x > dx_ else -0.8, 0), hop=abs(math.sin(t * 7 + i)) * 46); c.restore()
+        cutout(c, lambda k, x=dx_: k.drawRect(skia.Rect(x - 120, 268, x + 120, 344), paint("#F4EFE3")), border=4)
+        type_text(c, f"CLASS {i + 5}", dx_, 306, 44, 1.0, color=RED_INK)
+    dad(c, x, 1030 - abs(math.sin(t * 11)) * 26, 0.8, t, key="sir", arms=("up", "ask") if d < 0 else ("ask", "up"), look=(-0.9 * d, 0), mouth="shout", apron=False, shirt="#F4EFE3", check=False, glasses=True, trousers="#5A5148", tie="#8E2A20")
     for i in range(3):
-        d = -1 if (u % 2) < 1 else 1
-        c.drawLine(x + d * (90 + i * 40), 700 + i * 60, x + d * (190 + i * 40), 700 + i * 60, paint(INK, 0.5, stroke=8))
-    headline(c, "ONE SIR. FOUR CLASSES.", W / 2, 150, 66, span(t, T(D3, "one") - 0.2, T(D3, "one") + 0.4), seed=41)
+        c.drawLine(x + d * (150 + i * 40), 700 + i * 60, x + d * (250 + i * 40), 700 + i * 60, paint(INK, 0.5, stroke=8))
+    headline(c, "ONE SIR. FOUR CLASSES.", W / 2, 130, 66, span(t, T(D3, "one") - 0.2, T(D3, "one") + 0.4), seed=41)
 
 
 def s_cooks(c, t, t0):
@@ -599,15 +602,16 @@ def s_office(c, t, t0):
     room(c, t, wall="#B9C8C2", floor="#7A6A55")
     cutout(c, lambda k: (k.drawRect(skia.Rect(1290, 150, 1790, 520), paint("#8FB5C9")), k.drawPath(_hill(1290, 1790, 520), paint("#EDF3F5")), k.drawRect(skia.Rect(1532, 150, 1548, 520), paint("#F4EFE3"))), border=12)
     for i, x in enumerate([420, 1090]):
-        person(c, x, 960, 2.0, t, key=f"of{i}", i=[1, 3][i], cloth=["#6F7F8C", "#8A7A5C"][i])
-        cutout(c, lambda k, x=x: (k.drawRect(skia.Rect(x - 260, 740, x + 260, 790), paint("#8B5A32")), k.drawRect(skia.Rect(x - 240, 790, x - 205, 1000), paint("#6B3F1D")), k.drawRect(skia.Rect(x + 205, 790, x + 240, 1000), paint("#6B3F1D")),
-                                  k.drawRect(skia.Rect(x + 40, 670, x + 190, 740), paint("#4A4A55")), k.drawRect(skia.Rect(x + 70, 630, x + 160, 680), paint("#FDFCF7"))), border=5)
+        tk = T(IC, "children")
+        fair(lambda: dad(c, x, 1130, 1.06, t, key=f"of{i}", arms=("down", "down"), look=((0.8 if i == 0 else -0.8) if t > tk - 0.5 else 0, 0.3), mouth="shock" if t > tk - 0.3 else "shut", apron=False, grey=False, check=False, shirt=["#6F7F8C", "#B08D57"][i], tie=["#8E2A20", "#2F5D8A"][i], glasses=i == 1))
+        cutout(c, lambda k, x=x: (k.drawRect(skia.Rect(x - 290, 760, x + 290, 815), paint("#8B5A32")), k.drawRect(skia.Rect(x - 270, 815, x + 270, 1000), paint("#6B3F1D")),
+                                  k.drawRect(skia.Rect(x + 110, 680, x + 260, 760), paint("#4A4A55")), k.drawRect(skia.Rect(x + 140, 630, x + 230, 690), paint("#FDFCF7"))), border=5)
     tk = T(IC, "children")
-    for i, (x, y) in enumerate([(700, 1010), (170, 1010), (1420, 1010), (820, 1010), (1640, 1010)]):
+    for i, (x, y) in enumerate([(760, 1060), (150, 1060), (1440, 1060), (1690, 1060)]):
         q = back_out(span(t, tk - 0.7 + i * 0.16, tk - 0.4 + i * 0.16))
         if q > 0:
-            person(c, x, y + (1 - q) * 300 - abs(math.sin(t * 6 + i)) * 22, 1.55, t, key=f"kd{i}", i=i, child=True, female=i % 2 == 0)
-    headline(c, "BRING YOUR KID TO WORK", 760, 130, 56, span(t, tk - 0.2, tk + 0.4), seed=45)
+            fair(lambda: kid(c, x, y + (1 - q) * 500, 1.0, t, f"kd{i}", cloth=["#C0392B", "#2E8B57", "#E8B13A", "#6C3483"][i], girl=i % 2 == 0, look=(0.5 - i % 2, 0), hop=abs(math.sin(t * 6 + i)) * 30))
+    headline(c, "BRING YOUR KID TO WORK", 760, 92, 54, span(t, tk - 0.2, tk + 0.4), seed=45)
 
 
 def _hill(x0, x1, y):
@@ -655,6 +659,52 @@ def tease_bg(c, t):
     stamp(c, 1000, 700, "STOPPED", 1.0, color="coral", rot=-12)
 
 
+def s_firstday(c, t, t0):
+    """Dad proudly holds up the Australia roti."""
+    room(c, t, wall="#BFD3C6", floor="#8B6B3A")
+    cutout(c, lambda k: k.drawRect(skia.Rect(1130, 760, 1920, 1080), paint("#A97F4F")), border=6)
+    cooker(c, 1560, 770, 0.8, t, steam=0.7)
+    dad(c, 720, 1120, 1.22, t, key="fd", arms=("ask", "up"), look=(0.8, -0.35), mouth="shut")
+    roti(c, 1025, 200, 125, t, shape="aus", key="rfd")
+    headline(c, "FIRST DAY ON THE JOB", 1490, 130, 58, span(t, T(D1, "never") - 0.2, T(D1, "never") + 0.4), seed=3)
+
+
+def goodluck(c, t, t0):
+    w = T(PH, "luck")
+    q = seen(t, w - 0.3)
+    if q > 0:
+        torn_strip(c, 1420, 790 + (1 - q) * 400, 560, 190, seed=9, color="#F4EFE3", rot=-6)
+        type_text(c, "GOOD LUCK", 1420, 790 + (1 - q) * 400, 82, 1.0, color=RED_INK)
+
+
+def s_calc(c, t, t0):
+    """Somebody did the sum: a calculator trying to price a mother."""
+    collage_bg(c, t)
+    dx, dy, _ = jit("calc", t, 1.5)
+    tw, tr = T(W1, "work", 1) if False else t0 + 1.4, T(W1, "reason")
+    c.save(); c.translate(960 + dx, 560 + dy); c.rotate(-3)
+    cutout(c, lambda k: (k.drawRRect(rr(-330, -480, 330, 480, 46), paint("#34343F")), k.drawRRect(rr(-280, -430, 280, -230, 18), paint("#C9D8B6"))), border=8, shadow=(9, 13))
+    n = int((t - t0) * 9)
+    for r_ in range(4):
+        for q_ in range(4):
+            hit = (n * 7 + 3) % 16 == r_ * 4 + q_ and t < tr - 0.3
+            c.drawRRect(rr(-280 + q_ * 144, -190 + r_ * 160 + (6 if hit else 0), -280 + q_ * 144 + 126, -60 + r_ * 160 + (6 if hit else 0), 18), paint("#E07A1F" if q_ == 3 else ("#FBF7EC" if not hit else "#E8B13A")))
+            type_text(c, "789÷456x123-0.=+"[r_ * 4 + q_], -280 + q_ * 144 + 63, -125 + r_ * 160, 64, 1.0, color="#FFFFFF" if q_ == 3 else INK)
+    s = "₹ " + "".join(str((n * (i + 3) + i * 5) % 10) for i in range(5)) if t < tr - 0.3 else "₹ ?????"
+    type_text(c, s, 250, -325, 116, 1.0, color=INK, align="right"); c.restore()
+    headline(c, "ONE MOTHER", 340, 330, 64, span(t, t0 + 0.2, t0 + 0.7), seed=71, rot=-5)
+    headline(c, "SOMEBODY DID THE SUM", 1610, 760, 40, span(t, t0 + 1.0, t0 + 1.6), seed=72, rot=4)
+
+
+def finds(c, t, t0):
+    """Joke answers dropping in around the question."""
+    w = T(IC, "find")
+    for i, (s, x, y, rt) in enumerate([("THE SCISSORS", 420, 250, -6), ("MY OTHER SOCK", 1500, 220, 5), ("THE CHARGER", 440, 860, 4), ("MY PATIENCE", 1480, 870, -4)]):
+        q = seen(t, w - 2.6 + i * 0.7)
+        if q > 0:
+            torn_strip(c, x, y + (1 - q) * 200, 480, 110, seed=80 + i, color="#EDE4CF", rot=rt); type_text(c, s, x, y + (1 - q) * 200, 50, q, color=RED_INK)
+
+
 def SHOTS():
     return [
         # HOOK
@@ -668,8 +718,7 @@ def SHOTS():
         (at(PH, "then", -0.2), L("man_kitchen", packover(T(PH, "reading")), start=0.0, focus=0.7, rate=0.5), "cut"),
         (at(PH, "and", -0.2), L("phone_ring", msgs([("My mum's stopped too!!", T(PH, "friends"), 1180, 230), ("SAME HERE. No breakfast.", T(PH, "cousins"), 1250, 430)]), start=6.0), "cut"),
         (at(PH, "every", -0.2), s_india, "cut"),
-        (at(PH, "fine", -0.2), L("app_phone", hl("\"I'LL ORDER SOMETHING\"", T(PH, "order"), y=140, size=58),
-                                 stamp_at("GOOD LUCK", T(PH, "luck") - 0.1, x=1420, y=760, rot=-8), start=9.0), "cut"),
+        (at(PH, "fine", -0.2), L("app_phone", hl("\"I'LL ORDER SOMETHING\"", T(PH, "order"), y=140, size=58), goodluck, start=9.0), "cut"),
         (at(PH, "thirty", -0.2), s_sameidea, "cut"),
         (at(PH, "and", -0.2, 2), L("rvk_dusk", hl("A COUNTRY REALLY DID THIS", T(PH, "country"), y=140, size=60), start=1.0), "cut"),
         (at(PH, "and", -0.2, 3), s_shelf, "cut"),
@@ -683,7 +732,7 @@ def SHOTS():
         (at(D1, "she", -0.1), s_page, "cut"),
         (at(D1, "he", -0.2, 3), L("rotis", hl("ROTIS TOO", T(D1, "rotis"), y=140, size=64), start=1.0), "cut"),
         (at(D1, "one", -0.3, 2), s_rotis, "cut"),
-        (at(D1, "hes", -0.2), L("man_kitchen", hl("FIRST DAY ON THE JOB", T(D1, "never"), y=140, size=58), start=0.3, focus=0.7, rate=0.5), "cut"),
+        (at(D1, "hes", -0.2), s_firstday, "cut"),
         (at(D1, "on", -0.2), s_housework, "cut"),
         # FIRST NIGHT
         (B(N1) - 0.4, s_burnt, "fade"),
@@ -711,7 +760,7 @@ def SHOTS():
         (at(IC, "bought", -0.2), L("sausages", hl("THE ONE DINNER THEY KNEW", T(IC, "one"), y=130, size=58), hl("EVERY SHOP: SOLD OUT", T(IC, "make") + 0.2, y=960, size=66, seed=11, rot=2), start=1.0), "cut"),
         (at(IC, "it", -0.2, 4), L("rvk_snow", s_after, start=1.0, d=0.45), "cut"),
         (at(IC, "if", -0.2), L("mother_cook", hl("LEAVE A LIKE FOR HER", T(IC, "like", 2), y=980, size=58), start=9.0), "cut"),
-        (at(IC, "and", -0.2, 5), L("towel", ask("WHAT CAN ONLY YOUR MOTHER FIND?", T(IC, "comments") - 0.2), start=0.5, d=0.3), "cut"),
+        (at(IC, "and", -0.2, 5), L("towel", ask("WHAT CAN ONLY YOUR MOTHER FIND?", T(IC, "comments") - 0.2), finds, start=0.5, d=0.3), "cut"),
         # WEEK ONE
         (B(W1) - 0.6, card("WEEK 1", "The job"), "fade"),
         (at(W1, "and", -0.2), s_demand, "cut"),
@@ -722,6 +771,7 @@ def SHOTS():
         (at(W1, "then", -0.2), lambda c, t, t0: s_advert(c, t, t0, full=True), "cut"),
         (at(W1, "although", -0.2), s_rose, "cut"),
         (at(W1, "so", -0.2), L("thali_sink", numcard("= ₹ ?", "a mother's work", T(W1, "pay"), x=1380, y=560, w=760, h=420, big_size=170), start=3.0), "cut"),
+        (at(W1, "well", -0.2), s_calc, "cut"),
         # TWIST
         (B(TW) - 0.4, s_court, "fade"),
         (at(TW, "they", -0.2), L("woman_trad", numcard("₹30,000", "a month, at least", T(TW, "thirty"), x=1420, y=560, w=760, h=380, big_size=140), start=2.0, d=0.15), "cut"),
