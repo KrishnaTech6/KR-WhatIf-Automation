@@ -1,35 +1,617 @@
-"""Shot list for this video. Engine: tools/krwi (python3 tools/wi.py <slug> sheets | preview | render).
+"""Shot list for 'What If Every Mother in India Went on Strike?' (collage, ~60% real footage).
+Each shot: (start_time, fn(c, t, t0), transition). Times are anchored to words with T / at / B / E."""
+from art import *  # noqa: F401,F403
+from krwi.style import type_font
 
-Rules (pipeline A4): new shot every 2-4 s, something changes at least every 3 s, every number as a comparison,
-minimal text, cold open = the hook's consequence on frame 0, NO logo sting in the opening (Krishna, 13 Dec 2026:
-the biggest drops sat at 0:07-0:17, where the sting was); the engine shows a small corner logo through the first chapter.
-Library shots (krwi.lib): card, logo_sting, end_screen, counter, statement, pills, bars, india_pin, india_states,
-split, kr_react, papers, comment_prompt, tease, layer + stamp_at / pop_at overlays, zoom.
-Write new code only for hero shots and topic drawings (put reusable topic drawings in art.py).
-Style: STYLE is this run's look (`wi.py <slug> style atlas|cinematic|collage`, rule in brand/styles/README.md).
-Library shots switch automatically; draw hero shots IN the style with its helpers (cinematic: cinematic_bg, bloom,
-light_stream, countdown; collage: collage_bg, cutout, halftone, tape, type_text, red_string, jit). Example of one
-shot in all styles: brand/styles/demo/video/shots.py.
-Beat keys: `python3 tools/wi.py <slug> timeline` lists them and their aliases.
-"""
-from krwi.lib import *  # noqa: F401,F403
+HK, SO, PH, D1, N1, D3, IC, W1, TW, LM = ("hook", "the_sofa", "the_phone_calls", "day_one", "the_first_night", "day_three",
+                                          "nineteen_seventy_five", "week_one", "the_twist", "the_last_morning")
 
 
-# ---------------------------------------------------------------- hero shots (topic-specific)
-def s_cold_open(c, t, t0):
-    """Frame 0 must already show the hook's consequence."""
-    explainer_bg(c, t)
-    big_text(c, "REPLACE ME", W / 2, H / 2, 96, span(t, t0, t0 + 0.4), "gold")
+def L(name, *fns, start=0.0, d=0.0, **kw):
+    """Real footage with collage pieces on top."""
+    parts = [clip(name, start=start, **kw)] + ([dim(d)] if d else []) + list(fns)
+    return layer(*parts)
 
 
-# ---------------------------------------------------------------- the list: (start, shot, transition)
-# transitions: cut, fade, iris, zoom, whip, flash.  at("beat", "word", offset) = word time + offset.
+def crop(fn, z, cx, cy):
+    """A fixed crop of a shot (e.g. hands and newspaper only)."""
+    def f(c, t, t0):
+        c.save(); c.translate(W / 2, H / 2); c.scale(z, z); c.translate(-cx, -cy); fn(c, t, t0); c.restore()
+    f.__name__, f.kind, f.clip = getattr(fn, "__name__", "crop"), getattr(fn, "kind", None), getattr(fn, "clip", None)
+    return f
+
+
+def ask(q, when):
+    def f(c, t, t0):
+        comment_card(c, W / 2, H / 2, 1.2, q, span(t, when, when + 0.6), t)
+    return f
+
+
+def room(c, t, wall="#D9C39A", floor="#A97F4F"):
+    collage_bg(c, t)
+    c.drawRect(skia.Rect(0, 0, W, 860), paint(wall))
+    halftone(c, skia.Path().addRect(skia.Rect(0, 0, W, 860)), "#8A6A3A", 0.12, step=26)
+    c.drawRect(skia.Rect(0, 860, W, H), paint(floor))
+    c.drawRect(skia.Rect(0, 848, W, 868), paint("#6B3F1D"))
+
+
+# ---------------------------------------------------------------- HOOK + SOFA
+def s_towel(c, t, t0):
+    """Frame 0: dripping in the doorway, no towel; she's behind the newspaper, ON STRIKE."""
+    room(c, t)
+    mother_sofa(c, 1330, 960, 1.0, t)
+    wet_man(c, 400, 980, 1.0, t)
+    bubble(c, "MUMMY!|WHERE'S MY TOWEL?", 800, 170, 66, 1.0, tail=(-300, 150))
+
+
+def s_noanswer(c, t, t0):
+    room(c, t)
+    k = 1 + 0.10 * ease(span(t, t0, t0 + 2.0))
+    c.save(); c.translate(1330, 600); c.scale(k, k); c.translate(-1330, -600)
+    mother_sofa(c, 1200, 990, 1.25, t)
+    c.restore()
+    bubble(c, ". . .", 640, 210, 90, span(t, T(HK, "no") - 0.1, T(HK, "no") + 0.3), tail=(330, 170))
+
+
+def s_strike(c, t, t0):
+    room(c, t)
+    mother_sofa(c, 1330, 960, 1.0, t, lower=span(t, T(SO, "find") - 0.2, T(SO, "find") + 0.2))
+    wet_man(c, 400, 980, 1.0, t)
+    bubble(c, "FIND IT YOURSELF.", 880, 170, 70, span(t, T(SO, "find") - 0.1, T(SO, "find") + 0.25), tail=(330, 190))
+    stamp(c, 860, 620, "ON STRIKE", span(t, T(SO, "strike") - 0.1, T(SO, "strike") + 0.15), color="coral", rot=-10)
+
+
+def boardover(when=0.0, x=1500, y=300, s=0.9):
+    def f(c, t, t0):
+        q = seen(t, max(when, t0))
+        if q > 0:
+            dx, dy, a = jit("bo", t, 2.0)
+            c.save(); c.translate(x + dx, y + dy + (1 - q) * 500); c.rotate(4)
+            cutout(c, lambda k: board(k, 0, 0, s), border=6, shadow=(6, 10)); c.restore()
+    return f
+
+
+# ---------------------------------------------------------------- THE PHONE CALLS
+def packover(when, x=560, y=590, s=1.15):
+    def f(c, t, t0):
+        q = seen(t, when)
+        if q > 0:
+            packet(c, x, y + (1 - q) * 700, s, t)
+    return f
+
+
+def msgs(items):
+    def f(c, t, t0):
+        for i, (txt, when, x, y) in enumerate(items):
+            bubble(c, txt, x, y, 50, span(t, when - 0.1, when + 0.25), tail=(-60, 90) if i % 2 == 0 else (60, 90), color=["#DCF3D0", "#FDFCF7"][i % 2])
+    return f
+
+
+def s_india(c, t, t0):
+    """The complete India map filling with mothers who have sat down."""
+    collage_bg(c, t)
+    P = india_map(c, 960, 560, 28)
+    cities = [(77.2, 28.6), (72.9, 19.1), (88.3, 22.6), (80.2, 13.1), (77.6, 12.9), (75.8, 26.9), (80.9, 26.8), (85.1, 25.6),
+              (78.5, 17.4), (72.6, 23.0), (91.7, 26.1), (74.9, 31.6), (79.1, 21.1), (85.8, 20.3), (76.3, 10.0), (77.4, 23.3)]
+    a = T(PH, "every")
+    for i, (lo, la) in enumerate(cities):
+        q = back_out(span(t, a + i * 0.09, a + i * 0.09 + 0.25))
+        if q > 0:
+            x, y = P(lo, la)
+            c.save(); c.translate(x, y + 26); c.scale(q, q)
+            mother_sofa(c, 0, 0, 0.155, t, key=f"in{i}", sign=False)
+            c.restore()
+    headline(c, "EVERY MOTHER IN INDIA", 350, 300, 42, span(t, a, a + 0.6), seed=12, rot=-4)
+    stamp(c, 1560, 850, "STOPPED", span(t, T(PH, "stopped") - 0.1, T(PH, "stopped") + 0.15), color="coral", rot=-10)
+    headline(c, "SAME MORNING", 1540, 260, 56, span(t, T(PH, "morning") - 0.4, T(PH, "morning") + 0.1), seed=14, rot=4)
+
+
+def s_sameidea(c, t, t0):
+    collage_bg(c, t)
+    a = T(PH, "thirty")
+    for i in range(60):
+        cx, cy = 150 + (i % 12) * 148, 330 + (i // 12) * 160
+        q = back_out(span(t, a - 0.3 + (i % 17) * 0.05, a + (i % 17) * 0.05))
+        if q > 0:
+            dx, dy, _ = jit(f"h{i}", t, 1.0)
+            c.save(); c.translate(cx + dx, cy + dy); c.scale(q, q)
+            cutout(c, lambda k, i=i: (house(k, 0, 0, 1.0, lit=True, col=["#D9A066", "#C98B6B", "#B7A98A"][i % 3]),
+                                      k.drawRRect(rr(34, -112, 66, -58, 7), paint("#22222A")), k.drawRRect(rr(38, -106, 62, -66, 4), paint("#7EE0C0"))), border=4, shadow=(3, 5))
+            c.restore()
+    headline(c, "30 CRORE+ HOMES · SAME IDEA", W / 2, 140, 64, span(t, a, a + 0.7), seed=17)
+
+
+def s_shelf(c, t, t0, word_t=None):
+    """A shop shelf: the sausage packets go one by one, then SOLD OUT."""
+    te = word_t or T(PH, "sausages")
+    collage_bg(c, t)
+    for r in range(3):
+        y = 400 + r * 230
+        cutout(c, lambda k, y=y: k.drawRect(skia.Rect(260, y, 1660, y + 28), paint("#8B6B3A")), border=4)
+    n = 18
+    gone = int(span(t, t0 + 0.3, te + 0.1) * n)
+    for i in range(n):
+        if i < gone:
+            continue
+        x, y = 380 + (i % 6) * 232, 400 + (i // 6) * 230 - 62
+        dx, dy, _ = jit(f"sp{i}", t, 1.5)
+        cutout(c, lambda k, x=x + dx, y=y + dy: (k.drawRRect(rr(x - 100, y - 58, x + 100, y + 58, 10), paint("#F4EFE3")),
+                                                 sausage(k, x, y - 20, 0.85), sausage(k, x, y + 22, 0.85)), border=4, shadow=(4, 6))
+    headline(c, "SAUSAGES", W / 2, 170, 76, 1.0, seed=19)
+    stamp(c, W / 2, 610, "SOLD OUT", span(t, te - 0.05, te + 0.2), color="coral", rot=-12)
+
+
+def later(c, t, t0):
+    q = seen(t, t0)
+    envelope(c, 960, 560 + (1 - q) * 500, 1.35, t)
+    stamp(c, 900, 480, "LATER", span(t, T(PH, "sausages", 2) - 0.1, T(PH, "sausages", 2) + 0.15), color="teal", rot=-6)
+
+
+# ---------------------------------------------------------------- DAY ONE
+def s_dal(c, t, t0):
+    """Dal goes in, lid on."""
+    room(c, t, wall="#BFD3C6", floor="#8B6B3A")
+    tl = T(D1, "lid")
+    cooker(c, 900, 900, 1.35, t)
+    if t < tl:
+        for i in range(26):
+            ph = ((t - t0) * 1.3 + rng(i, 2)) % 1.0
+            c.drawCircle(870 + (rng(i, 4) - 0.5) * 160, 180 + ph * 230, 11, paint("#E8A92E"))
+        packet(c, 900, 130, 0.75, t, rot=172, key="pk2")
+    person(c, 1560, 960, 2.2, t, key="dad", i=2, cloth="#2F5D8A")
+    headline(c, "STEP 1: DAL. STEP 2: LID. STEP 3...?", W / 2 - 160, 1000, 46, span(t, t0 + 0.2, t0 + 1.2), seed=9)
+
+
+def s_whistles(c, t, t0):
+    """MEME 1: the dramatic triple zoom. Dad. Cooker. KR."""
+    a = T(D1, "whistles") + 0.35
+    e = T(D1, "she") - 0.1
+    k3 = max(0.3, (e - a) / 3)
+    if t < a:
+        room(c, t, wall="#BFD3C6", floor="#8B6B3A")
+        cooker(c, 640, 900, 1.2, t, steam=0.5)
+        person(c, 1430, 1000, 2.5, t, key="dad", i=2, cloth="#2F5D8A")
+        bubble(c, "HOW MANY WHISTLES?!", 900, 190, 74, span(t, T(D1, "how") - 0.1, T(D1, "how") + 0.25), tail=(330, 150))
+        return
+    n = min(2, int((t - a) / k3)); u = clamp((t - a - n * k3) / k3)
+    c.drawRect(skia.Rect(0, 0, W, H), paint(["#7A2E1C", "#22222A", "#3D5A80"][n]))
+    for i in range(28):   # speed lines
+        an = i / 28 * 2 * math.pi
+        p = skia.Path(); p.moveTo(960 + 520 * math.cos(an), 540 + 420 * math.sin(an))
+        p.lineTo(960 + 1400 * math.cos(an - 0.05), 540 + 1400 * math.sin(an - 0.05)); p.lineTo(960 + 1400 * math.cos(an + 0.05), 540 + 1400 * math.sin(an + 0.05)); p.close()
+        c.drawPath(p, paint("#F4EFE3", 0.22))
+    z = 1.0 + 0.35 * ease_out(min(1, u * 2.2))
+    c.save(); c.translate(960, 560); c.scale(z, z)
+    if n == 0:
+        person(c, 0, 1390, 4.2, t, key="dadz", i=2, cloth="#2F5D8A")
+        for sx in (-42, 42):
+            c.drawCircle(sx, 95, 25, paint("#FFFFFF")); c.drawCircle(sx, 95, 10, paint("#1B1030"))
+        c.drawOval(skia.Rect(-22, 150, 22, 190), paint("#5A1F1A"))
+    elif n == 1:
+        cooker(c, -60, 330, 1.5, t, steam=1.0)
+    else:
+        kr_cutout(c, lambda k: draw_kr(k, 0, 470, 1.6, "shocked", t))
+    c.restore()
+    headline(c, ["HOW.", "MANY.", "WHISTLES."][n], W / 2, 960, 110, 1.0, seed=6, rot=0, ink=RED_INK)
+
+
+def s_rotis(c, t, t0):
+    """MEME 2: expectation vs reality."""
+    collage_bg(c, t)
+    ta = T(D1, "australia")
+    cutout(c, lambda k: k.drawRect(skia.Rect(90, 190, 920, 960), paint("#81B29A")), border=10)
+    cutout(c, lambda k: k.drawRect(skia.Rect(1000, 190, 1830, 960), paint("#E07A5F")), border=10)
+    headline(c, "EXPECTATION", 505, 150, 62, 1.0, seed=3, rot=-2)
+    headline(c, "REALITY", 1415, 150, 62, span(t, T(D1, "other") - 0.2, T(D1, "other") + 0.2), seed=4, rot=2)
+    roti(c, 505, 580, 270, t)
+    q = back_out(span(t, ta - 0.25, ta + 0.15))
+    if q > 0:
+        c.save(); c.translate(1415, 580); c.scale(q, q); c.translate(-1415, -580)
+        roti(c, 1415, 580, 300, t, shape="aus", key="rau"); c.restore()
+        if t > ta + 0.45:
+            sx, sy = 1415 + (151.2 - 134) / 20.5 * 300, 580 - (-33.9 + 26.5) / 20.5 * 300 * 1.12
+            pin(c, sx, sy)
+            tag_s(c, "SYDNEY", sx - 30, sy + 90, 34)
+
+
+def tag_s(c, s, x, y, size):
+    torn_strip(c, x, y, text_w(s, type_font(s, size)) + 50, size * 1.8, seed=8, color=PAPER, rot=-3)
+    type_text(c, s, x, y, size, 1.0, color=RED_INK)
+
+
+def s_housework(c, t, t0):
+    """Ten women, eight with a broom. Ten men, not quite three."""
+    collage_bg(c, t)
+    te, tq = T(D1, "eight"), T(D1, "roughly")
+    tm = T(D1, "men")
+    for row, (n, when, fem, y) in enumerate([(8, te, True, 560), (2.7, tq, False, 1010)]):
+        if row == 1 and t < tm - 0.4:
+            break
+        for i in range(10):
+            x = 560 + i * 130
+            on = i < n and t > when - 0.2 + i * 0.05
+            part = n - int(n) if (i == int(n) and n != int(n)) else 1
+            person(c, x, y, 1.0, t, key=f"hw{row}{i}", i=i, female=fem, mono=None if (on and part == 1) else "#A79C8A")
+            if on and part == 1:
+                c.drawLine(x + 48, y - 230, x + 60, y - 20, paint("#8B6B3A", stroke=9))
+                cutout(c, lambda k, x=x, y=y: k.drawRect(skia.Rect(x + 34, y - 50, x + 86, y), paint("#E8B13A")), border=3, shadow=(2, 3))
+    index_card(c, 260, 320, 400, 250, rot=-4, seed=61)
+    type_text(c, "WOMEN + GIRLS", 260, 250, 36, 1.0); type_text(c, "8 IN 10", 260, 350, 92, span(t, te - 0.1, te + 0.3), color=RED_INK)
+    if t > tm - 0.4:
+        index_card(c, 260, 800, 400, 250, rot=3, seed=62)
+        type_text(c, "MEN + BOYS", 260, 730, 36, 1.0); type_text(c, "1 IN 4", 260, 830, 92, span(t, tq - 0.1, tq + 0.3), color=RED_INK)
+    headline(c, "WHO DID ANY HOUSEWORK THAT DAY", 1130, 85, 48, span(t, t0, t0 + 0.6), seed=63)
+    src("Time Use Survey 2024 · age 6+", t0 + 0.5, y=H - 34)(c, t, t0)
+
+
+# ---------------------------------------------------------------- FIRST NIGHT
+def s_burnt(c, t, t0):
+    room(c, t, wall="#B9A88A", floor="#5A4632")
+    cooker(c, 960, 900, 1.6, t, steam=1.0, burnt=1.0)
+    tag("8:00 PM", x=300, y=150, when=t0)(c, t, t0)
+    stamp(c, 1420, 420, "BURNT", span(t, T(N1, "burnt") - 0.1, T(N1, "burnt") + 0.15), color="coral", rot=-10)
+
+
+def s_sixty(c, t, t0):
+    """Sixty homes. One light stays on."""
+    c.drawRect(skia.Rect(0, 0, W, H), paint("#1F2430"))
+    halftone(c, skia.Path().addRect(skia.Rect(0, 0, W, H)), "#0E1118", 0.35, step=30)
+    to, tk = T(N1, "one"), T(N1, "sixty")
+    off = span(t, to - 1.3, to - 0.1)
+    for i in range(60):
+        x, y = 330 + (i % 12) * 115, 365 + (i // 12) * 130
+        lucky = i == 31
+        lit = lucky or rng(i, 9) > off * 1.02
+        dx, dy, _ = jit(f"sx{i}", t, 1.0)
+        cutout(c, lambda k, x=x + dx, y=y + dy: house(k, x, y, 0.92, lit=lit, col="#D9A066" if lit else "#6F675C"), border=3, shadow=(2, 4),
+               border_color=PAPER if lit else "#4A4A55")
+    if t > to - 0.1:
+        x, y = 330 + (31 % 12) * 115, 365 + (31 // 12) * 130
+        marker_circle(c, x, y - 45, 84, 84, span(t, to - 0.1, to + 0.5), color="#FFD54A")
+    headline(c, "60 FAMILIES ORDER DINNER", W / 2, 130, 58, span(t, tk - 0.4, tk + 0.3), seed=27)
+    headline(c, "1 GETS IT", W / 2, 1000, 60, span(t, to, to + 0.4), seed=28, rot=2, ink=RED_INK)
+    if t > tk:
+        type_text(c, "50 lakh orders a day ÷ 30 crore homes (estimate)", W - 40, 215, 28, 1.0, color="#F4EFE3", align="right")
+
+
+# ---------------------------------------------------------------- DAY THREE
+def s_secondjob(c, t, t0):
+    collage_bg(c, t)
+    items = [("6 AM", "HOME", 480, "#E07A1F"), ("9 AM", "WORK", 1000, "#3D5A80"), ("7 PM", "HOME AGAIN", 1500, "#E07A1F")]
+    tw_ = T(D3, "work")
+    for i, (h, l, x, col_) in enumerate(items):
+        when = t0 + 0.2 + i * max(0.35, (tw_ - t0 - 0.3) / 3)
+        if t > when - 0.2:
+            person(c, x, 880, 1.7, t, key=f"sj{i}", i=i + 1, female=True, cloth=SARI)
+            if i == 1:
+                cutout(c, lambda k: (k.drawRRect(rr(x + 80, 700, x + 220, 810, 12), paint("#6B3F1D")), k.drawArc(skia.Rect(x + 120, 665, x + 180, 735), 180, 180, False, paint("#6B3F1D", stroke=9))), border=4)
+            headline(c, h, x, 170, 50, span(t, when, when + 0.3), seed=30 + i)
+            headline(c, l, x, 965, 50, span(t, when, when + 0.3), seed=33 + i)
+    red_string(c, [(590, 170), (890, 170)], span(t, t0 + 0.8, t0 + 1.4)); red_string(c, [(1110, 170), (1390, 170)], span(t, tw_ - 0.4, tw_ + 0.2))
+    if t > tw_ - 0.1:
+        stamp(c, 1000, 560, "STOPPED TOO", span(t, tw_, tw_ + 0.25), color="coral", rot=-10)
+
+
+def s_doors(c, t, t0):
+    """One sir, four classes."""
+    room(c, t, wall="#C9D6B8", floor="#A97F4F")
+    for i in range(4):
+        x = 300 + i * 440
+        cutout(c, lambda k, x=x: (k.drawRect(skia.Rect(x - 130, 330, x + 130, 860), paint("#3C6E71")), k.drawRect(skia.Rect(x - 90, 390, x + 90, 560), paint("#F4EFE3"))), border=5)
+        type_text(c, f"CLASS {i + 5}", x, 475, 44, 1.0, color=RED_INK)
+    u = (t - t0) * 0.62
+    tri = abs((u % 2) - 1) if False else (1 - abs((u % 2.0) - 1.0))
+    x = 220 + tri * 1480
+    bob = abs(math.sin(t * 11)) * 26
+    person(c, x, 985 - bob, 1.35, t, key="sir", i=1, cloth="#F4EFE3")
+    for i in range(3):
+        d = -1 if (u % 2) < 1 else 1
+        c.drawLine(x + d * (90 + i * 40), 700 + i * 60, x + d * (190 + i * 40), 700 + i * 60, paint(INK, 0.5, stroke=8))
+    headline(c, "ONE SIR. FOUR CLASSES.", W / 2, 150, 66, span(t, T(D3, "one") - 0.2, T(D3, "one") + 0.4), seed=41)
+
+
+def s_cooks(c, t, t0):
+    """The empty pot and the ten people who'd normally fill it."""
+    collage_bg(c, t)
+    tn = T(D3, "nine")
+    for i in range(10):
+        x = 210 + i * 167
+        person(c, x, 800, 1.1, t, key=f"ck{i}", i=i, female=i < 9, cloth=[SARI, "#2E8B57", "#6C3483", "#E07A1F"][i % 4] if i < 9 else None,
+               mono=None if i == 9 or t < tn + i * 0.05 else "#8C8478")
+    def pot(k):
+        k.drawOval(skia.Rect(660, 800, 1260, 900), paint("#2A2A33")); k.drawRRect(rr(660, 850, 1260, 1050, 60), paint(STEEL))
+    cutout(c, pot, border=6); type_text(c, "EMPTY", 960, 960, 70, 1.0, color=RED_INK)
+    headline(c, "WHO COOKS THE SCHOOL MEAL", W / 2, 130, 56, span(t, t0, t0 + 0.5), seed=44)
+    stamp(c, W / 2, 290, "9 IN 10: WOMEN", span(t, T(D3, "women", 2) - 0.1, T(D3, "women", 2) + 0.15), color="coral", rot=-5)
+    src("Press estimates, 2024–26", t0 + 0.4, y=H - 34)(c, t, t0)
+
+
+# ---------------------------------------------------------------- ICELAND
+def iceland_over(c, t, t0):
+    outline_map(c, "ISL", 1330, 590, 82, "#7FB3C8", t, "isl")
+    ring = OUT["ISL"][0]
+    lo0 = sum(p[0] for p in ring) / len(ring); la0 = sum(p[1] for p in ring) / len(ring)
+    x, y = 1330 + (-21.9 - lo0) * 82, 590 - (64.13 - la0) * 82 / math.cos(math.radians(la0))
+    pin(c, x, y); tag_s(c, "REYKJAVIK", x + 60, y + 75, 32)
+    headline(c, "ICELAND", 420, 170, 84, span(t, T(IC, "iceland") - 0.2, T(IC, "iceland") + 0.2), seed=50)
+    tag("24 OCT 1975", x=440, y=400, when=T(IC, "october"))(c, t, t0)
+
+
+def s_nine(c, t, t0):
+    """Nine of ten women put it down and walk."""
+    collage_bg(c, t)
+    ts = T(IC, "stopped")
+    for i in range(10):
+        stay = i == 6
+        g = ease(span(t, ts + i * 0.05, ts + 0.9 + i * 0.05)) if not stay else 0
+        x = 210 + i * 167
+        person(c, x, 710, 1.15, t, key=f"nn{i}", i=i, female=True, mono=None if not g > 0.5 else "#A79C8A")
+        if g > 0.3:
+            type_text(c, "OFF", x, 245, 46, 1.0, color=RED_INK)
+    for i, (lab, w) in enumerate([("THE OFFICE", "office"), ("THE COOKING", "cooking"), ("THE KIDS", "kids")]):
+        p = span(t, T(IC, w) - 0.1, T(IC, w) + 0.25)
+        if p > 0:
+            index_card(c, 460 + i * 500, 900, 420, 180, rot=[-4, 2, 5][i], seed=70 + i)
+            type_text(c, lab, 460 + i * 500, 910, 46, p)
+            marker_line(c, [(300 + i * 500, 920), (620 + i * 500, 900)], span(t, T(IC, w) + 0.2, T(IC, w) + 0.5))
+    headline(c, "ABOUT 9 IN 10 WOMEN", W / 2, 100, 60, span(t, T(IC, "nine") - 0.2, T(IC, "nine") + 0.4), seed=52)
+
+
+def s_dayoff(c, t, t0):
+    collage_bg(c, t)
+    tf, td = T(IC, "fired"), T(IC, "day", 2)
+    dx, dy, _ = jit("do", t, 2)
+    cutout(c, lambda k: (k.drawRect(skia.Rect(430 + dx, 260 + dy, 1490 + dx, 620 + dy), paint("#F7F3EA")), k.drawRect(skia.Rect(950 + dx, 620 + dy, 980 + dx, 1000 + dy), paint("#8B6B3A"))), border=8)
+    p = span(t, td - 0.1, td + 0.25)
+    if p <= 0:
+        type_text(c, "STRIKE", 960, 440, 220, 1.0, color=RED_INK)
+        stamp(c, 1420, 760, "YOU'RE FIRED", span(t, tf - 0.1, tf + 0.15), color="coral", rot=-10)
+        marker_line(c, [(520, 470), (1400, 410)], span(t, T(IC, "so") - 0.1, T(IC, "so") + 0.4), width=26)
+    else:
+        type_text(c, "DAY OFF", 960, 440, 220, 1.0, color="#1D6F5C")
+        stamp(c, 1440, 760, "ALLOWED", p, color="teal", rot=-8)
+
+
+def s_after(c, t, t0):
+    ty, te = T(IC, "year"), T(IC, "eighty")
+    for x, big, l1, l2, when, r in [(560, "1976", "Equality law", "passed", ty, -3), (1360, "1980", "First country to elect", "a woman as president", te, 3)]:
+        q = seen(t, when)
+        if q > 0:
+            c.save(); c.translate(x, 540 + (1 - q) * 500)
+            index_card(c, 0, 0, 660, 480, rot=r, seed=int(x)); type_text(c, big, 0, -40, 170, 1.0, color=RED_INK)
+            type_text(c, l1, 0, 95, 46, 1.0); type_text(c, l2, 0, 160, 46, 1.0); c.restore()
+    red_string(c, [(800, 300), (1130, 300)], span(t, te - 0.6, te))
+    headline(c, "AFTER ONE DAY OFF", W / 2, 130, 58, span(t, t0, t0 + 0.5), seed=55)
+
+
+# ---------------------------------------------------------------- WEEK ONE: THE JOB ADVERT
+ROWS = [("HOURS", "Every day of the year", "every"), ("NIGHTS", "A lot of them", "nights"), ("WEEKLY OFF", "None", "sunday"), ("SICK LEAVE", "None", "sick")]
+
+
+def s_advert(c, t, t0, full=False):
+    """MEME 3: the job advert nobody clicks."""
+    collage_bg(c, t)
+    dx, dy, _ = jit("ad", t, 1.5)
+    c.save(); c.translate(dx, dy)
+    cutout(c, lambda k: (k.drawRRect(rr(400, 70, 1520, 1010, 26), paint("#FFFFFF")), k.drawRect(skia.Rect(400, 70, 1520, 190), paint("#2F5D8A"))), border=8, shadow=(8, 12))
+    type_text(c, "WE'RE HIRING: MOTHER", 960, 130, 62, 1.0, color="#FFFFFF")
+    for i, (a, b, w) in enumerate(ROWS):
+        when = T(W1, w) - 0.1
+        p = 1.0 if full else span(t, when, when + 0.45)
+        y = 270 + i * 105
+        type_text(c, a, 470, y, 40, 1.0 if p > 0 else 0, color="#6F675C", align="left")
+        type_text(c, b, 860, y, 46, p, align="left", color=INK)
+        c.drawLine(460, y + 50, 1460, y + 50, paint(INK, 0.15, stroke=3))
+    if full:
+        tz = T(W1, "zero")
+        type_text(c, "SALARY", 470, 715, 48, 1.0, color="#6F675C", align="left")
+        type_text(c, "₹0", 860, 715, 130, span(t, tz - 0.1, tz + 0.15), color=RED_INK, align="left")
+        marker_circle(c, 930, 715, 150, 85, span(t, tz + 0.15, tz + 0.6))
+        if t > tz + 0.5:
+            c.drawRRect(rr(460, 850, 860, 950, 50), paint("#81B29A")); type_text(c, "APPLY NOW", 660, 900, 44, 1.0, color="#FFFFFF")
+            type_text(c, "0 people clicked Apply", 910, 900, 40, span(t, tz + 0.6, tz + 1.0), align="left", color="#6F675C")
+    c.restore()
+    if full:
+        kr("shocked" if t > T(W1, "zero") else "curious", x=1720, y=1030, s=0.62)(c, t, t0)
+
+
+def s_rose(c, t, t0):
+    collage_bg(c, t)
+    cutout(c, lambda k: (k.drawRRect(rr(660, 60, 1260, 1130, 60), paint("#22222A")), k.drawRRect(rr(690, 100, 1230, 1130, 40), paint("#E9E1D0"))), border=8)
+    q = back_out(span(t, T(W1, "rose") - 0.15, T(W1, "rose") + 0.2))
+    if q > 0:
+        c.save(); c.translate(960, 520); c.scale(q, q)
+        c.drawRRect(rr(-230, -300, 230, 300, 24), paint("#DCF3D0"))
+        c.drawLine(0, 40, 0, 200, paint("#2E8B57", stroke=14))
+        for i in range(9):
+            a = i * 0.7; r = 70 - i * 6
+            c.drawCircle(r * 0.6 * math.cos(a), -50 + r * 0.6 * math.sin(a), 46 - i * 3, paint(["#C0392B", "#A33B2B", "#D64545"][i % 3]))
+        type_text(c, "HAPPY MOTHER'S DAY", 0, 240, 36, 1.0, color=RED_INK)
+        type_text(c, "Forwarded many times", 0, -265, 26, 1.0, color="#6F675C"); c.restore()
+    headline(c, "ANNUAL BONUS", 330, 300, 60, span(t, t0 + 0.2, t0 + 0.7), seed=58, rot=-5)
+    headline(c, "1 ROSE", 1590, 640, 70, span(t, T(W1, "rose") + 0.2, T(W1, "rose") + 0.5), seed=59, rot=5, ink=RED_INK)
+
+
+# ---------------------------------------------------------------- THE TWIST
+def s_court(c, t, t0):
+    collage_bg(c, t)
+    court(c, 560, 930, 1.35, t)
+    q = seen(t, T(TW, "june"))
+    if q > 0:
+        index_card(c, 1420, 480 + (1 - q) * 400, 760, 400, rot=2, seed=31)
+        type_text(c, "11 JUNE 2026", 1420, 370, 48, q, color=RED_INK)
+        type_text(c, "Shishupal v. Surjeet", 1420, 470, 42, q); type_text(c, "2026 LiveLaw (SC) 617", 1420, 540, 34, q)
+    for i, (n, x, y, r) in enumerate([("LiveLaw", 1230, 800, -4), ("Business Standard", 1600, 860, 4)]):
+        p = span(t, T(TW, "june") + 0.6 + i * 0.3, T(TW, "june") + 0.9 + i * 0.3)
+        if p > 0:
+            torn_strip(c, x, y, 420, 90, seed=40 + i, color="#EDE4CF", rot=r); type_text(c, n, x, y, 34, p)
+
+
+def s_haryana(c, t, t0):
+    collage_bg(c, t)
+    india_map(c, 960, 560, 28, highlight=["Haryana"], hcol="#8E2A20", ha=ease(span(t, T(TW, "haryana") - 0.4, T(TW, "haryana") + 0.2)))
+    if t > T(TW, "haryana") - 0.1:
+        tag_s(c, "HARYANA", 1250, 330, 46)
+
+
+def s_claim(c, t, t0):
+    index_card(c, 960, 500, 1000, 600, rot=-1.5, seed=85)
+    type_text(c, "₹30,000 A MONTH", 960, 400, 96, 1.0, color=INK)
+    type_text(c, "used to work out:", 960, 520, 42, span(t, t0 + 0.3, t0 + 0.8))
+    stamp(c, 960, 680, "ACCIDENT CLAIMS", span(t, T(TW, "accident", 2) - 0.1, T(TW, "accident", 2) + 0.2), color="coral", rot=-6)
+
+
+def s_bill(c, t, t0):
+    """The bill she never sent: a long paper receipt."""
+    collage_bg(c, t)
+    tn = T(TW, "ninety")
+    u = ease(span(t, t0, T(TW, "comes") + 0.2))
+    h = 200 + 780 * u
+    cutout(c, lambda k: k.drawRect(skia.Rect(620, 40, 1300, 40 + h), paint("#FDFCF7")), border=5, shadow=(8, 12))
+    rows = [("MOTHER", None), ("per month", "₹30,000"), ("months", "x 12"), ("years", "x 25")]
+    for i, (a, b) in enumerate(rows):
+        y = 130 + i * 130
+        if 40 + h > y + 50:
+            if b is None:
+                type_text(c, "BILL", 960, y, 80, 1.0, color=RED_INK)
+            else:
+                type_text(c, a, 680, y, 46, 1.0, align="left"); type_text(c, b, 1240, y, 54, 1.0, align="right")
+    if t > tn - 0.2:
+        c.drawLine(670, 640, 1250, 640, paint(INK, stroke=6))
+        type_text(c, "₹90 LAKH", 960, 760, 128, span(t, tn - 0.1, tn + 0.35), color=RED_INK)
+        type_text(c, "never sent", 960, 890, 44, span(t, tn + 0.7, tn + 1.1), color="#6F675C")
+
+
+# ---------------------------------------------------------------- THE LAST MORNING
+def s_spoon(c, t, t0, hand=False):
+    room(c, t, wall="#E8D3A6", floor="#8B6B3A")
+    c.drawCircle(1600, 220, 130, paint("#FFD54A", 0.9))
+    cutout(c, lambda k: k.drawRect(skia.Rect(560, 780, 1360, 1080), paint("#A97F4F")), border=6)
+    cooker(c, 960, 790, 0.95, t, steam=0.6)
+    mum_stand(c, 360, 1010, 2.15, t)
+    person(c, 1580, 1010, 2.2, t, key="dadk", i=2, cloth="#2F5D8A")
+    cutout(c, lambda k: (k.drawRect(skia.Rect(1360, 600, 1500, 780), paint("#FDFCF7")), k.drawRect(skia.Rect(1360, 600, 1500, 630), paint(RED_INK))), border=4)
+    for i in range(4):
+        c.drawLine(1378, 660 + i * 28, 1378 + 105 * span(t, t0 + i * 0.4, t0 + 0.4 + i * 0.4), 660 + i * 28, paint(INK, 0.6, stroke=5))
+    if hand:
+        u = ease(span(t, T(LM, "hands") - 0.1, T(LM, "spoon") + 0.3))
+        sx, sy = 560 + 420 * u, 520 - 90 * math.sin(u * math.pi)
+        cutout(c, lambda k: (k.drawOval(skia.Rect(sx - 48, sy - 60, sx + 48, sy + 50), paint(STEEL)), k.drawLine(sx, sy + 40, sx + 30, sy + 270, paint(STEEL, stroke=22))), border=5)
+        headline(c, "YOUR TURN", W / 2, 190, 70, span(t, T(LM, "spoon") - 0.1, T(LM, "spoon") + 0.3), seed=91)
+    else:
+        bubble(c, "HOW MANY?", 1180, 210, 60, span(t, T(LM, "how") - 0.1, T(LM, "how") + 0.25), tail=(260, 170))
+        bubble(c, "THREE.", 680, 170, 84, span(t, T(LM, "three") - 0.1, T(LM, "three") + 0.25), tail=(-210, 150))
+
+
+def s_backtonews(c, t, t0):
+    room(c, t, wall="#E8D3A6")
+    mother_sofa(c, 1000, 980, 1.2, t, sign=False)
+
+
+def towelring(c, t, t0):
+    marker_circle(c, 640, 470, 330, 420, span(t, T(LM, "towel") - 0.1, T(LM, "towel") + 0.6), width=16)
+
+
+def tease_bg(c, t):
+    collage_bg(c, t)
+    cutout(c, lambda k: k.drawRect(skia.Rect(560, 380, 1360, 900), paint("#FDFCF7")), border=6)
+    type_text(c, "SALARY SLIP", 960, 460, 62, 1.0)
+    for i in range(4):
+        c.drawLine(640, 560 + i * 70, 1280 - i * 90, 560 + i * 70, paint(INK, 0.3, stroke=12))
+    stamp(c, 1000, 700, "STOPPED", 1.0, color="coral", rot=-12)
+
+
 def SHOTS():
     return [
-        (0.0, s_cold_open, "cut"),
-        # (B("minute_one") - 0.6, card("MINUTE 1", "The air"), "iris"),
-        # (at("minute_one", "today", -0.3), counter(0, 35, "{:.0f}%", until=at("minute_one", "percent")), "fade"),
-        (E(LAST_BEAT) + 0.3, end_screen(), "fade"),
+        # HOOK
+        (0.0, s_towel, "cut"),
+        (at(HK, "youve", -0.2), L("man_shower", hl("YOUR WHOLE LIFE", T(HK, "whole"), y=140, size=60), start=9.5), "cut"),
+        (at(HK, "today", -0.2), s_noanswer, "cut"),
+        (at(SO, "so", -0.2), layer(crop(clip("mother_news", start=0.0), 1.75, 900, 760), boardover(x=1560, y=300, s=0.95)), "cut"),
+        (at(SO, "find", -0.2), s_strike, "cut"),
+        # THE PHONE CALLS
+        (at(PH, "you", -0.2), L("man_sofa", hl("SHE'S JOKING. RIGHT?", T(PH, "joking"), y=140, size=60), start=8.0), "cut"),
+        (at(PH, "then", -0.2), L("man_kitchen", packover(T(PH, "reading")), start=0.0, focus=0.7, rate=0.5), "cut"),
+        (at(PH, "and", -0.2), L("phone_ring", msgs([("My mum's stopped too!!", T(PH, "friends"), 1180, 230), ("SAME HERE. No breakfast.", T(PH, "cousins"), 1250, 430)]), start=6.0), "cut"),
+        (at(PH, "every", -0.2), s_india, "cut"),
+        (at(PH, "fine", -0.2), L("app_phone", hl("\"I'LL ORDER SOMETHING\"", T(PH, "order"), y=140, size=58),
+                                 stamp_at("GOOD LUCK", T(PH, "luck") - 0.1, x=1420, y=760, rot=-8), start=9.0), "cut"),
+        (at(PH, "thirty", -0.2), s_sameidea, "cut"),
+        (at(PH, "and", -0.2, 2), L("reykjavik", hl("A COUNTRY REALLY DID THIS", T(PH, "country"), y=140, size=60), start=14.0), "cut"),
+        (at(PH, "and", -0.2, 3), s_shelf, "cut"),
+        (at(PH, "ill", -0.2, 2), L("sausages", later, start=2.0, d=0.35), "cut"),
+        # DAY ONE
+        (B(D1) - 0.6, card("DAY 1", "Dad's kitchen"), "fade"),
+        (at(D1, "your", -0.2), L("pan_smoke", hl("HE CAN HANDLE THIS", T(D1, "handle"), y=140, size=60), start=8.0), "cut"),
+        (at(D1, "he", -0.2, 2), L("dal_heap", hl("DAL", T(D1, "dal"), y=140, size=70), start=12.0), "cut"),
+        (at(D1, "shuts", -0.5), s_dal, "cut"),
+        (at(D1, "how", -0.3), s_whistles, "cut"),
+        (at(D1, "she", -0.1), L("news_close", start=16.0), "cut"),
+        (at(D1, "he", -0.2, 3), L("rotis", hl("ROTIS TOO", T(D1, "rotis"), y=140, size=64), start=1.0), "cut"),
+        (at(D1, "one", -0.3, 2), s_rotis, "cut"),
+        (at(D1, "hes", -0.2), L("man_kitchen", hl("FIRST DAY ON THE JOB", T(D1, "never"), y=140, size=58), start=0.3, focus=0.7, rate=0.5), "cut"),
+        (at(D1, "on", -0.2), s_housework, "cut"),
+        # FIRST NIGHT
+        (B(N1) - 0.4, s_burnt, "fade"),
+        (at(N1, "everyones", -0.1), L("man_sofa", hl("EVERYONE'S HUNGRY", T(N1, "hungry"), y=140, size=60), start=24.0), "cut"),
+        (at(N1, "the", -0.2, 3), L("rider", numcard("50 LAKH", "orders a day · two apps · estimate", T(N1, "fifty"), x=1450, y=360, w=760, h=360, big_size=140), start=3.0), "cut"),
+        (at(N1, "but", -0.2), s_sixty, "cut"),
+        (at(N1, "youre", -0.2), L("bread", hl("TONIGHT'S SPECIAL", T(N1, "bread"), y=140, size=62), start=0.0), "cut"),
+        # DAY THREE
+        (B(D3) - 0.6, card("DAY 3", "Out of the house"), "fade"),
+        (at(D3, "because", -0.2), s_secondjob, "cut"),
+        (at(D3, "more", -0.2), layer(crop(clip("class_empty", start=1.0), 1.6, 1210, 600), numcard("54.9%", "of school teachers are women", T(D3, "half"), x=1420, y=640, w=780, h=360, big_size=150), src("UDISE+ 2025-26", T(D3, "half"))), "cut"),
+        (at(D3, "so", -0.2), L("class_sir", start=4.0), "cut"),
+        (at(D3, "one", -0.2), s_doors, "cut"),
+        (at(D3, "and", -0.2, 2), L("kids_run", hl("BEST WEEK EVER", T(D3, "best"), y=140, size=64), start=0.5), "cut"),
+        (at(D3, "at", -0.2, 2), L("boy_wait", hl("LUNCH HASN'T COME", T(D3, "lunch"), y=140, size=60), start=11.0), "cut"),
+        (at(D3, "about", -0.2), s_cooks, "cut"),
+        # ICELAND
+        (B(IC) - 0.6, card("1975", "The sausages"), "fade"),
+        (at(IC, "this", -0.2), L("reykjavik", iceland_over, start=19.0, d=0.2), "cut"),
+        (at(IC, "about", -0.2), s_nine, "cut"),
+        (at(IC, "you", -0.2), s_dayoff, "cut"),
+        (at(IC, "schools", -0.2), L("father_office", hl("BRING YOUR KID TO WORK", T(IC, "children"), y=130, size=54), start=0.5), "cut"),
+        (at(IC, "people", -0.2), L("radio", msgs([("...and now the news...", T(IC, "news"), 420, 200), ("PAPA! PAPA!", T(IC, "kids", 2), 1560, 300)]), start=7.0), "cut"),
+        (at(IC, "and", -0.2, 2), L("father_work", hl("THAT EVENING...", T(IC, "evening"), y=140, size=58), start=1.0), "cut"),
+        (at(IC, "bought", -0.2), L("sausages", hl("THE ONE DINNER THEY KNEW", T(IC, "one"), y=130, size=58), hl("SOLD OUT", T(IC, "make") + 0.3, y=940, size=100, seed=11, rot=3), start=1.0), "cut"),
+        (at(IC, "it", -0.2, 4), L("reykjavik", s_after, start=8.0, d=0.35), "cut"),
+        (at(IC, "if", -0.2), L("mother_cook", hl("LEAVE A LIKE FOR HER", T(IC, "like", 2), y=980, size=58), start=9.0), "cut"),
+        (at(IC, "and", -0.2, 5), L("towel", ask("WHAT CAN ONLY YOUR MOTHER FIND?", T(IC, "comments") - 0.2), start=0.5, d=0.3), "cut"),
+        # WEEK ONE
+        (B(W1) - 0.6, card("WEEK 1", "The job"), "fade"),
+        (at(W1, "and", -0.2), layer(crop(clip("mother_news", start=6.0), 1.75, 900, 780), hl("HER DEMAND: A SALARY", T(W1, "salary"), y=140, size=62)), "cut"),
+        (at(W1, "your", -0.2), s_advert, "cut"),
+        (at(W1, "you", -0.2, 3), L("mother_cook", hl("COOK", T(W1, "cook"), x=1480, y=160, size=74), start=14.0), "cut"),
+        (at(W1, "you", -0.1, 4), L("alarm_off", hl("ALARM CLOCK", T(W1, "wake"), y=140, size=70), start=12.0), "cut"),
+        (at(W1, "you", -0.1, 5), L("fever", hl("NIGHT NURSE", T(W1, "sit"), y=140, size=70), hl("FINDER OF AADHAAR CARDS", T(W1, "aadhaar"), y=970, size=54, seed=7, rot=2), start=2.0), "cut"),
+        (at(W1, "then", -0.2), lambda c, t, t0: s_advert(c, t, t0, full=True), "cut"),
+        (at(W1, "although", -0.2), s_rose, "cut"),
+        (at(W1, "so", -0.2), L("thali_sink", numcard("= ₹ ?", "a mother's work", T(W1, "pay"), x=1380, y=560, w=760, h=420, big_size=170), start=3.0), "cut"),
+        (at(W1, "i", -0.2), L("chairs", start=2.0), "cut"),
+        # TWIST
+        (B(TW) - 0.4, s_court, "fade"),
+        (at(TW, "they", -0.2), L("mother_cook", numcard("₹30,000", "a month, at least", T(TW, "thirty"), x=1420, y=560, w=760, h=380, big_size=140), start=2.0, d=0.15), "cut"),
+        (at(TW, "but", -0.2), L("news_close", hl("NOBODY ASKED FOR A SALARY", T(TW, "nobody"), y=140, size=56), start=24.0, d=0.2), "cut"),
+        (at(TW, "a", -0.2, 4), s_haryana, "cut"),
+        (at(TW, "and", -0.2), L("chairs", hl("WHAT DID HER FAMILY LOSE?", T(TW, "lost"), y=140, size=54), start=14.0), "cut"),
+        (at(TW, "that", -0.2), L("news_close", s_claim, start=30.0, d=0.35), "cut"),
+        (at(TW, "nobody", -0.2, 2), L("mother_cook", start=19.0), "cut"),
+        (at(TW, "over", -0.3), s_bill, "cut"),
+        (at(TW, "if", -0.2), L("family_hug", start=5.0), "cut"),
+        (at(TW, "and", -0.2, 3), L("chairs", start=44.0), "cut"),
+        # LAST MORNING
+        (B(LM) - 0.6, card("DAY 8", "The spoon"), "fade"),
+        (at(LM, "you", -0.1), L("pot_steam", start=1.0), "cut"),
+        (at(LM, "shes", -0.2), L("mother_cook", start=10.0), "cut"),
+        (at(LM, "so", -0.2), s_spoon, "cut"),
+        (at(LM, "then", -0.2, 2), lambda c, t, t0: s_spoon(c, t, t0, hand=True), "cut"),
+        (at(LM, "goes", -0.2), s_backtonews, "cut"),
+        (at(LM, "your", -0.3, 2), L("towel", towelring, hl("THE WHOLE TIME", T(LM, "whole"), y=960, size=62), start=0.0), "cut"),
+        (at(LM, "so", -0.2, 2), L("man_sofa", ask("HOW LONG WOULD YOUR HOUSE LAST?", T(LM, "how", 2) - 0.2), start=2.0, d=0.2), "cut"),
+        (at(LM, "i", -0.2), L("family_eat", hl("SUBSCRIBE FOR THE NEXT WHAT IF", T(LM, "subscribe"), y=970, size=54), start=3.0), "cut"),
+        (at(LM, "next", -0.2, 2), tease("NEXT: WHAT IF YOUR SALARY STOPPED?", bg=tease_bg), "cut"),
+        (E(LM) + 0.3, end_screen(), "fade"),
     ]
 
 
