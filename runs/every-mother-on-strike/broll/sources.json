@@ -1,0 +1,242 @@
+{
+ "mother_news": {
+  "url": "https://videos.pexels.com/video-files/5353375/5353375-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-woman-reading-newspaper-on-the-sofa-5353375/",
+  "credit": "Vlada Karpovich / Pexels",
+  "focus": 0.5
+ },
+ "man_shower": {
+  "url": "https://videos.pexels.com/video-files/15238148/15238148-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/a-shirtless-man-looking-at-the-mirror-while-touching-his-face-15238148/",
+  "credit": "Bubble Media / Pexels",
+  "focus": 0.5
+ },
+ "burner": {
+  "url": "https://videos.pexels.com/video-files/9685496/9685496-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/close-up-of-a-stove-being-lit-9685496/",
+  "credit": "Klaus / Pexels",
+  "focus": 0.5
+ },
+ "class_sir": {
+  "url": "https://videos.pexels.com/video-files/31455277/13413785_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/interactive-classroom-session-in-bangladesh-31455277/",
+  "credit": "Somogro Bangladesh / Pexels",
+  "focus": 0.5
+ },
+ "class_sir2": {
+  "url": "https://videos.pexels.com/video-files/40122915/17132273_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/male-teacher-lecturing-in-classroom-with-students-40122915/",
+  "credit": "Muslim Abbas / Pexels",
+  "focus": 0.5
+ },
+ "kids_run": {
+  "url": "https://videos.pexels.com/video-files/12851353/12851353-hd_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/children-walking-on-street-12851353/",
+  "credit": "Mr.Rabindra Bagh / Pexels",
+  "focus": 0.5
+ },
+ "boys_laugh": {
+  "url": "https://videos.pexels.com/video-files/40618149/17352886_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/joyful-children-in-school-uniform-outdoors-40618149/",
+  "credit": "Kowsar Ahmed / Pexels",
+  "focus": 0.5
+ },
+ "boy_wait": {
+  "url": "https://videos.pexels.com/video-files/16868495/16868495-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-boy-in-a-school-uniform-is-smiling-16868495/",
+  "credit": "Swastik Arora / Pexels",
+  "focus": 0.5
+ },
+ "man_kitchen": {
+  "url": "https://videos.pexels.com/video-files/6949812/6949812-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-happy-couple-in-the-kitchen-6949812/",
+  "credit": "Andy Barbour / Pexels",
+  "focus": 0.5
+ },
+ "thali_sink": {
+  "url": "https://videos.pexels.com/video-files/8811070/8811070-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/person-preparing-a-food-8811070/",
+  "credit": "Yan Krukau / Pexels",
+  "focus": 0.5
+ },
+ "rotis": {
+  "url": "https://videos.pexels.com/video-files/26852816/12021932_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/roti-recipe-makeing-roti-26852816/",
+  "credit": "astory sid / Pexels",
+  "focus": 0.5
+ },
+ "phone_ring": {
+  "url": "https://videos.pexels.com/video-files/8060389/8060389-hd_2048_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/close-up-footage-of-a-cellphone-ringing-8060389/",
+  "credit": "Ron Lach / Pexels",
+  "focus": 0.5
+ },
+ "app_phone": {
+  "url": "https://videos.pexels.com/video-files/5077071/5077071-hd_2048_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-woman-holding-up-her-phone-to-take-a-picture-5077071/",
+  "credit": "cottonbro studio / Pexels",
+  "focus": 0.5
+ },
+ "rider": {
+  "url": "https://videos.pexels.com/video-files/7362575/7362575-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/deliveryman-on-a-bike-7362575/",
+  "credit": "RDNE Stock project / Pexels",
+  "focus": 0.5
+ },
+ "rider2": {
+  "url": "https://videos.pexels.com/video-files/4168932/4168932-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/city-man-smartphone-work-4168932/",
+  "credit": "Norma Mortenson / Pexels",
+  "focus": 0.5
+ },
+ "pan_smoke": {
+  "url": "https://videos.pexels.com/video-files/7696837/7696837-hd_2048_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/holding-the-handle-of-a-hot-frying-pan-7696837/",
+  "credit": "cottonbro studio / Pexels",
+  "focus": 0.5
+ },
+ "bread": {
+  "url": "https://videos.pexels.com/video-files/5962127/5962127-hd_2048_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/close-up-shot-of-bread-slices-on-a-dinner-table-5962127/",
+  "credit": "cottonbro studio / Pexels",
+  "focus": 0.5
+ },
+ "father_office": {
+  "url": "https://videos.pexels.com/video-files/40122918/17132253_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/focused-office-worker-and-child-in-modern-setting-40122918/",
+  "credit": "Muslim Abbas / Pexels",
+  "focus": 0.5
+ },
+ "father_work": {
+  "url": "https://videos.pexels.com/video-files/6250077/6250077-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/man-working-while-carrying-his-daughter-6250077/",
+  "credit": "Kampus Production / Pexels",
+  "focus": 0.5
+ },
+ "radio": {
+  "url": "https://videos.pexels.com/video-files/8090544/8090544-hd_2048_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/a-hand-turning-a-knob-on-an-old-radio-set-8090544/",
+  "credit": "Yaroslav Shuraev / Pexels",
+  "focus": 0.5
+ },
+ "sausages": {
+  "url": "https://videos.pexels.com/video-files/36003039/15266966_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/sizzling-sausages-cooking-in-a-pan-36003039/",
+  "credit": "IslandHopper X / Pexels",
+  "focus": 0.5
+ },
+ "reykjavik": {
+  "url": "https://videos.pexels.com/video-files/38551466/16374872_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/aerial-view-of-reykjavik-s-residential-area-38551466/",
+  "credit": "Gylfi Gylfason / Pexels",
+  "focus": 0.5
+ },
+ "fever": {
+  "url": "https://videos.pexels.com/video-files/8375710/8375710-hd_2048_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-mother-taking-care-of-a-sick-child-8375710/",
+  "credit": "Tima Miroshnichenko / Pexels",
+  "focus": 0.5
+ },
+ "mother_cook": {
+  "url": "https://videos.pexels.com/video-files/7351818/7351818-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/woman-preparing-food-in-the-kitchen-7351818/",
+  "credit": "Vivaan Rupani / Pexels",
+  "focus": 0.5
+ },
+ "family_eat": {
+  "url": "https://videos.pexels.com/video-files/8811044/8811044-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/people-eating-on-the-table-8811044/",
+  "credit": "Yan Krukau / Pexels",
+  "focus": 0.5
+ },
+ "family_hug": {
+  "url": "https://videos.pexels.com/video-files/8811118/8811118-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-family-kissing-each-other-8811118/",
+  "credit": "Yan Krukau / Pexels",
+  "focus": 0.5
+ },
+ "pot_steam": {
+  "url": "https://videos.pexels.com/video-files/8094273/8094273-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/video-of-a-steaming-pot-8094273/",
+  "credit": "Mikhail Nilov / Pexels",
+  "focus": 0.5
+ },
+ "pot_lid": {
+  "url": "https://videos.pexels.com/video-files/5243514/5243514-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/view-of-a-cookware-5243514/",
+  "credit": "Bilal Moazzam / Pexels",
+  "focus": 0.5
+ },
+ "towel": {
+  "url": "https://videos.pexels.com/video-files/8854953/8854953-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/bath-towel-hanging-8854953/",
+  "credit": "Rachel Claire / Pexels",
+  "focus": 0.5
+ },
+ "chairs": {
+  "url": "https://videos.pexels.com/video-files/2996079/2996079-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/a-dining-room-with-wooden-chairs-and-table-2996079/",
+  "credit": "Lynda Sanchez / Pexels",
+  "focus": 0.5
+ },
+ "dal_heap": {
+  "url": "https://videos.pexels.com/video-files/12483136/12483136-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/sipping-food-from-bowl-to-heap-12483136/",
+  "credit": "Banti Kumar / Pexels",
+  "focus": 0.5
+ },
+ "news_close": {
+  "url": "https://videos.pexels.com/video-files/7592798/7592798-uhd_2732_1318_30fps.mp4",
+  "page": "https://www.pexels.com/video/close-up-shot-of-a-person-holding-a-newspaper-7592798/",
+  "credit": "ROMAN ODINTSOV / Pexels",
+  "focus": 0.5
+ },
+ "couple_kitchen": {
+  "url": "https://videos.pexels.com/video-files/8488224/8488224-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/woman-serving-pizza-at-home-8488224/",
+  "credit": "Thirdman / Pexels",
+  "focus": 0.5
+ },
+ "man_sofa": {
+  "url": "https://videos.pexels.com/video-files/34848047/14770378_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/relaxed-young-man-sitting-on-sofa-with-phone-34848047/",
+  "credit": "RAJU THAPA / Pexels",
+  "focus": 0.5
+ },
+ "mum_cook_v": {
+  "url": "https://videos.pexels.com/video-files/9347896/9347896-hd_1080_1920_24fps.mp4",
+  "page": "https://www.pexels.com/video/a-woman-cooking-in-the-kitchen-9347896/",
+  "credit": "Anna Pou / Pexels",
+  "focus": 0.5
+ },
+ "mum_son_v": {
+  "url": "https://videos.pexels.com/video-files/9346247/9346247-hd_1080_1920_24fps.mp4",
+  "page": "https://www.pexels.com/video/mother-and-son-cooking-in-the-kitchen-9346247/",
+  "credit": "Anna Pou / Pexels",
+  "focus": 0.5
+ },
+ "sausages_v": {
+  "url": "https://videos.pexels.com/video-files/39895906/17020699_1080_1920_30fps.mp4",
+  "page": "https://www.pexels.com/video/sizzling-sausages-cooking-in-a-pan-39895906/",
+  "credit": "Alexander Mass / Pexels",
+  "focus": 0.5
+ },
+ "dishes_v": {
+  "url": "https://videos.pexels.com/video-files/6195943/6195943-hd_1080_1920_25fps.mp4",
+  "page": "https://www.pexels.com/video/woman-washing-dishes-6195943/",
+  "credit": "Tima Miroshnichenko / Pexels",
+  "focus": 0.5
+ },
+ "mum_sweet_v": {
+  "url": "https://videos.pexels.com/video-files/8844432/8844432-hd_1080_1920_30fps.mp4",
+  "page": "https://www.pexels.com/video/woman-fixing-food-8844432/",
+  "credit": "Lara Jameson / Pexels",
+  "focus": 0.5
+ },
+ "alarm_off": {
+  "url": "https://videos.pexels.com/video-files/6963821/6963821-uhd_2732_1440_25fps.mp4",
+  "page": "https://www.pexels.com/video/close-up-view-of-woman-turning-off-alarm-clock-6963821/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ }
+}

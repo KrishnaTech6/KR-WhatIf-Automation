@@ -1,0 +1,142 @@
+[
+ {
+  "at": "2026-12-23 21:06",
+  "job": "main",
+  "chunk": 1,
+  "chars": 127,
+  "kind": "first"
+ },
+ {
+  "at": "2026-12-23 21:06",
+  "job": "main",
+  "chunk": 2,
+  "chars": 131,
+  "kind": "first"
+ },
+ {
+  "at": "2026-12-23 21:06",
+  "job": "main",
+  "chunk": 3,
+  "chars": 518,
+  "kind": "first"
+ },
+ {
+  "at": "2026-12-23 21:06",
+  "job": "main",
+  "chunk": 4,
+  "chars": 490,
+  "kind": "first"
+ },
+ {
+  "at": "2026-12-23 21:06",
+  "job": "main",
+  "chunk": 5,
+  "chars": 344,
+  "kind": "first"
+ },
+ {
+  "at": "2026-12-23 21:06",
+  "job": "main",
+  "chunk": 6,
+  "chars": 406,
+  "kind": "first"
+ },
+ {
+  "at": "2026-12-23 21:06",
+  "job": "main",
+  "chunk": 7,
+  "chars": 882,
+  "kind": "first"
+ },
+ {
+  "at": "2026-12-23 21:06",
+  "job": "main",
+  "chunk": 8,
+  "chars": 629,
+  "kind": "first"
+ },
+ {
+  "at": "2026-12-23 21:06",
+  "job": "main",
+  "chunk": 9,
+  "chars": 656,
+  "kind": "first"
+ },
+ {
+  "at": "2026-12-23 21:06",
+  "job": "main",
+  "chunk": 10,
+  "chars": 621,
+  "kind": "first"
+ },
+ {
+  "at": "2026-12-23 21:06",
+  "job": "short",
+  "chunk": 1,
+  "chars": 85,
+  "kind": "first"
+ },
+ {
+  "at": "2026-12-23 21:06",
+  "job": "short",
+  "chunk": 2,
+  "chars": 456,
+  "kind": "first"
+ },
+ {
+  "at": "2026-12-23 21:06",
+  "job": "short",
+  "chunk": 3,
+  "chars": 237,
+  "kind": "first"
+ },
+ {
+  "at": "2026-12-23 21:06",
+  "job": "reel",
+  "chunk": 1,
+  "chars": 54,
+  "kind": "first"
+ },
+ {
+  "at": "2026-12-23 21:06",
+  "job": "reel",
+  "chunk": 2,
+  "chars": 422,
+  "kind": "first"
+ },
+ {
+  "at": "2026-12-23 21:06",
+  "job": "reel",
+  "chunk": 3,
+  "chars": 249,
+  "kind": "first"
+ },
+ {
+  "at": "2026-12-23 21:11",
+  "job": "main",
+  "chunk": "1.2",
+  "chars": 19,
+  "kind": "redo"
+ },
+ {
+  "at": "2026-12-23 21:11",
+  "job": "main",
+  "chunk": "9.6",
+  "chars": 55,
+  "kind": "redo"
+ },
+ {
+  "at": "2026-12-23 21:11",
+  "job": "main",
+  "chunk": "10.13",
+  "chars": 24,
+  "kind": "redo"
+ },
+ {
+  "at": "2026-12-23 21:11",
+  "job": "short",
+  "chunk": "2.3",
+  "chars": 48,
+  "kind": "redo"
+ }
+]
