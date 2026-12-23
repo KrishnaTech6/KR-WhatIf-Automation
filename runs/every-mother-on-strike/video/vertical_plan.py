@@ -4,6 +4,7 @@ from krwi.vertical import scene, native, vclip, vbig, vcount, vstack, vbg  # noq
 from krwi.timeline import T as MT, at as MAT, B as MB, E as ME  # noqa: F401
 from art import *  # noqa: F401,F403
 from krwi.style import type_font
+from people import *  # noqa: F401,F403
 
 VW, VH = 1080, 1920
 HOOK = {"short": "MUMS QUIT FOR A DAY", "reel": "YOU'D QUIT IN A DAY"}
@@ -40,25 +41,22 @@ def vroom(c, t, wall="#D9C39A", floor="#A97F4F", y=1180):
     c.drawRect(skia.Rect(0, y, VW, VH), paint(floor)); c.drawRect(skia.Rect(0, y - 12, VW, y + 8), paint("#6B3F1D"))
 
 
+def vliving(c, t):
+    c.save(); c.scale(1.42, 1.42); c.translate(-560, 0); living(c, t); c.restore()
+    c.drawRect(skia.Rect(0, 1530, VW, VH), paint("#8A4F32"))
+
+
 def v_father(c, t, t0):
-    """Frame 0 of the Short: dinner is burning, dad has one sausage and no idea; mum's on the sofa, ON STRIKE."""
-    vroom(c, t, wall="#BFD3C6", floor="#8B6B3A")
-    cooker(c, 740, 800, 0.6, t, steam=1.0, burnt=1.0, key="vck")
-    cutout(c, lambda k: k.drawRect(skia.Rect(600, 800, 1060, 840), paint("#6B3F1D")), border=5)
-    mother_sofa(c, 700, 1250, 0.6, t, key="vmo")
-    x, y = 250, 1250
-    person(c, x, y, 2.45, t, key="dadv", i=2, cloth="#F4EFE3")
-    for sx in (-34, 34):
-        c.drawCircle(x + sx, y - 768, 22, paint("#FFFFFF")); c.drawCircle(x + sx + 5, y - 768, 9, paint("#1B1030"))
-    c.drawOval(skia.Rect(x - 24, y - 728, x + 24, y - 680), paint("#5A1F1A"))
-    cutout(c, lambda k: k.drawRRect(rr(x - 80, y - 540, x + 80, y - 280, 20), paint("#C0392B")), border=5)
-    dx, dy, _ = jit("vs", t, 4)
-    c.drawLine(x + 90, y - 560, x + 190, y - 690, paint(SKIN[2], stroke=42))
-    c.save(); c.translate(x + 200, y - 715)
-    c.drawLine(0, 30, 0, -50, paint("#8F959C", stroke=14))
-    cutout(c, lambda k: sausage(k, dx, -80 + dy, 1.15, -12), border=6, shadow=(5, 9)); c.restore()
-    c.drawCircle(x + 196, y - 698, 27, paint(SKIN[2]))
-    bubble(c, "DINNER?!", 560, 290, 78, 1.0, tail=(-200, 130))
+    """Frame 0 of the Short: dinner is burning, dad has a sausage on a fork and no idea; mum's on the sofa, ON STRIKE."""
+    vliving(c, t)
+    mum_seated(c, t, x=655, y=1270, s=0.7, look=(0, 0.5), mouth="smirk")
+    cutout(c, lambda k: (k.drawRect(skia.Rect(620, 640, 1060, 668), paint("#6B3820")), k.drawRect(skia.Rect(680, 668, 700, 720), paint("#6B3820")), k.drawRect(skia.Rect(980, 668, 1000, 720), paint("#6B3820"))), border=4)
+    cooker(c, 800, 640, 0.5, t, steam=1.0, burnt=1.0, key="vck")
+    dad(c, 230, 1290, 1.04, t, arms=("ask", "up"), look=(0.5, -0.2), mouth="shout")
+    dx, dy, _ = jit("vs", t, 3)
+    fx, fy = 230 + (112 + 92) * 1.04, 1290 - 700 * 1.04
+    c.drawLine(fx, fy + 20, fx + 14, fy - 90, paint("#8F959C", stroke=13))
+    cutout(c, lambda k: sausage(k, fx + 18 + dx, fy - 120 + dy, 1.25, -14), border=5, shadow=(5, 9))
 
 
 def v_map(vt):
@@ -96,14 +94,16 @@ def v_left(vt):
 
 def v_towel(vt):
     def f(c, t, t0):
-        vroom(c, t)
         tf = vt.T("find")
-        c.save(); c.translate(-20, 0); wet_man(c, 300, 1210, 0.85, t); c.restore()
-        c.save(); c.translate(0, 0); mother_sofa(c, 700, 1240, 0.6, t, key="vms", lower=span(t, tf - 0.2, tf + 0.1)); c.restore()
+        vliving(c, t)
+        lo = ease(span(t, tf - 0.25, tf + 0.1))
+        c.save(); c.translate(-40, 290); c.scale(0.95, 0.95)
+        bathdoor(c, t); son_door(c, t, mouth="shout" if t < tf - 0.1 else "shock"); door_leaf(c, t); c.restore()
+        mum_seated(c, t, x=715, y=1270, s=0.6, lower=lo, look=(-0.9 * lo, 0.5 - 0.4 * lo), mouth="talk" if lo > 0.5 else "flat")
         if t < tf - 0.1:
-            bubble(c, "MUMMY!|WHERE'S MY TOWEL?", 560, 260, 58, span(t, vt.T("mummy") - 0.1, vt.T("mummy") + 0.2), tail=(-140, 170))
+            bubble(c, "MUMMY!|WHERE'S MY TOWEL?", 600, 270, 58, span(t, vt.T("mummy") - 0.1, vt.T("mummy") + 0.2), tail=(-190, 200))
         else:
-            bubble(c, "FIND IT YOURSELF.|I'M ON STRIKE.", 600, 280, 58, span(t, tf - 0.1, tf + 0.2), tail=(190, 420))
+            bubble(c, "FIND IT YOURSELF.|I'M ON STRIKE.", 690, 400, 54, span(t, tf - 0.1, tf + 0.2), tail=(90, 300))
     return f
 
 

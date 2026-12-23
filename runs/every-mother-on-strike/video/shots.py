@@ -1,6 +1,7 @@
 """Shot list for 'What If Every Mother in India Went on Strike?' (collage, ~60% real footage).
 Each shot: (start_time, fn(c, t, t0), transition). Times are anchored to words with T / at / B / E."""
 from art import *  # noqa: F401,F403
+from people import *  # noqa: F401,F403
 from krwi.style import type_font
 
 HK, SO, PH, D1, N1, D3, IC, W1, TW, LM = ("hook", "the_sofa", "the_phone_calls", "day_one", "the_first_night", "day_three",
@@ -36,76 +37,99 @@ def room(c, t, wall="#D9C39A", floor="#A97F4F"):
 
 
 # ---------------------------------------------------------------- HOOK + SOFA
+def scene_door(c, t, mouth="shout", look=(0.9, 0.1), wave=1.0, **mk):
+    living(c, t)
+    bathdoor(c, t)
+    son_door(c, t, mouth=mouth, look=look, wave=wave)
+    door_leaf(c, t)
+    for i in range(5):
+        ph = (t * 0.8 + i * 0.27) % 1.0
+        drip(c, 330 + i * 46, 640 + ph * 350, 1.0, 1 - ph * 0.5)
+    c.drawOval(skia.Rect(300, 985, 640, 1030), paint("#7CC0D8", 0.6))
+    mum_seated(c, t, **mk)
+
+
 def s_towel(c, t, t0):
-    """Frame 0: dripping in the doorway, no towel; she's behind the newspaper, ON STRIKE."""
-    room(c, t)
-    mother_sofa(c, 1330, 960, 1.0, t)
-    wet_man(c, 400, 980, 1.0, t)
-    bubble(c, "MUMMY!|WHERE'S MY TOWEL?", 800, 170, 66, 1.0, tail=(-300, 150))
+    """Frame 0: foam on his head, half out of the bathroom, shouting. She's behind the paper, ON STRIKE."""
+    scene_door(c, t)
+    bubble(c, "MUMMY!|WHERE'S MY TOWEL?", 830, 150, 62, 1.0, tail=(-330, 170))
 
 
 def s_noanswer(c, t, t0):
-    room(c, t)
-    k = 1 + 0.10 * ease(span(t, t0, t0 + 2.0))
-    c.save(); c.translate(1330, 600); c.scale(k, k); c.translate(-1330, -600)
-    mother_sofa(c, 1200, 990, 1.25, t)
-    c.restore()
-    bubble(c, ". . .", 640, 210, 90, span(t, T(HK, "no") - 0.1, T(HK, "no") + 0.3), tail=(330, 170))
+    """Close-up: only her eyes, over the top of the newspaper. They look at him. They go back down."""
+    tn = T(HK, "today")
+    living(c, t)
+    c.drawRect(skia.Rect(0, 0, W, H), paint("#2F6B66")); halftone(c, skia.Path().addRect(skia.Rect(0, 0, W, H)), "#123A38", 0.25, step=26)
+    up = ease(span(t, tn, tn + 0.35)) * (1 - ease(span(t, tn + 1.15, tn + 1.45)))
+    cutout(c, lambda k: mum_head(k, 960, 560 - 60 * up, 390, t, look=(-0.95 * up, 0.5 - 0.6 * up), lid=0.42 - 0.2 * up, brow=0.07 * up), border=8, shadow=(8, 12))
+    dx, dy, _ = jit("np", t, 1.5)
+    cutout(c, lambda k: newspaper(k, 960 + dx, 1010 + dy, 1780, 760), border=8, shadow=(0, -8))
+    for sg in (-1, 1):
+        cutout(c, lambda k, sg=sg: hand(k, 960 + sg * 850, 880, 92, 90 - sg * 90, MK, MKD, grip=True), border=6, shadow=(5, 8))
 
 
 def s_ages(c, t, t0):
-    """The same shout, at seven, at fifteen, at twenty-four."""
-    room(c, t, wall="#A9CFD6", floor="#6F8E94")
+    """Three comic panels: the same shout at seven, at fifteen, at twenty-four."""
+    c.drawRect(skia.Rect(0, 0, W, H), paint("#F4EFE3"))
     a, b = T(HK, "youve"), T(HK, "life")
-    for i, (age, line, sc, x) in enumerate([("AGE 7", "TOWEEEL!", 0.52, 380), ("AGE 15", "MUMMY! TOWEL!", 0.72, 960), ("AGE 24", "MUM. TOWEL.", 0.86, 1560)]):
+    for i, (age, line, r, y, col_, ag) in enumerate([("AGE 7", "TOWEEEEL!", 165, 640, "#8CC7D4", 7), ("AGE 15", "MUMMY! TOWEL!", 190, 620, "#E9B872", 15), ("AGE 24", "MUM. TOWEL.", 205, 610, "#D98F7A", 24)]):
         w = a + i * (b - a) / 3
-        q = back_out(span(t, w - 0.1, w + 0.25))
-        if q > 0:
-            c.save(); c.translate(x, 960); c.scale(q, q); c.translate(-x, -960)
-            wet_man(c, x + 60 * sc, 960, sc, t, key=f"ag{i}"); c.restore()
-            bubble(c, line, x + 40, 960 - 850 * sc - 70 + (40 if i == 2 else 0), 46, span(t, w + 0.1, w + 0.4), tail=(-30, 100))
-            headline(c, age, x, 1020, 46, span(t, w, w + 0.3), seed=20 + i)
+        q = ease_out(span(t, w - 0.15, w + 0.2))
+        if q <= 0:
+            continue
+        x0 = 30 + i * 625; q_ = skia.Rect(x0, 30, x0 + 610, 1050)
+        c.save(); c.translate(0, (1 - q) * 1100)
+        c.drawRect(q_, paint(col_)); c.save(); c.clipRect(q_)
+        for m in range(9):
+            for n in range(12):
+                c.drawRect(skia.Rect(x0 + m * 78 + 3, 30 + n * 90 + 3, x0 + m * 78 + 75, 30 + n * 90 + 87), paint("#FFFFFF", 0.16))
+        cx = x0 + 320
+
+        def bust(k):
+            k.drawPath(path(("M", cx - r * 1.55, 1100), ("C", cx - r * 1.6, y + r * 1.45, cx - r * 0.8, y + r * 1.35, cx, y + r * 1.25), ("C", cx + r * 0.8, y + r * 1.35, cx + r * 1.6, y + r * 1.45, cx + r * 1.55, 1100), ("Z",)), paint(SK))
+            limb(k, ((cx, y + r * 0.7), (cx, y + r), (cx, y + r * 1.4)), r * 0.85, r * 0.95, SK)
+            k.drawPath(path(("M", cx - r * 0.42, y + r * 0.95), ("Q", cx, y + r * 1.4, cx + r * 0.42, y + r * 0.95), ("L", cx + r * 0.42, y + r * 1.2), ("Q", cx, y + r * 1.55, cx - r * 0.42, y + r * 1.2), ("Z",)), paint(SKD, 0.35))
+            son_head(k, cx, y, r, t + i * 0.4, mouth="shout" if ag < 24 else "shut", age=ag, look=(0, -0.1), rot=[-5, 4, 0][i], wide=[1.25, 1.1, 0.75][i])
+        cutout(c, bust, border=7, shadow=(6, 9))
+        for d_ in range(4):
+            ph = (t * 0.7 + d_ * 0.31 + i * 0.2) % 1.0
+            drip(c, cx + (-1.1 + d_ * 0.72) * r, y - r * 0.6 + ph * 520, 1.5, 1 - ph * 0.5)
+        c.restore()
+        c.drawRect(q_, paint("#2A2420", stroke=9))
+        bubble(c, line, cx, 150, [58, 50, 46][i], span(t, w + 0.1, w + 0.35), tail=(-20, 120))
+        headline(c, age, x0 + 130, 985, 50, 1.0, seed=20 + i)
+        c.restore()
 
 
 def s_comeout(c, t, t0):
-    """Dripping all the way to the sofa."""
-    room(c, t)
-    u = ease(span(t, t0, T(SO, "newspaper")))
-    mother_sofa(c, 1330, 960, 1.05, t)
-    x = 150 + 420 * u
-    for i in range(6):
-        if 150 + i * 85 < x:
-            c.drawOval(skia.Rect(120 + i * 85, 985, 200 + i * 85, 1010), paint("#5FB3CE", 0.75))
-    def man(k):
-        figure(k, x, 990 - abs(math.sin(t * 7)) * 14, 2.0, i=3, cloth=SKIN[3])
-    cutout(c, man, border=7, shadow=(5, 8))
-    y0 = 990 - abs(math.sin(t * 7)) * 14
-    for sx in (-24, 24):
-        c.drawCircle(x + sx, y0 - 622, 13, paint("#FFFFFF")); c.drawCircle(x + sx + 5, y0 - 622, 6, paint("#1B1030"))
-    for i in range(6):
-        ph = (t * 1.1 + i * 0.31) % 1.0
-        c.drawCircle(x - 90 + i * 36, y0 - 500 + ph * 480, 9, paint("#2E86AB", 0.9))
-    cutout(c, lambda k: k.drawRect(skia.Rect(x - 95, y0 - 330, x + 95, y0 - 200), paint("#FFFFFF")), border=4)
-    type_text(c, "PAPER", x, y0 - 265, 36, 1.0)
+    """He walks up to her in the shower curtain."""
+    living(c, t)
+    u = span(t, t0, T(SO, "newspaper") + 0.1)
+    mum_seated(c, t, x=1310, y=950, s=1.0)
+    x = 90 + 430 * u
+    for i in range(7):
+        fx = 40 + i * 74
+        if fx < x - 20:
+            c.drawOval(skia.Rect(fx, 1000 + (i % 2) * 22, fx + 58, 1018 + (i % 2) * 22), paint("#7CC0D8", 0.8))
+    son_curtain(c, t, x, 1015, 0.98, walk=u * 3.0, look=(1.0, 0.1))
 
 
 def s_page(c, t, t0):
     """She turns the page. That's the answer."""
-    room(c, t)
-    mother_sofa(c, 960, 1130, 1.65, t, sign=False)
+    living(c, t)
+    mum_seated(c, t, x=1000, y=1040, s=1.5, sign=False, look=(0, 0.7), lid=0.45, mouth="smirk")
     u = span(t, T(D1, "turns") - 0.1, T(D1, "page") + 0.2)
     if 0 < u < 1:
-        cx, cy = 960, 1130 - 330 * 1.65
-        k_ = math.cos(u * math.pi)
-        p = skia.Path(); p.moveTo(cx, cy - 157); p.lineTo(cx + 313 * k_, cy - 200 - 60 * math.sin(u * math.pi)); p.lineTo(cx + 313 * k_, cy + 190 - 60 * math.sin(u * math.pi)); p.lineTo(cx, cy + 231); p.close()
-        c.drawPath(p, paint("#FBF7EC"))
-    bubble(c, ". . .", 1500, 200, 80, span(t, t0 + 0.1, t0 + 0.35), tail=(-330, 150))
+        cx, cy, hw, hh = 1037, 1040 - 345 * 1.5, 322, 202
+        k_, l_ = math.cos(u * math.pi), 70 * math.sin(u * math.pi)
+        p = path(("M", cx, cy - hh * 0.9), ("Q", cx + hw * k_ * 0.5, cy - hh - l_ * 1.4, cx + hw * k_, cy - hh - l_), ("L", cx + hw * k_, cy + hh * 0.9 - l_), ("Q", cx + hw * k_ * 0.5, cy + hh * 0.9 - l_ * 1.4, cx, cy + hh), ("Z",))
+        cutout(c, lambda k: k.drawPath(p, paint("#FBF7EC")), border=3)
 
 
 def s_demand(c, t, t0):
-    room(c, t)
+    living(c, t)
     p = T(W1, "salary")
-    mother_sofa(c, 900, 1030, 1.35, t, text="ON STRIKE" if t < p - 0.05 else "₹ SALARY?")
+    mum_seated(c, t, x=960, y=1010, s=1.2, lower=ease(span(t, p - 0.4, p)), look=(-0.2, 0), mouth="talk" if p - 0.1 < t < p + 0.5 else "smirk", sign_text="ON STRIKE" if t < p - 0.05 else "₹ SALARY?")
     headline(c, "WEEK 1: HER DEMAND", 420, 160, 54, span(t, t0 + 0.2, t0 + 0.8), seed=15)
 
 
@@ -117,11 +141,20 @@ def s_cookersong(c, t, t0):
 
 
 def s_strike(c, t, t0):
-    room(c, t)
-    mother_sofa(c, 1330, 960, 1.0, t, lower=span(t, T(SO, "find") - 0.2, T(SO, "find") + 0.2))
-    wet_man(c, 400, 980, 1.0, t)
-    bubble(c, "FIND IT YOURSELF.", 880, 170, 70, span(t, T(SO, "find") - 0.1, T(SO, "find") + 0.25), tail=(330, 190))
-    bubble(c, "I'M ON STRIKE.", 1010, 330, 66, span(t, T(SO, "im") - 0.1, T(SO, "im") + 0.25), tail=(330, 60), ink=RED_INK)
+    """She lowers the paper just enough, says it, and goes back to reading."""
+    tf, ts = T(SO, "find"), T(SO, "strike")
+    low = ease(span(t, tf - 0.25, tf + 0.1))
+    living(c, t)
+    talk = (tf < t < T(SO, "yourself") + 0.35) or (T(SO, "im") < t < ts + 0.4)
+    son_curtain(c, t, 330, 1025, 1.02, mouth="shock" if t > ts else "shut", look=(1.0, 0.15), arm=ease(span(t, ts + 0.05, ts + 0.35)))
+    mum_seated(c, t, x=1370, y=985, s=1.24, lower=low, look=(-1.0 * low, 0.1), lid=0.3, brow=0.06 * low, mouth="talk" if talk else ("smirk" if t > ts + 0.4 else "flat"), sign=False)
+    q = back_out(span(t, ts - 0.12, ts + 0.2))
+    if t < T(SO, "im") - 0.1:
+        bubble(c, "FIND IT YOURSELF.", 930, 170, 68, span(t, tf - 0.1, tf + 0.2), tail=(300, 130))
+    if q > 0:
+        dx, dy, _ = jit("sg", t, 2)
+        c.save(); c.translate(985 + dx, 330 + dy + (1 - q) * 700); c.rotate(-6 * q)
+        cutout(c, lambda k: board(k, 0, 0, 1.25), border=6, shadow=(7, 11)); c.restore()
 
 
 def boardover(when=0.0, x=1500, y=300, s=0.9):
@@ -219,8 +252,8 @@ def s_whistles(c, t, t0):
     if t < a:
         room(c, t, wall="#BFD3C6", floor="#8B6B3A")
         cooker(c, 640, 900, 1.2, t, steam=0.5)
-        person(c, 1430, 1000, 2.5, t, key="dad", i=2, cloth="#2F5D8A")
-        bubble(c, "HOW MANY WHISTLES?!", 900, 190, 74, span(t, T(D1, "how") - 0.1, T(D1, "how") + 0.25), tail=(330, 150))
+        dad(c, 1430, 1070, 1.05, t, arms=("up", "down"), look=(0.9, -0.1), mouth="shout")
+        bubble(c, "HOW MANY WHISTLES?!", 700, 190, 74, span(t, T(D1, "how") - 0.1, T(D1, "how") + 0.25), tail=(330, 150))
         return
     n = min(2, int((t - a) / k3)); u = clamp((t - a - n * k3) / k3)
     c.drawRect(skia.Rect(0, 0, W, H), paint(["#7A2E1C", "#22222A", "#3D5A80"][n]))
@@ -232,10 +265,7 @@ def s_whistles(c, t, t0):
     z = 1.0 + 0.35 * ease_out(min(1, u * 2.2))
     c.save(); c.translate(960, 560); c.scale(z, z)
     if n == 0:
-        person(c, 0, 1390, 4.2, t, key="dadz", i=2, cloth="#2F5D8A")
-        for sx in (-42, 42):
-            c.drawCircle(sx, 95, 25, paint("#FFFFFF")); c.drawCircle(sx, 95, 10, paint("#1B1030"))
-        c.drawOval(skia.Rect(-22, 150, 22, 190), paint("#5A1F1A"))
+        cutout(c, lambda k: (k.drawPath(path(("M", -520, 620), ("C", -480, 380, -200, 340, 0, 330), ("C", 200, 340, 480, 380, 520, 620), ("Z",)), paint("#5C86A8")), limb(k, ((0, 180), (0, 260), (0, 350)), 210, 230, SKD), son_head(k, 0, -20, 270, t, mouth="shock", look=(0, 0), foamy=False, dad=True, age=50, wide=1.35)), border=8)
     elif n == 1:
         cooker(c, -60, 330, 1.5, t, steam=1.0)
     else:
@@ -538,8 +568,8 @@ def s_spoon(c, t, t0, hand=False):
     room(c, t, wall="#E8D3A6", floor="#8B6B3A")
     cutout(c, lambda k: k.drawRect(skia.Rect(560, 780, 1360, 1080), paint("#A97F4F")), border=6)
     cooker(c, 900, 790, 0.95, t, steam=0.6)
-    person(c, 340, 1010, 2.2, t, key="dadk", i=2, cloth="#2F5D8A")
-    mum_stand(c, 1580, 1010, 2.15, t)
+    dad(c, 330, 1050, 1.0, t, arms=("down", "hold"), look=(0.8, 0.1), mouth="shout" if not hand and T(LM, "how") < t < T(LM, "whistles") + 0.3 else "shut")
+    mum_stand(c, 1570, 1050, 2.0, t, look=(-0.8, 0.1), arm=span(t, T(LM, "hands") - 0.3, T(LM, "hands")) if hand else 0.0)
     cutout(c, lambda k: (k.drawRect(skia.Rect(400, 600, 540, 780), paint("#FDFCF7")), k.drawRect(skia.Rect(400, 600, 540, 630), paint(RED_INK))), border=4)
     for i in range(4):
         c.drawLine(418, 660 + i * 28, 418 + 105 * span(t, t0 + i * 0.4, t0 + 0.4 + i * 0.4), 660 + i * 28, paint(INK, 0.6, stroke=5))
@@ -561,7 +591,7 @@ def s_lid(c, t, t0):
     c.save(); c.clipRect(skia.Rect(0, 900 - 1.5 * 232, W, H)); cooker(c, 900, 900, 1.5, t); c.restore()
     c.drawOval(skia.Rect(900 - 300, 900 - 1.5 * 250, 900 + 300, 900 - 1.5 * 215), paint("#E8A92E", 1 - u * 0.99))
     c.save(); c.translate(0, -(1 - u) * 230); c.rotate(-8 * (1 - u), 900, 500); c.clipRect(skia.Rect(0, 0, W, 900 - 1.5 * 200)); cooker(c, 900, 900, 1.5, t); c.restore()
-    person(c, 1690, 1000, 2.2, t, key="dadl", i=2, cloth="#2F5D8A")
+    dad(c, 1640, 1050, 1.02, t, key="dadl", arms=("ask", "down"), look=(-0.8, 0.3))
 
 
 def s_office(c, t, t0):
@@ -608,8 +638,8 @@ def s_doorreveal(c, t, t0):
 
 
 def s_backtonews(c, t, t0):
-    room(c, t, wall="#E8D3A6")
-    mother_sofa(c, 1000, 980, 1.2, t, sign=False)
+    living(c, t)
+    mum_seated(c, t, x=1010, y=1010, s=1.3, sign=False, mouth="smirk")
 
 
 def towelring(c, t, t0):
