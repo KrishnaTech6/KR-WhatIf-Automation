@@ -90,13 +90,13 @@ def board(k, x, y, s, text="ON STRIKE"):
     type_text(k, text, x, y, 72 * s, 1.0, color=RED_INK)
 
 
-def mother_sofa(c, x, y, s, t, key="ms", lower=0.0, sign=True, sofa="#3C6E71"):
+def mother_sofa(c, x, y, s, t, key="ms", lower=0.0, sign=True, text="ON STRIKE", sofa="#3C6E71"):
     """The mother: on the sofa, feet up on a stool, newspaper up. (x, y) = floor under the sofa's middle."""
     x, y, a = _j(key, t, x, y, 1.5)
 
     def back(k):
         if sign:
-            board(k, x + 330 * s, y - 560 * s, s)
+            board(k, x + 330 * s, y - 560 * s, s, text)
         k.drawRRect(rr(x - 330 * s, y - 430 * s, x + 330 * s, y - 60 * s, 60 * s), paint(sofa))
         halftone(k, skia.Path().addRRect(rr(x - 330 * s, y - 430 * s, x + 330 * s, y - 60 * s, 60 * s)), "#000000", 0.2)
         k.drawRRect(rr(x - 390 * s, y - 280 * s, x - 270 * s, y - 40 * s, 46 * s), paint("#2F585A"))
@@ -350,13 +350,15 @@ def numcard(big, sub, when, x=W / 2, y=560, w=700, h=380, rot=3, seed=21, big_si
     return f
 
 
-def src(text, when=0.0, x=W - 330, y=H - 70):
-    """Small typed source tag, bottom right."""
+def src(text, when=0.0, x=None, y=H - 60):
+    """Typed source tag, bottom right, readable on a phone."""
     def f(c, t, t0):
-        p = span(t, max(when, t0), max(when, t0) + 0.5)
+        p = span(t, max(when, t0), max(when, t0) + 0.4)
         if p > 0:
-            torn_strip(c, x, y, 560, 54, seed=77, color="#EFE6D2", rot=0)
-            type_text(c, text, x, y, 24, p)
+            w = len(text) * 20 + 70
+            xx = x if x is not None else W - w / 2 - 30
+            torn_strip(c, xx, y, w, 70, seed=77, color="#EFE6D2", rot=0)
+            type_text(c, text, xx, y, 34, p)
     return f
 
 
@@ -410,6 +412,9 @@ def mum_stand(c, x, y, s, t, key="mumk"):
 
     def d(k):
         figure(k, x, y, s, i=1, female=True, cloth=SARI)
+        sk = skia.Path(); sk.moveTo(x - 66 * s, y - 130 * s); sk.lineTo(x + 66 * s, y - 130 * s); sk.lineTo(x + 84 * s, y - 6 * s); sk.lineTo(x - 84 * s, y - 6 * s); sk.close()
+        k.drawPath(sk, paint(SARI)); halftone(k, sk, "#000000", 0.22, step=14)
+        k.drawLine(x - 82 * s, y - 14 * s, x + 82 * s, y - 14 * s, paint("#D4A017", stroke=12 * s))
         k.drawRRect(rr(x - 46 * s, y - 352 * s, x + 46 * s, y - 274 * s, 30 * s), paint(SARI))
         k.drawCircle(x + 34 * s, y - 356 * s, 22 * s, paint("#5B5660"))
         k.drawCircle(x, y - 330 * s, 40 * s, paint("#3A3540")); k.drawCircle(x - 2 * s, y - 312 * s, 34 * s, paint(SKIN[1]))
@@ -419,3 +424,51 @@ def mum_stand(c, x, y, s, t, key="mumk"):
         p = skia.Path(); p.moveTo(x - 44 * s, y - 275 * s); p.lineTo(x - 20 * s, y - 275 * s); p.lineTo(x + 74 * s, y - 110 * s); p.lineTo(x + 74 * s, y - 95 * s); p.lineTo(x + 40 * s, y - 95 * s); p.close()
         k.drawPath(p, paint("#D4A017"))
     cutout(c, d, border=7, shadow=(5, 8))
+
+
+def sc_india(c, x, y, s, t, key="sci"):
+    """The Supreme Court of India: long red-and-cream colonnade, central dome, flag. (x, y) = ground, centre."""
+    x, y, a = _j(key, t, x, y, 1.5)
+
+    def d(k):
+        k.drawRect(skia.Rect(x - 470 * s, y - 40 * s, x + 470 * s, y), paint("#C9B48E"))
+        for sg in (-1, 1):
+            k.drawRect(skia.Rect(x + sg * 450 * s if sg < 0 else x + 130 * s, y - 230 * s, x - 130 * s if sg < 0 else x + 450 * s, y - 40 * s), paint("#B5533C"))
+            for i in range(6):
+                cx = x + sg * (165 + i * 52) * s
+                k.drawRect(skia.Rect(cx - 9 * s, y - 215 * s, cx + 9 * s, y - 40 * s), paint("#F4EFE3"))
+            k.drawRect(skia.Rect(x + (-465 if sg < 0 else 120) * s, y - 250 * s, x + (-120 if sg < 0 else 465) * s, y - 222 * s), paint("#F4EFE3"))
+        k.drawRect(skia.Rect(x - 150 * s, y - 300 * s, x + 150 * s, y - 40 * s), paint("#B5533C"))
+        for i in range(5):
+            cx = x + (i - 2) * 58 * s
+            k.drawRect(skia.Rect(cx - 12 * s, y - 285 * s, cx + 12 * s, y - 40 * s), paint("#F4EFE3"))
+        k.drawRect(skia.Rect(x - 165 * s, y - 325 * s, x + 165 * s, y - 295 * s), paint("#F4EFE3"))
+        k.drawRect(skia.Rect(x - 105 * s, y - 375 * s, x + 105 * s, y - 322 * s), paint("#E9DFC9"))
+        dm = skia.Path(); dm.addArc(skia.Rect(x - 115 * s, y - 490 * s, x + 115 * s, y - 260 * s), 180, 180); dm.close()
+        k.drawPath(dm, paint("#E9DFC9")); halftone(k, dm, "#6B4A2A", 0.25)
+        k.drawLine(x, y - 490 * s, x, y - 610 * s, paint("#4A4A55", stroke=7 * s))
+        for i, col_ in enumerate(["#E07A1F", "#FFFFFF", "#2E8B57"]):
+            k.drawRect(skia.Rect(x + 3 * s, y - (610 - i * 18) * s, x + 85 * s, y - (592 - i * 18) * s), paint(col_))
+    cutout(c, d, border=7, shadow=(6, 10))
+    torn_strip(c, x, y + 55 * s, 560 * s, 78 * s, seed=12); type_text(c, "SUPREME COURT", x, y + 55 * s, 46 * s, 1.0)
+
+
+def fever_scene(c, t, x, y, s, w=W, h=H):
+    """3 AM: a child in bed, the mother beside him with a wet cloth."""
+    c.drawRect(skia.Rect(0, 0, w, h), paint("#27304A"))
+    halftone(c, skia.Path().addRect(skia.Rect(0, 0, w, h)), "#0E1424", 0.3, step=28)
+    c.drawCircle(x + 330 * s, y - 560 * s, 210 * s, paint("#FFD54A", 0.18))
+    cutout(c, lambda k: (k.drawRRect(rr(x + 280 * s, y - 640 * s, x + 380 * s, y - 540 * s, 20), paint("#F2CC8F")), k.drawLine(x + 330 * s, y - 540 * s, x + 330 * s, y - 330 * s, paint("#6B3F1D", stroke=12 * s))), border=4)
+    mum_stand(c, x + 120 * s, y + 20 * s, 1.75 * s, t, key="fvm")
+    dx, dy, _ = jit("fv", t, 1.5)
+
+    def bed(k):
+        k.drawRRect(rr(x - 560 * s, y - 330 * s, x - 510 * s, y + 60 * s, 12), paint("#6B3F1D"))
+        k.drawRRect(rr(x - 530 * s, y - 130 * s, x + 90 * s, y + 20 * s, 24), paint("#EFE6D2"))
+        k.drawRRect(rr(x - 510 * s, y - 200 * s, x - 330 * s, y - 110 * s, 36), paint("#FFFFFF"))
+        k.drawCircle(x - 400 * s, y - 190 * s, 62 * s, paint("#1B1030")); k.drawCircle(x - 394 * s, y - 180 * s, 55 * s, paint("#C2714F"))
+        k.drawRect(skia.Rect(x - 446 * s, y - 226 * s, x - 342 * s, y - 196 * s), paint("#BFE3EC"))
+        k.drawRRect(rr(x - 330 * s, y - 190 * s, x + 80 * s, y - 20 * s, 50), paint("#3D5A80"))
+    cutout(c, bed, border=6, shadow=(5, 8))
+    cutout(c, lambda k: (k.drawCircle(x - 200 * s, y - 640 * s, 84 * s, paint("#F4EFE3")), k.drawLine(x - 200 * s, y - 640 * s, x - 146 * s, y - 640 * s, paint(INK, stroke=9)), k.drawLine(x - 200 * s, y - 640 * s, x - 200 * s, y - 706 * s, paint(INK, stroke=6))), border=5)
+    type_text(c, "3 AM", x - 200 * s, y - 520 * s, 48 * s, 1.0, color="#F4EFE3")

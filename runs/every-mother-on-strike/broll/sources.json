@@ -244,5 +244,107 @@
   "page": "https://www.pexels.com/video/inside-a-classroom-8500521/",
   "credit": "RDNE Stock project / Pexels",
   "focus": 0.5
+ },
+ "woman_news": {
+  "url": "https://videos.pexels.com/video-files/37715200/15994689_1920_1080_59fps.mp4",
+  "page": "https://www.pexels.com/video/woman-reading-morning-kashmir-newspaper-37715200/",
+  "credit": "Tawseef Ahmad / Pexels",
+  "focus": 0.5
+ },
+ "news_seller": {
+  "url": "https://videos.pexels.com/video-files/19494259/19494259-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-man-sitting-on-the-ground-with-newspapers-19494259/",
+  "credit": "manas patra / Pexels",
+  "focus": 0.5
+ },
+ "roll_dough": {
+  "url": "https://videos.pexels.com/video-files/3696030/3696030-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/a-person-tries-to-make-a-circle-dough-3696030/",
+  "credit": "Kelly / Pexels",
+  "focus": 0.5
+ },
+ "bread_man": {
+  "url": "https://videos.pexels.com/video-files/5116397/5116397-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/man-placing-bread-slices-on-a-plate-5116397/",
+  "credit": "Nothing Ahead / Pexels",
+  "focus": 0.5
+ },
+ "rider_in": {
+  "url": "https://videos.pexels.com/video-files/5614377/5614377-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-person-riding-a-motorcycle-5614377/",
+  "credit": "Karamvir Jakhar / Pexels",
+  "focus": 0.5
+ },
+ "delhi_st": {
+  "url": "https://videos.pexels.com/video-files/35040252/14843192_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/bustling-delhi-street-traffic-scene-in-daylight-35040252/",
+  "credit": "md Jahangir alam / Pexels",
+  "focus": 0.5
+ },
+ "elder1": {
+  "url": "https://videos.pexels.com/video-files/34240793/14511105_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/emotional-portrait-of-an-elderly-woman-in-reflection-34240793/",
+  "credit": "RAJU THAPA / Pexels",
+  "focus": 0.5
+ },
+ "elder2": {
+  "url": "https://videos.pexels.com/video-files/34241000/14511117_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/somber-portrait-of-an-elderly-woman-34241000/",
+  "credit": "RAJU THAPA / Pexels",
+  "focus": 0.5
+ },
+ "woman_trad": {
+  "url": "https://videos.pexels.com/video-files/7684808/7684808-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/a-woman-wearing-a-beautiful-traditional-clothing-7684808/",
+  "credit": "RDNE Stock project / Pexels",
+  "focus": 0.5
+ },
+ "comb_hair": {
+  "url": "https://videos.pexels.com/video-files/8751566/8751566-hd_2048_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/a-person-combing-a-woman-s-hair-8751566/",
+  "credit": "Anastasia Shuraeva / Pexels",
+  "focus": 0.5
+ },
+ "bindi_v": {
+  "url": "https://videos.pexels.com/video-files/8751577/8751577-hd_1080_2048_24fps.mp4",
+  "page": "https://www.pexels.com/video/a-mother-putting-bindi-on-the-forehead-of-her-daughter-8751577/",
+  "credit": "Anastasia Shuraeva / Pexels",
+  "focus": 0.5
+ },
+ "tadka": {
+  "url": "https://videos.pexels.com/video-files/5025808/5025808-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/person-cooking-food-5025808/",
+  "credit": "Bilal Moazzam / Pexels",
+  "focus": 0.5
+ },
+ "gas": {
+  "url": "https://videos.pexels.com/video-files/4696093/4696093-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/close-up-of-a-gas-stove-burner-4696093/",
+  "credit": "Suresh Palaniswamy / Pexels",
+  "focus": 0.5
+ },
+ "child_sleep": {
+  "url": "https://videos.pexels.com/video-files/7505280/7505280-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/mother-touching-her-daughter-while-sleeping-on-a-bed-7505280/",
+  "credit": "Artem Podrez / Pexels",
+  "focus": 0.5
+ },
+ "rvk_dusk": {
+  "url": "https://videos.pexels.com/video-files/30447395/13048017_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/reykjavik-street-scene-in-dusk-light-30447395/",
+  "credit": "Sammy Marrco / Pexels",
+  "focus": 0.5
+ },
+ "rvk_snow": {
+  "url": "https://videos.pexels.com/video-files/6652955/6652955-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/snow-covered-residential-area-6652955/",
+  "credit": "Gylfi Gylfason / Pexels",
+  "focus": 0.5
+ },
+ "oil_pour": {
+  "url": "https://videos.pexels.com/video-files/6222572/6222572-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/person-pouring-oil-into-the-pot-6222572/",
+  "credit": "Antonius Ferret / Pexels",
+  "focus": 0.5
  }
 }

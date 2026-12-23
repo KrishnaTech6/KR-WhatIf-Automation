@@ -6,7 +6,7 @@ from art import *  # noqa: F401,F403
 from krwi.style import type_font
 
 VW, VH = 1080, 1920
-HOOK = {"short": "90% OF WOMEN QUIT FOR A DAY", "reel": "WOULD YOU TAKE THIS JOB?"}
+HOOK = {"short": "MUMS QUIT FOR A DAY", "reel": "YOU'D QUIT IN A DAY"}
 SUB = {"short": "", "reel": ""}
 FIX = {"ninety": "90", "percent": "%", "nineteen": "1975", "seventyfive": "", "twenty": "2026", "twentysix": "", "five": "5"}
 CAPTIONS = "standard"
@@ -41,18 +41,24 @@ def vroom(c, t, wall="#D9C39A", floor="#A97F4F", y=1180):
 
 
 def v_father(c, t, t0):
-    """Frame 0 of the Short: a baffled father, a raw sausage, a cold stove, the kids behind him."""
+    """Frame 0 of the Short: dinner is burning, dad has one sausage and no idea; mum's on the sofa, ON STRIKE."""
     vroom(c, t, wall="#BFD3C6", floor="#8B6B3A")
-    person(c, 170, 1190, 1.5, t, key="k1", i=0, child=True); person(c, 930, 1190, 1.5, t, key="k2", i=3, child=True, female=True)
-    person(c, 540, 1230, 2.5, t, key="dadv", i=2, cloth="#F4EFE3")
+    cooker(c, 740, 800, 0.6, t, steam=1.0, burnt=1.0, key="vck")
+    cutout(c, lambda k: k.drawRect(skia.Rect(600, 800, 1060, 840), paint("#6B3F1D")), border=5)
+    mother_sofa(c, 700, 1250, 0.6, t, key="vmo")
+    x, y = 250, 1250
+    person(c, x, y, 2.45, t, key="dadv", i=2, cloth="#F4EFE3")
     for sx in (-34, 34):
-        c.drawCircle(540 + sx, 452, 21, paint("#FFFFFF")); c.drawCircle(540 + sx + 5, 452, 9, paint("#1B1030"))
-    c.drawOval(skia.Rect(520, 494, 560, 526), paint("#5A1F1A"))
-    cutout(c, lambda k: k.drawRRect(rr(455, 700, 625, 960, 20), paint("#C0392B")), border=5)      # apron
+        c.drawCircle(x + sx, y - 768, 22, paint("#FFFFFF")); c.drawCircle(x + sx + 5, y - 768, 9, paint("#1B1030"))
+    c.drawOval(skia.Rect(x - 24, y - 728, x + 24, y - 680), paint("#5A1F1A"))
+    cutout(c, lambda k: k.drawRRect(rr(x - 80, y - 540, x + 80, y - 280, 20), paint("#C0392B")), border=5)
     dx, dy, _ = jit("vs", t, 4)
-    cutout(c, lambda k: sausage(k, 790 + dx, 610 + dy, 2.0, -28), border=6, shadow=(5, 9))
-    c.drawLine(650, 740, 760, 660, paint(SKIN[2], stroke=44))
-    c.drawCircle(764, 656, 30, paint(SKIN[2]))
+    c.drawLine(x + 90, y - 560, x + 190, y - 690, paint(SKIN[2], stroke=42))
+    c.save(); c.translate(x + 200, y - 715)
+    c.drawLine(0, 30, 0, -50, paint("#8F959C", stroke=14))
+    cutout(c, lambda k: sausage(k, dx, -80 + dy, 1.15, -12), border=6, shadow=(5, 9)); c.restore()
+    c.drawCircle(x + 196, y - 698, 27, paint(SKIN[2]))
+    bubble(c, "DINNER?!", 560, 290, 78, 1.0, tail=(-200, 130))
 
 
 def v_map(vt):
@@ -148,17 +154,17 @@ def v_nosalary(vt):
         type_text(c, "SALARY", 540, 450, 80, 1.0, color="#6F675C")
         type_text(c, "₹0", 540, 680, 330, span(t, vt.T("isnt") - 0.15, vt.T("isnt") + 0.1), color=RED_INK)
         stamp(c, 540, 940, "SCAM?", span(t, vt.T("scam") - 0.1, vt.T("scam") + 0.15), color="coral", rot=-8)
-        kr_cutout(c, lambda k: draw_kr(k, 850, 1290, 0.8, "shocked" if t > vt.T("isnt") else "curious", t))
+        kr_cutout(c, lambda k: draw_kr(k, 890, 1190, 0.6, "shocked" if t > vt.T("isnt") else "curious", t))
     return f
 
 
 def v_price(vt):
     def f(c, t, t0):
         q = ease_out(span(t, t0, t0 + 0.4))
-        c.save(); c.translate(540, 640 + (1 - q) * 500)
+        c.save(); c.translate(540, 830 + (1 - q) * 500)
         index_card(c, 0, 0, 800, 430, rot=-3, seed=33)
         type_text(c, "SUPREME COURT, 2026", 0, -80, 54, 1.0); type_text(c, "₹ ? ? , ? ? ?", 0, 60, 110, 1.0, color=RED_INK); c.restore()
-        headline(c, "FULL VIDEO ON YOUTUBE", 540, 1060, 54, span(t, vt.T("full") - 0.1, vt.T("full") + 0.4), seed=8, rot=2)
+        headline(c, "FULL VIDEO ON YOUTUBE", 540, 1160, 54, span(t, vt.T("full") - 0.1, vt.T("full") + 0.4), seed=8, rot=2)
     return f
 
 
@@ -168,9 +174,9 @@ def plan_short(vt):
         native(vt.T("this") - 0.2, vlayer(vclip("reykjavik", start=17.0, focus=0.55), vdim(0.2), v_map(vt))),
         native(vt.T("you") - 0.2, v_dayoff(vt)),
         native(vt.T("office") - 0.4, v_left(vt)),
-        native(vt.T("so", 2) - 0.2, vlayer(vclip("father_office", start=0.5, focus=0.62), vhl("BRING YOUR KID TO WORK", vt.T("children"), y=280, size=56))),
+        native(vt.T("so", 2) - 0.2, vlayer(vclip("father_work", start=0.5, focus=0.55), vhl("BRING YOUR KID TO WORK", vt.T("children"), y=280, size=56))),
         native(vt.T("people") - 0.2, vlayer(vclip("radio", start=7.0, focus=0.55), vhl("\"...and now the news...\"", vt.T("news"), y=280, size=50), vhl("PAPA! PAPA!", vt.T("hearing"), y=1080, size=84, seed=9, rot=4, ink=RED_INK))),
-        native(vt.T("and", 2) - 0.2, vlayer(vclip("father_work", start=1.0, focus=0.55), vhl("THAT EVENING...", vt.T("evening"), y=280, size=60))),
+        native(vt.T("and", 2) - 0.2, vlayer(vclip("rvk_dusk", start=1.0, focus=0.4), vhl("THAT EVENING...", vt.T("evening"), y=280, size=60))),
         native(vt.T("sausages") - 0.25, vlayer(vclip("sausages", start=1.0, focus=0.5), vhl("SOLD OUT", vt.T("ran") - 0.2, y=1040, size=130, seed=9, rot=4, ink=RED_INK))),
         native(vt.T("now") - 0.2, v_towel(vt)),
         native(vt.T("every") - 0.2, v_india(vt)),
@@ -183,12 +189,12 @@ def plan_reel(vt):
         native(0.0, v_advert(vt, hook=True)),
         native(vt.T("imagine") - 0.2, v_advert(vt)),
         native(vt.T("you", 3) - 0.2 if False else vt.T("cook") - 0.35, vlayer(vclip("mum_cook_v", start=1.0), vhl("COOK", vt.T("cook"), y=280, size=90))),
-        native(vt.T("wake") - 0.3, vlayer(vclip("alarm_off", start=12.0, focus=0.5), vhl("ALARM CLOCK", vt.T("wake"), y=280, size=80))),
-        native(vt.T("sit") - 0.3, vlayer(vclip("fever", start=2.0, focus=0.62), vhl("NIGHT NURSE", vt.T("sit"), y=280, size=80))),
+        native(vt.T("wake") - 0.1, vlayer(vclip("alarm_off", start=12.0, focus=0.5), vhl("ALARM CLOCK", vt.T("wake"), y=280, size=80))),
+        native(vt.T("sit") - 0.3, vlayer(lambda c, t, t0: fever_scene(c, t, 580, 1180, 0.95, VW, VH), vhl("NIGHT NURSE", vt.T("sit"), y=280, size=80))),
         native(vt.T("only") - 0.3, vlayer(vclip("towel", start=0.5, focus=0.3), vhl("TOWEL FINDER", vt.T("towels") - 0.5, y=280, size=80))),
-        native(vt.T("for") - 0.2, vlayer(vclip("dishes_v", start=3.0), vhl("NEARLY 5 HOURS A DAY", vt.T("nearly"), y=280, size=66), vhl("Time Use Survey 2024", vt.T("nearly") + 0.4, y=390, size=32, seed=6, rot=0))),
+        native(vt.T("for") - 0.2, vlayer(vclip("roll_dough", start=1.0, focus=0.45), vhl("NEARLY 5 HOURS A DAY", vt.T("nearly"), y=280, size=66), vhl("Time Use Survey 2024", vt.T("nearly") + 0.4, y=390, size=32, seed=6, rot=0))),
         native(vt.T("and", 4) - 0.2 if False else vt.T("scroll") - 0.6, v_nosalary(vt)),
         native(vt.T("mothers", 2) - 0.4, vlayer(vclip("mum_son_v", start=1.0), vhl("SHE'S BEEN DOING IT FOR YEARS", vt.T("years"), y=1100, size=46))),
-        native(vt.T("in", 5) - 0.2 if False else vt.T("twenty") - 0.4, vlayer(vclip("mum_sweet_v", start=1.0), vdim(0.35), v_price(vt))),
+        native(vt.T("in", 5) - 0.2 if False else vt.T("twenty") - 0.4, vlayer(vclip("woman_trad", start=3.0, focus=0.5), vdim(0.35), v_price(vt))),
         native(vt.T("so") - 0.2, vlayer(vclip("mum_cook_v", start=4.0), vhl("WHAT WOULD YOU PAY HER?", vt.T("pay"), y=280, size=60))),
     ]

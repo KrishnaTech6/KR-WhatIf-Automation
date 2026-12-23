@@ -488,7 +488,7 @@ def comment_card(c, x, y, s, q, p, t):
     c.save(); c.translate(x, y); c.scale(k * s, k * s)
     index_card(c, 0, 0, 1100, 260, -1.5)
     c.save(); c.rotate(-1.5)
-    type_text(c, "TELL ME IN THE COMMENTS:", 0, -70, 34, 1.0, RED_INK)
+    type_text(c, "TELL ME IN THE COMMENTS:", 0, -98, 34, 1.0, RED_INK)
     type_text(c, q, 0, 30, 46, span(p, 0.2, 1.0), INK)
     c.restore(); c.restore()
     return True
