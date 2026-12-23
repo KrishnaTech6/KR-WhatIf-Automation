@@ -59,6 +59,13 @@ def v_father(c, t, t0):
     cutout(c, lambda k: sausage(k, fx + 18 + dx, fy - 120 + dy, 1.25, -14), border=5, shadow=(5, 9))
 
 
+def crowd(c, t, gone=0.0):
+    """Icelandic women below the captions; gone 0..1 = they walk out of frame."""
+    for i in range(6):
+        g = ease(clamp(gone * 1.3 - (5 - i) * 0.06))
+        person(c, 110 + i * 172 + g * 1300, 1880 - abs(math.sin(t * 5 + i)) * 14 * (1 if gone else 0.6), 1.15, t, key=f"cr{i}", i=i, female=True, skin=["#F1CDB2", "#EBC0A0", "#F4D6BF"][i % 3], hair_c=["#C99A55", "#7A4A28", "#A5522E", "#E0BE7C"][i % 4])
+
+
 def v_map(vt):
     def f(c, t, t0):
         outline_map(c, "ISL", 540, 700, 72, "#7FB3C8", t, "vis")
@@ -70,6 +77,7 @@ def v_dayoff(vt):
     def f(c, t, t0):
         collage_bg(c, t, W=VW, H=VH)
         td = vt.T("called")
+        crowd(c, t)
         cutout(c, lambda k: (k.drawRect(skia.Rect(110, 480, 970, 830), paint("#F7F3EA")), k.drawRect(skia.Rect(525, 830, 555, 1240), paint("#8B6B3A"))), border=8)
         if t < td:
             type_text(c, "STRIKE", 540, 655, 190, 1.0, color=RED_INK)
@@ -83,6 +91,7 @@ def v_dayoff(vt):
 def v_left(vt):
     def f(c, t, t0):
         collage_bg(c, t, W=VW, H=VH)
+        crowd(c, t, gone=span(t, t0 + 0.4, vt.T("kids") + 0.9))
         for i, (lab, w) in enumerate([("THE OFFICE", "office"), ("THE COOKING", "cooking"), ("THE KIDS", "kids")]):
             p = span(t, vt.T(w) - 0.1, vt.T(w) + 0.25)
             if p > 0:
@@ -125,7 +134,9 @@ ROWS = [("HOURS", "Every day", "every"), ("NIGHTS", "A lot of them", "nights"), 
 def v_advert(vt, hook=False):
     """The job advert. hook = frame 0: the finished advert with a big zero."""
     def f(c, t, t0):
-        collage_bg(c, t, W=VW, H=VH)
+        vliving(c, t)
+        ws = vt.T("sunday")
+        mum_seated(c, t, x=500, y=1905, s=0.7, sign=hook, lower=0 if hook else ease(span(t, ws - 0.2, ws + 0.1)), look=(0, 0.4) if hook or t < ws - 0.2 else (0.1, -0.9), mouth="flat" if hook else "smirk")
         dx, dy, _ = jit("vad", t, 1.5)
         c.save(); c.translate(dx, dy)
         cutout(c, lambda k: (k.drawRRect(rr(90, 210, 990, 1200, 26), paint("#FFFFFF")), k.drawRect(skia.Rect(90, 210, 990, 340), paint("#2F5D8A"))), border=8, shadow=(8, 12))
@@ -146,10 +157,16 @@ def v_advert(vt, hook=False):
     return f
 
 
+def v_wake(c, t, t0):
+    wake_scene(c, t, VW, VH, z=0.76, cx=520, gy=1240)
+    bubble(c, "GET UP! IT'S|9 O'CLOCK!", 540, 310, 78, span(t, t0 + 0.1, t0 + 0.3), tail=(190, 190), ink=RED_INK)
+
+
 def v_nosalary(vt):
     def f(c, t, t0):
         v_advert(vt, hook=False)(c, t, t0) if False else None
-        collage_bg(c, t, W=VW, H=VH)
+        vliving(c, t)
+        dad(c, 290, 2270, 0.95, t, arms=("ask", "down"), look=(0.4, -0.8), mouth="shock" if t > vt.T("isnt") else "shut")
         cutout(c, lambda k: k.drawRRect(rr(90, 330, 990, 1080, 26), paint("#FFFFFF")), border=8, shadow=(8, 12))
         type_text(c, "SALARY", 540, 450, 80, 1.0, color="#6F675C")
         type_text(c, "₹0", 540, 680, 330, span(t, vt.T("isnt") - 0.15, vt.T("isnt") + 0.1), color=RED_INK)
@@ -189,12 +206,12 @@ def plan_reel(vt):
         native(0.0, v_advert(vt, hook=True)),
         native(vt.T("imagine") - 0.2, v_advert(vt)),
         native(vt.T("you", 3) - 0.2 if False else vt.T("cook") - 0.35, vlayer(vclip("mum_cook_v", start=1.0), vhl("COOK", vt.T("cook"), y=280, size=90))),
-        native(vt.T("wake") - 0.1, vlayer(vclip("alarm_off", start=12.0, focus=0.5), vhl("ALARM CLOCK", vt.T("wake"), y=280, size=80))),
+        native(vt.T("wake") - 0.1, v_wake),
         native(vt.T("sit") - 0.3, vlayer(lambda c, t, t0: fever_scene(c, t, 580, 1180, 0.95, VW, VH), vhl("NIGHT NURSE", vt.T("sit"), y=280, size=80))),
         native(vt.T("only") - 0.3, vlayer(vclip("towel", start=0.5, focus=0.3), vhl("TOWEL FINDER", vt.T("towels") - 0.5, y=280, size=80))),
         native(vt.T("for") - 0.2, vlayer(vclip("roll_dough", start=1.0, focus=0.45), vhl("NEARLY 5 HOURS A DAY", vt.T("nearly"), y=280, size=66), vhl("Time Use Survey 2024", vt.T("nearly") + 0.4, y=390, size=32, seed=6, rot=0))),
         native(vt.T("and", 4) - 0.2 if False else vt.T("scroll") - 0.6, v_nosalary(vt)),
         native(vt.T("mothers", 2) - 0.4, vlayer(vclip("mum_son_v", start=1.0), vhl("SHE'S BEEN DOING IT FOR YEARS", vt.T("years"), y=1100, size=46))),
-        native(vt.T("in", 5) - 0.2 if False else vt.T("twenty") - 0.4, vlayer(vclip("woman_trad", start=3.0, focus=0.5), vdim(0.35), v_price(vt))),
+        native(vt.T("in", 5) - 0.2 if False else vt.T("twenty") - 0.4, vlayer(vclip("woman_trad", start=2.0, focus=0.5, rate=0.45), vdim(0.35), v_price(vt))),
         native(vt.T("so") - 0.2, vlayer(vclip("mum_cook_v", start=4.0), vhl("WHAT WOULD YOU PAY HER?", vt.T("pay"), y=280, size=60))),
     ]

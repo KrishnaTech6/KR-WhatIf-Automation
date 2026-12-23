@@ -22,6 +22,8 @@ def _j(key, t, x, y, amt=3.0):
 
 
 def headline(c, s, x, y, size, p, seed=2, rot=-2, color="#F4EFE3", ink=INK):
+    if p <= 0:            # never show an empty strip before its words
+        return
     f = font("extrabold", size)
     w = text_w(s, f)
     torn_strip(c, x, y, w + size * 1.6, size * 1.9, seed=seed, color=color, rot=rot)
@@ -35,13 +37,13 @@ def CamC(c, zoom=1.0, cx=W / 2, cy=H / 2, t=0.0):
 
 
 # ---------------------------------------------------------------- people
-def figure(k, x, y, s, i=0, old=False, child=False, female=False, cloth=None, mono=None, bindi=True):
+def figure(k, x, y, s, i=0, old=False, child=False, female=False, cloth=None, mono=None, bindi=False, skin=None, hair_c=None):
     """One faceless paper person drawn on k (feet at x, y). mono = a single colour for sepia / silhouettes."""
     if child:
         s = s * 0.62
-    skin = ("#8C6E50" if mono else SKIN[i % len(SKIN)])
+    skin = ("#8C6E50" if mono else (skin or SKIN[i % len(SKIN)]))
     cl = (["#4E3B28", "#6A503A", "#5C452F"][i % 3] if mono else (cloth or CLOTH[i % len(CLOTH)]))
-    hair = mono or (GREY_HAIR if old else "#1B1030")
+    hair = mono or hair_c or (GREY_HAIR if old else "#1B1030")
     leg = paint(mono or "#2A2A33", stroke=24 * s)
     k.drawLine(x - 13 * s, y - 115 * s, x - 13 * s, y, leg)
     k.drawLine(x + 13 * s, y - 115 * s, x + 13 * s, y, leg)

@@ -1,8 +1,8 @@
 {
-  "stage": "render",
+  "stage": "waiting_final",
   "title": "What If Every Mother in India Went on Strike?",
   "fails": 0,
-  "notes": "Krishna picked #2 (housewife salary) of the 23 Dec 2026 set, asked for a stronger title, OKd this one. English, India, 3 memes, must not feel AI. Script done; reviewers 7 and 7.5/10 on draft 1, fixes applied; fact check 11 claims, 0 fail. 23 Dec: Krishna called draft 1 AI-like; new towel opening approved, everything rewritten in that voice, reviewers 7.5 and 8/10. Checkpoint 1 OK 23 Dec (package 1). Voice passed (304.9 s, 99.5% words). Frames: quality gate round 2 8/7/6.5/6.5/7.5/7.5 then fixes; first-frame test 3x PASS. 23 Dec: Krishna said the first 5 frames were very poor animation; opening + mother + father redrawn (video/people.py), 19 s moving preview sent. Checkpoint 2 OK 23 Dec (noice).",
+  "notes": "Krishna picked #2 (housewife salary) of the 23 Dec 2026 set, asked for a stronger title, OKd this one. English, India, 3 memes, must not feel AI. Script done; reviewers 7 and 7.5/10 on draft 1, fixes applied; fact check 11 claims, 0 fail. 23 Dec: Krishna called draft 1 AI-like; new towel opening approved, everything rewritten in that voice, reviewers 7.5 and 8/10. Checkpoint 1 OK 23 Dec (package 1). Voice passed (304.9 s, 99.5% words). Frames: quality gate round 2 8/7/6.5/6.5/7.5/7.5 then fixes; first-frame test 3x PASS. 23 Dec: Krishna said the first 5 frames were very poor animation; opening + mother + father redrawn (video/people.py), 19 s moving preview sent. Checkpoint 2 OK 23 Dec (noice). Final audit fixes: office/teacher/kids redrawn, blank label strips removed, Dad \"that's fair\" + 9 o'clock scenes added, Reel opening moved into the living room. All three rendered, QA PASS; waiting for checkpoint 3 OK.",
   "style": "collage",
   "captions": "standard"
 }

@@ -310,9 +310,9 @@ def s_housework(c, t, t0):
             x = 560 + i * 130
             on = i < n and t > when - 0.2 + i * 0.05
             part = n - int(n) if (i == int(n) and n != int(n)) else 1
-            person(c, x, y, 1.0, t, key=f"hw{row}{i}", i=i, female=fem, mono=None if (on and part == 1) else "#A79C8A")
+            person(c, x, y, 1.0, t, key=f"hw{row}{i}", i=i, female=fem, bindi=fem, mono=None if (on and part == 1) else "#A79C8A")
             if on and part < 1:                     # the third man is only partly filled in: 2.7 of 10
-                c.save(); c.clipRect(skia.Rect(x - 80, y - 400, x - 46 + 92 * part, y + 20)); person(c, x, y, 1.0, t, key=f"hw{row}{i}", i=i, female=fem); c.restore()
+                c.save(); c.clipRect(skia.Rect(x - 80, y - 400, x - 46 + 92 * part, y + 20)); person(c, x, y, 1.0, t, key=f"hw{row}{i}", i=i, female=fem, bindi=fem); c.restore()
             if on and part == 1:
                 c.drawLine(x + 48, y - 230, x + 60, y - 20, paint("#8B6B3A", stroke=9))
                 cutout(c, lambda k, x=x, y=y: k.drawRect(skia.Rect(x + 34, y - 50, x + 86, y), paint("#E8B13A")), border=3, shadow=(2, 3))
@@ -363,7 +363,7 @@ def s_secondjob(c, t, t0):
     for i, (h, l, x, col_) in enumerate(items):
         when = t0 + 0.2 + i * max(0.35, (tw_ - t0 - 0.3) / 3)
         if t > when - 0.2:
-            person(c, x, 880, 1.7, t, key=f"sj{i}", i=i + 1, female=True, cloth=SARI)
+            person(c, x, 880, 1.7, t, key=f"sj{i}", i=i + 1, female=True, bindi=True, cloth=SARI)
             if i == 1:
                 cutout(c, lambda k: (k.drawRRect(rr(x + 80, 700, x + 220, 810, 12), paint("#6B3F1D")), k.drawArc(skia.Rect(x + 120, 665, x + 180, 735), 180, 180, False, paint("#6B3F1D", stroke=9))), border=4)
             headline(c, h, x, 170, 50, span(t, when, when + 0.3), seed=30 + i)
@@ -398,7 +398,7 @@ def s_cooks(c, t, t0):
     tn = T(D3, "nine")
     for i in range(10):
         x = 210 + i * 167
-        person(c, x, 800, 1.1, t, key=f"ck{i}", i=i, female=i < 9, cloth=[SARI, "#2E8B57", "#6C3483", "#E07A1F"][i % 4] if i < 9 else None,
+        person(c, x, 800, 1.1, t, key=f"ck{i}", i=i, female=i < 9, bindi=i < 9, cloth=[SARI, "#2E8B57", "#6C3483", "#E07A1F"][i % 4] if i < 9 else None,
                mono=None if i == 9 or t < tn + i * 0.05 else "#8C8478")
     def pot(k):
         k.drawOval(skia.Rect(660, 800, 1260, 900), paint("#2A2A33")); k.drawRRect(rr(660, 850, 1260, 1050, 60), paint(STEEL))
@@ -427,7 +427,7 @@ def s_nine(c, t, t0):
         stay = i == 6
         g = ease(span(t, ts + i * 0.05, ts + 0.9 + i * 0.05)) if not stay else 0
         x = 210 + i * 167
-        person(c, x, 710, 1.15, t, key=f"nn{i}", i=i, female=True, mono=None if not g > 0.5 else "#A79C8A")
+        person(c, x, 710, 1.15, t, key=f"nn{i}", i=i, female=True, skin=["#F1CDB2", "#EBC0A0", "#F4D6BF"][i % 3], hair_c=["#C99A55", "#7A4A28", "#A5522E", "#E0BE7C"][i % 4], mono=None if not g > 0.5 else "#A79C8A")
         if g > 0.3:
             type_text(c, "OFF", x, 245, 46, 1.0, color=RED_INK)
     for i, (lab, w) in enumerate([("THE OFFICE", "office"), ("THE COOKING", "cooking"), ("THE KIDS", "kids")]):
@@ -677,6 +677,29 @@ def goodluck(c, t, t0):
         type_text(c, "GOOD LUCK", 1420, 790 + (1 - q) * 400, 82, 1.0, color=RED_INK)
 
 
+def s_wake(c, t, t0):
+    wake_scene(c, t, z=1.0, cx=1000, clock=(-620, -740))
+    bubble(c, "GET UP! IT'S|9 O'CLOCK!", 890, 190, 76, span(t, t0 + 0.1, t0 + 0.3), tail=(370, 130), ink=RED_INK)
+
+
+def s_fair(c, t, t0):
+    """Dad says that's fair, and goes to write the job down. He has no idea how long the list is."""
+    living(c, t)
+    tf, tp = T(W1, "fair"), T(W1, "pen")
+    mum_seated(c, t, x=1330, y=1010, s=1.1, lower=1.0 if t > tp else 0.0, look=(-0.9, 0) if t > tp else (-0.1, 0.4), mouth="smirk", sign_text="₹ SALARY?")
+    dad(c, 430, 1060, 1.08, t, key="df", arms=("down", "hold") if t > tp - 0.3 else ("ask", "down"), look=(0.8, 0.1) if t < tp else (0.5, 0.8), mouth="shout" if T(W1, "thats") - 0.1 < t < tf + 0.3 else "shut")
+    if t > tp - 0.3:
+        q = back_out(span(t, tp - 0.3, tp))
+        c.save(); c.translate(560, 640); c.scale(q, q); c.rotate(-6)
+        cutout(c, lambda k: (k.drawRect(skia.Rect(-85, -115, 85, 115), paint("#FDFCF7")), k.drawRect(skia.Rect(-85, -115, 85, -84), paint(RED_INK))), border=4)
+        for i in range(5):
+            c.drawLine(-65, -52 + i * 34, -65 + 125 * span(t, tp + 0.2 + i * 0.3, tp + 0.5 + i * 0.3), -52 + i * 34, paint(INK, 0.6, stroke=6))
+        c.restore()
+    bubble(c, "THAT'S FAIR.", 860, 150, 68, span(t, tf - 0.25, tf) * (1 if t < tp + 0.4 else 0), tail=(-290, 110))
+    if t > tp + 0.4:
+        headline(c, "HOW HARD CAN IT BE?", 1010, 120, 62, span(t, tp + 0.4, tp + 0.9), seed=73)
+
+
 def s_calc(c, t, t0):
     """Somebody did the sum: a calculator trying to price a mother."""
     collage_bg(c, t)
@@ -764,9 +787,10 @@ def SHOTS():
         # WEEK ONE
         (B(W1) - 0.6, card("WEEK 1", "The job"), "fade"),
         (at(W1, "and", -0.2), s_demand, "cut"),
-        (at(W1, "your", -0.2), s_advert, "cut"),
+        (at(W1, "your", -0.2), s_fair, "cut"),
+        (at(W1, "its", -0.5), s_advert, "cut"),
         (at(W1, "you", -0.2, 3), L("roll_dough", hl("COOK", T(W1, "cook"), y=150, size=74), start=1.0), "cut"),
-        (at(W1, "you", -0.1, 4), L("alarm_off", hl("ALARM CLOCK", T(W1, "wake"), y=140, size=70), start=12.0), "cut"),
+        (at(W1, "you", -0.1, 4), s_wake, "cut"),
         (at(W1, "you", -0.1, 5), s_fever, "cut"),
         (at(W1, "then", -0.2), lambda c, t, t0: s_advert(c, t, t0, full=True), "cut"),
         (at(W1, "although", -0.2), s_rose, "cut"),

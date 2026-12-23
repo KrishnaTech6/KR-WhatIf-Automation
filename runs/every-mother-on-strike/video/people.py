@@ -500,3 +500,28 @@ def kid(c, x, y, s, t, key, cloth="#C0392B", girl=False, look=(0, 0), hop=0.0):
         son_head(k, 0, -366, 80, t, mouth="shout", look=look, foamy=False, age=7, rot=4 * math.sin(t * 4 + x), wide=1.2)
         k.restore()
     cutout(c, d, border=6, shadow=(5, 8))
+
+
+def wake_scene(c, t, w=W, h=H, z=1.0, cx=960, gy=1010, clock=(-60, -720)):
+    """7:00 on the clock. "Get up, it's nine o'clock!" """
+    c.drawRect(skia.Rect(0, 0, w, h), paint("#F2C879")); halftone(c, skia.Path().addRect(skia.Rect(0, 0, w, h)), "#D99A3A", 0.22, step=30)
+    c.save(); c.translate(cx, gy); c.scale(z, z)
+    c.drawRect(skia.Rect(-3000, -70, 3000, 3000), paint("#8B5A32"))
+    ring = 5 * math.sin(t * 60)
+    # wall clock, seven sharp
+    c.save(); c.translate(*clock); c.rotate(ring)
+    cutout(c, lambda k: (k.drawCircle(0, 0, 120, paint("#FDFCF7")), k.drawCircle(0, 0, 120, paint("#8E2A20", stroke=16))), border=6)
+    for i in range(12):
+        a = i * math.pi / 6; c.drawLine(92 * math.sin(a), -92 * math.cos(a), 104 * math.sin(a), -104 * math.cos(a), paint(INK, stroke=6))
+    c.drawLine(0, 0, 0, -78, paint(INK, stroke=9)); a = 7 * math.pi / 6; c.drawLine(0, 0, 54 * math.sin(a), -54 * math.cos(a), paint(INK, stroke=13)); c.restore()
+    # bed, blanket lump, one foot out
+    cutout(c, lambda k: (k.drawRect(skia.Rect(-700, -400, -660, 0), paint("#6B3F1D")), k.drawRect(skia.Rect(-660, -170, 60, -30), paint("#F4EFE3")), k.drawRect(skia.Rect(30, -200, 70, 0), paint("#6B3F1D"))), border=6)
+    lump = 8 * math.sin(t * 2.2)
+    cutout(c, lambda k: k.drawRRect(rr(-640, -240, -430, -150, 40), paint("#FBF7EC")), border=5)
+    c.save(); c.translate(-520, -262); c.rotate(-82)
+    cutout(c, lambda k: son_head(k, 0, 0, 78, 0.5, mouth="shut", look=(0, 0.8), foamy=False, age=15), border=5); c.restore()
+    b = path(("M", -480, -60), ("C", -500, -330 - lump, -330, -350 - lump, -200, -280), ("C", -80, -250, 10, -260, 40, -190), ("L", 40, -60), ("Z",))
+    cutout(c, lambda k: (k.drawPath(b, paint("#3D6B8C")), halftone(k, b, "#17324A", 0.25, step=18)), border=6)
+    c.restore()
+    c.save(); c.translate(cx, gy); c.scale(z, z)
+    mum_stand(c, 420, 20, 1.95, t, key="wk", mouth="talk", look=(-0.8, 0.3), arm=0.6 + 0.4 * abs(math.sin(t * 7)), brow=0.07); c.restore()
