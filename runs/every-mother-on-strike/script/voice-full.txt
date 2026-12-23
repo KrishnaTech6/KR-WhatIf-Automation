@@ -4,72 +4,68 @@ ENGINE: aiawaaz
 KEY_BEATS: hook, twist
 HARD_CUT_BEFORE: twist
 
-[Hook | tense]
-Your mother just quit.
-This morning, every mother in India went on strike. (pause 0.6 reveal)
-Yours is on the sofa, feet up, reading the newspaper. The stove is cold.
+[Hook - the towel | playful]
+Mummy, where's my towel?
+You've been shouting that from the bathroom your whole life, and she's always known. Today, no answer.
 
-[The question - the packet | playful]
-Your father's in the kitchen, holding a packet of dal like somebody forgot to include the instructions.
-A whole country really did try this once, by the way. By evening, the shops had run out of one very specific food. I'll tell you which.
-And you're thinking, relax, we'll just order something. So is everyone else.
+[The sofa - on strike | playful]
+So you come out dripping, and she's on the sofa with the newspaper. Find it yourself, she says. I'm on strike. (pause 0.6 reveal)
+
+[The phone calls - the kitchen | tense]
+You laugh, because obviously she's joking. Then you see your father in the kitchen, reading the back of a packet of dal.
+And your phone starts going. Same thing at your friend's house. Same at your cousin's. Every mother in India has stopped, all on the same morning.
+Fine, you think, I'll order something. Good luck. Thirty crore other homes just had the same idea.
+And a country really did this once, by the way. The women stopped for one day, and by evening the shops were out of sausages. I'll get to the sausages.
 
 [Day one - the whistles | playful]
-Day one. How hard can it be?
-Dal goes in the cooker, lid goes on, and your father shouts a question from the kitchen.
-How many whistles? (pause 1.4 reveal)
+Day one. Your father's decided he can handle this.
+He puts the dal in the cooker, shuts the lid, and then shouts towards the sofa. How many whistles? (pause 1.4 reveal)
 She turns the page.
-The rotis aren't going well either. One's nearly round. One is, very clearly, Australia. (pause 1.0 reveal)
-On a normal day, eight in ten women and girls in India do housework. For men and boys, it's about one in four.
-So go easy on your father. It's his first day.
+So he guesses. He makes rotis too, and to be fair to him, one of them is nearly round. The other one is Australia. (pause 1.0 reveal)
+He's just never had to do this before. On a normal day, about eight in ten women and girls in India do some housework. With men and boys, it's roughly one in four.
 
 [The first night - the order | tense]
-By eight at night, everybody gives up and opens the same two apps.
-Those apps deliver roughly fifty lakh food orders a day. India has more than thirty crore homes.
-So if every home orders dinner tonight... about one in sixty gets it. (pause 0.8 reveal)
-The other fifty-nine go back to staring at that packet.
-And this is still only your kitchen. By day three, it gets out of the house.
+By eight that night the dal's burnt, everyone's hungry, and you open the food app.
+The two big apps do something like fifty lakh orders a day between them. But there are more than thirty crore homes.
+So out of every sixty families trying to order tonight, about one gets dinner. (pause 0.8 reveal)
+You're not that family. You're having bread.
 
-[Day three - the school and the milk | neutral]
-Day three. Plenty of mothers have a second job, the kind that pays. They've stopped that too.
-More than half of India's school teachers are women. So at the school down your road, one teacher is watching four classes at once.
-In government schools, lunch hasn't come. Around nine in ten of the people who cook it are women.
-Then the milk slows down, because most of the people looking after India's cows and buffaloes are women as well.
-Your father drinks his tea black, and doesn't say a word about it.
+[Day three - the school | neutral]
+Day three, and now it isn't only your kitchen, because a lot of mothers also go to work.
+More than half the school teachers in India are women. So at your old school there's one sir running between four classes, and the kids are having the best week of their lives.
+At the government school nearby, it's less funny, because lunch hasn't come. About nine in ten of the people who cook those meals are women.
 
-[Nineteen seventy-five - the day off | wonder]
-So, that country. It's Iceland, in October nineteen seventy-five.
-About nine in ten women stopped work on the same day, at home and at the office.
-You could get fired for going on strike. So they called it a day off.
-Schools and fish factories shut. Fathers had to take their children to work, and people remember hearing kids in the background of the radio news.
-And the food that ran out? Sausages. (pause 0.8 reveal) {playful} Turns out that's what a country full of fathers cooks.
-{wonder} That was one day. A year later, Iceland had an equality law. Five years later, it became the first country in the world to elect a woman as president.
-{warm} If you've been picturing one particular face this whole time, leave a like for her. (pause 1.0 music)
-And tell me in the comments. What's the one thing in your house that only your mother can find?
+[Nineteen seventy-five - the sausages | wonder]
+Okay, the sausages.
+This was Iceland, in October nineteen seventy-five. About nine in ten women there stopped for a day. The office, the cooking, the kids, all of it.
+You could get fired for going on strike, so they called it a day off.
+Schools closed, so fathers had to take their children to work. People remember listening to the news on the radio and hearing kids in the background.
+And that evening, all those fathers went out and bought the one dinner they knew how to make. (pause 0.8 reveal)
+It sounds like a joke, but a year later Iceland had an equality law. And in nineteen eighty, it became the first country in the world to elect a woman as president.
+{warm} If you've been thinking about your own mother this whole time, leave a like for her. (pause 1.0 music)
+And tell me in the comments, what's the one thing in your house that only she can find? Apart from the towel.
 
 [Week one - the job | playful]
-Week one. The mothers send in their demand. They want a salary.
-Fair enough, says your father. He gets a pen and writes down the job.
-Every day of the year, nights included. No Sundays. No sick leave.
-Cook, nurse, teacher, alarm clock, and the only person who knows where the Aadhaar cards are.
-Current salary, zero. (pause 0.8 reveal) Plus one forwarded message on Mother's Day.
+Week one, and she finally tells you what she wants. A salary.
+Your father says that's fair, and he gets a pen to write down what the job actually is.
+It's every day of the year, and a lot of the nights. There's no Sunday off, and you can't call in sick.
+You cook, you wake everyone up, you sit up when someone's got a fever, and only you know where the Aadhaar cards are.
+Then he gets to current salary, and he writes zero. (pause 0.8 reveal) Although you do get a rose on WhatsApp every Mother's Day.
 So what do you even pay someone for this?
-{tense} Somebody in India has worked it out. I just wish it had been for a happier reason.
+{tense} Well, somebody in India did work it out. I just wish they'd had a better reason to.
 
 [The twist - the price | deep]
-In June twenty twenty-six, the Supreme Court said a homemaker's work is worth at least thirty thousand rupees a month.
-The judges called these women nation builders. But they weren't sitting there fixing salaries. (beat)
-A homemaker in Haryana had died in a road accident, and the court had to decide what her family had lost.
-That's what the thirty thousand is for. Accident claims. (pause 1.2 weight)
-We do work out what she's worth. We just wait until she's gone. (pause 1.5 weight)
-[thoughtful] So if she's in the next room, do the sum tonight. Thirty thousand a month, for twenty-five years, is ninety lakh rupees.
-And if she isn't, you already know that number's too small.
-She never sent you the bill. (pause 1.0 music)
+It was the Supreme Court, in June twenty twenty-six. They said a homemaker's work is worth at least thirty thousand rupees a month.
+But nobody had gone to court asking for a salary. (beat) A woman in Haryana had died in a road accident, and the judges had to work out what her family had lost.
+That thirty thousand is for accident claims. Nobody pays it to a mother who's still here. (pause 1.5 weight)
+[thoughtful] Over twenty-five years, it comes to ninety lakh rupees. If your mother's in the next room, maybe go and sit with her for a bit.
+And if she isn't around any more, you don't need me to tell you that number's too small. (pause 1.0 music)
 
 [The last morning - the spoon | warm]
-Then one morning, you wake up and you can hear the cooker.
-She's back in the kitchen. But your father's in there too, and nobody's shouting.
-How many whistles? Three, she says. (beat) Then she hands you the spoon, and goes back to her newspaper.
-So be honest. If she went on strike tomorrow, how long would your house last? One day, three days, or a week?
-Subscribe for the next What If, and watch it with whoever you'd ask about the whistles. (pause 1.0 music)
+Then one morning you wake up, and you can hear the cooker.
+She's in the kitchen. So is your father, and he's taking notes.
+You ask her how many whistles. Three, she says. (beat) Then she hands you the spoon, and goes back to her newspaper.
+And your towel was behind the bathroom door the whole time.
+So if she went on strike tomorrow, how long would your house last? One day, three days, a week? Be honest.
+I put out a new What If every couple of days, so subscribe if you want the next one. (pause 1.0 music)
 Next time: what if your salary stopped tomorrow?... But that story... is for the next What If.

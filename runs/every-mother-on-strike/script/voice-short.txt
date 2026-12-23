@@ -4,18 +4,16 @@ ENGINE: aiawaaz
 KEY_BEATS: hook
 HARD_CUT_BEFORE:
 
-[Hook | dramatic]
-Ninety percent of a country's women quit for a day. Your home is next.
+[Hook | playful]
+Ninety percent of a country's women stopped for one day. What would your father cook?
 
 [The day off | playful]
-This was Iceland, nineteen seventy-five. About nine in ten women stopped. No cooking, no office, no looking after the kids.
-You could get fired for going on strike. So they called it a day off.
-Fathers turned up at work with their children. People remember hearing kids in the background of the radio news.
-And by evening, the shops were running out of sausages. (pause 0.8 reveal) Because that's what the fathers knew how to cook.
+This was Iceland, in nineteen seventy-five. You could get fired for going on strike, so the women called it a day off.
+The office, the cooking, the kids, they left all of it. So the fathers had to take the children to work.
+People remember listening to the news on the radio and hearing kids in the background.
+And in the evening, all those fathers went out and bought the one dinner they knew how to make. Sausages. (pause 0.8 reveal) The shops ran out.
 
 [The turn | tense]
-That was one tiny country. Now try it in India.
-More than thirty crore homes, and every mother's on the sofa with her feet up. (pause 0.8 reveal)
-
-[Loop | neutral]
-The whole story is on the channel. And if you think it can't happen...
+Now think about your house. You shout, Mummy, where's my towel? And she says, find it yourself, I'm on strike. (pause 0.8 reveal)
+Every house in India, on the same morning.
+What happens by day three is in the full video on the channel.
