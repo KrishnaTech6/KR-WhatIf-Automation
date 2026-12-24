@@ -370,6 +370,41 @@
    "track": "ig",
    "at": "2026-12-24T13:05+05:30",
    "window": "13-16"
+  },
+  {
+   "slug": "every-mother-on-strike",
+   "kind": "main",
+   "track": "yt_main",
+   "at": "2026-12-24T09:59+05:30",
+   "window": "07-10"
+  },
+  {
+   "slug": "every-mother-on-strike",
+   "kind": "short",
+   "track": "yt_short",
+   "at": "2026-12-25T16:27+05:30",
+   "window": "16-19"
+  },
+  {
+   "slug": "every-mother-on-strike",
+   "kind": "short",
+   "track": "ig",
+   "at": "2026-12-25T23:43+05:30",
+   "window": "22-24"
+  },
+  {
+   "slug": "every-mother-on-strike",
+   "kind": "reel",
+   "track": "yt_short",
+   "at": "2026-12-26T10:12+05:30",
+   "window": "10-13"
+  },
+  {
+   "slug": "every-mother-on-strike",
+   "kind": "reel",
+   "track": "ig",
+   "at": "2026-12-26T10:35+05:30",
+   "window": "10-13"
   }
  ],
  "results": [
