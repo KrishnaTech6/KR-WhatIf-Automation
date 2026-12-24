@@ -215,8 +215,15 @@
     {
       "title": "What If Every Mother in India Went on Strike?",
       "slug": "every-mother-on-strike",
-      "status": "in progress",
-      "picked_by": "Krishna (#2 of the 23 Dec 2026 set, retitled)"
+      "status": "published",
+      "picked_by": "Krishna (#2 of the 23 Dec 2026 set, retitled)",
+      "date": "2026-12-24",
+      "youtube": "https://youtu.be/eXz8vJcwluE",
+      "shorts": [
+        "https://youtube.com/shorts/9aLQkvM7hqA",
+        "https://youtube.com/shorts/vUPUJYKNziw"
+      ],
+      "note": "Scheduled via vidIQ: main Thu 24 Dec 09:59 AM; short_yt Fri 25 Dec 04:27 PM; short_ig Fri 25 Dec 11:43 PM; reel_yt Sat 26 Dec 10:12 AM; reel_ig Sat 26 Dec 10:35 AM. Files on branch release-files/every-mother-on-strike."
     }
   ]
 }
