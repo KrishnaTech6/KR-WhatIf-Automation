@@ -163,7 +163,7 @@ def background(c, t, tint="plum"):
 
 # ---------------------------------------------------------------- finish
 def finish(c, W, H, t=0.0, kind=None):
-    if kind == "broll":                       # real footage stays natural: light vignette + fine grain only
+    if kind in ("broll", "doc"):              # real footage (and documentary graphics) stay natural: light vignette + fine grain
         vignette(c, W, H, 0.32)
         grain(c, W, H, t, 0.02)
         return

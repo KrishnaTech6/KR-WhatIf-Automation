@@ -104,7 +104,13 @@ def _reader(name, w, h, focus, grade, rate):
         focus = float(sources().get(name, {}).get("focus", 0.5))
     key = (name, w, h, round(focus, 3), grade, rate)
     if key not in _readers:
+        while len(_readers) >= 5:                          # each reader holds an ffmpeg decoder: keep only the last few
+            old = _readers.pop(next(iter(_readers)))
+            if old.proc:
+                old.proc.kill(); old.proc.stdout.close(); old.proc.wait()
         _readers[key] = Reader(p, w, h, focus, grade, rate)
+    else:
+        _readers[key] = _readers.pop(key)                  # most recently used last
     return _readers[key]
 
 

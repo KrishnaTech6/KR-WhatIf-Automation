@@ -1,0 +1,398 @@
+{
+ "shower_bucket_v": {
+  "url": "https://videos.pexels.com/video-files/4159571/4159571-hd_1080_1920_30fps.mp4",
+  "page": "https://www.pexels.com/video/filling-up-a-bucket-with-water-from-the-shower-head-4159571/",
+  "credit": "Peggy Anke / Pexels",
+  "focus": 0.5
+ },
+ "jerry_fill": {
+  "url": "https://videos.pexels.com/video-files/27257234/12104102_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/dirty-drinking-water-in-tanzania-27257234/",
+  "credit": "Thirty Story / Pexels",
+  "focus": 0.5
+ },
+ "tanker_rain": {
+  "url": "https://videos.pexels.com/video-files/35355552/14979590_1920_1080_100fps.mp4",
+  "page": "https://www.pexels.com/video/yellow-tanker-truck-on-rainy-urban-street-35355552/",
+  "credit": "Shutter Break / Pexels",
+  "focus": 0.5
+ },
+ "tanker_back": {
+  "url": "https://videos.pexels.com/video-files/3695938/3695938-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/back-view-of-a-tanker-truck-3695938/",
+  "credit": "Kelly / Pexels",
+  "focus": 0.5
+ },
+ "tanker_water": {
+  "url": "https://videos.pexels.com/video-files/27918396/12263593_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/water-tanker-for-watering-plants-on-the-sidewalk-inside-the-road-27918396/",
+  "credit": "Thanh-Thang Phan / Pexels",
+  "focus": 0.5
+ },
+ "tap_drop": {
+  "url": "https://videos.pexels.com/video-files/9200530/9200530-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/water-dropping-from-a-faucet-9200530/",
+  "credit": "vinod kashyap / Pexels",
+  "focus": 0.5
+ },
+ "tap_drop2": {
+  "url": "https://videos.pexels.com/video-files/10811027/10811027-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/dripping-tap-in-close-up-10811027/",
+  "credit": "Jose Lizardo / Pexels",
+  "focus": 0.5
+ },
+ "tap_kitchen": {
+  "url": "https://videos.pexels.com/video-files/38412913/16311319_1920_1080_50fps.mp4",
+  "page": "https://www.pexels.com/video/dripping-kitchen-faucet-close-up-38412913/",
+  "credit": "Raju Thapa / Pexels",
+  "focus": 0.5
+ },
+ "handpump": {
+  "url": "https://videos.pexels.com/video-files/12108855/12108855-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/people-pumping-water-from-well-12108855/",
+  "credit": "manas patra / Pexels",
+  "focus": 0.5
+ },
+ "handpump_v": {
+  "url": "https://videos.pexels.com/video-files/34479217/14610543_1080_1920_30fps.mp4",
+  "page": "https://www.pexels.com/video/woman-pumping-water-in-rural-village-scene-34479217/",
+  "credit": "Peter Smit / Pexels",
+  "focus": 0.5
+ },
+ "pump_out": {
+  "url": "https://videos.pexels.com/video-files/40237493/17188136_1920_1080_50fps.mp4",
+  "page": "https://www.pexels.com/video/flowing-water-from-outdoor-pump-40237493/",
+  "credit": "Saad Bin Hasan / Pexels",
+  "focus": 0.5
+ },
+ "pump_paddy": {
+  "url": "https://videos.pexels.com/video-files/36138910/15325655_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/water-pump-irrigating-lush-paddy-field-36138910/",
+  "credit": "Kawsar Ahamad / Pexels",
+  "focus": 0.5
+ },
+ "pump_farmer_v": {
+  "url": "https://videos.pexels.com/video-files/36623914/15527528_1080_1920_30fps.mp4",
+  "page": "https://www.pexels.com/video/farmer-using-water-pump-in-cornfield-36623914/",
+  "credit": "Abdulrahman Ahmed / Pexels",
+  "focus": 0.5
+ },
+ "freight1": {
+  "url": "https://videos.pexels.com/video-files/40194391/17170364_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/freight-train-passing-through-lush-greenery-40194391/",
+  "credit": "Aman Sharma / Pexels",
+  "focus": 0.5
+ },
+ "freight2": {
+  "url": "https://videos.pexels.com/video-files/18773335/18773335-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/freight-train-in-indian-railways-18773335/",
+  "credit": "Aakash Bhavsar / Pexels",
+  "focus": 0.5
+ },
+ "station1": {
+  "url": "https://videos.pexels.com/video-files/35333284/14970632_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/crowded-indian-railway-platform-at-daytime-35333284/",
+  "credit": "Aamir Somewhere / Pexels",
+  "focus": 0.5
+ },
+ "station2": {
+  "url": "https://videos.pexels.com/video-files/35333113/14970606_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/busy-indian-railway-station-with-passengers-35333113/",
+  "credit": "Aamir Somewhere / Pexels",
+  "focus": 0.5
+ },
+ "rain_pour": {
+  "url": "https://videos.pexels.com/video-files/26746388/11999462_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/rain-26746388/",
+  "credit": "Sai zainalin ZN / Pexels",
+  "focus": 0.5
+ },
+ "roof_gutter": {
+  "url": "https://videos.pexels.com/video-files/38748309/16461974_1920_1080_50fps.mp4",
+  "page": "https://www.pexels.com/video/rainwater-flowing-from-tiled-roof-gutters-38748309/",
+  "credit": "Ozgur Surmeli / Pexels",
+  "focus": 0.5
+ },
+ "downspout": {
+  "url": "https://videos.pexels.com/video-files/4184130/4184130-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/downspout-pouring-water-4184130/",
+  "credit": "How TO / Pexels",
+  "focus": 0.5
+ },
+ "rain_v": {
+  "url": "https://videos.pexels.com/video-files/26793260/12007662_1080_1920_30fps.mp4",
+  "page": "https://www.pexels.com/video/falling-rain-water-in-slow-motion-26793260/",
+  "credit": "Ambareesh Sridhar / Pexels",
+  "focus": 0.5
+ },
+ "farm_india": {
+  "url": "https://videos.pexels.com/video-files/35644813/15105573_2522_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/traditional-farming-practices-in-rural-india-35644813/",
+  "credit": "Subham Das / Pexels",
+  "focus": 0.5
+ },
+ "farmers_punjab": {
+  "url": "https://videos.pexels.com/video-files/18883013/18883013-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/farmers-working-in-crop-field-during-golden-hour-in-north-india-18883013/",
+  "credit": "Mehtab Singh Edhan / Pexels",
+  "focus": 0.5
+ },
+ "dry_land": {
+  "url": "https://videos.pexels.com/video-files/5358448/5358448-hd_1922_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/video-of-dry-terrain-5358448/",
+  "credit": "Adrien Jacta / Pexels",
+  "focus": 0.5
+ },
+ "dry_crack": {
+  "url": "https://videos.pexels.com/video-files/36249169/15373104_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/scenic-drought-landscape-with-cracked-earth-36249169/",
+  "credit": "SweeMing Young / Pexels",
+  "focus": 0.5
+ },
+ "terrace_v": {
+  "url": "https://videos.pexels.com/video-files/36159116/15334303_1080_1920_60fps.mp4",
+  "page": "https://www.pexels.com/video/vibrant-rooftop-activity-in-urban-india-36159116/",
+  "credit": "Ankur Khandelwal / Pexels",
+  "focus": 0.5
+ },
+ "flush": {
+  "url": "https://videos.pexels.com/video-files/5942153/5942153-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/flushing-the-toilet-bowl-5942153/",
+  "credit": "Sam Jae / Pexels",
+  "focus": 0.5
+ },
+ "flush_v": {
+  "url": "https://videos.pexels.com/video-files/7593981/7593981-hd_1080_1920_24fps.mp4",
+  "page": "https://www.pexels.com/video/a-person-flushing-a-toilet-7593981/",
+  "credit": "Miriam Alonso / Pexels",
+  "focus": 0.5
+ },
+ "rain_kerala_v": {
+  "url": "https://videos.pexels.com/video-files/19072635/19072635-hd_1080_1920_30fps.mp4",
+  "page": "https://www.pexels.com/video/beautiful-rain-in-kerala-village-19072635/",
+  "credit": "sabir salam / Pexels",
+  "focus": 0.5
+ },
+ "rain_pond": {
+  "url": "https://videos.pexels.com/video-files/4171518/4171518-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/slow-motion-shot-of-rain-pouring-into-a-water-ponding-4171518/",
+  "credit": "Magda Ehlers / Pexels",
+  "focus": 0.5
+ },
+ "lake_dam": {
+  "url": "https://videos.pexels.com/video-files/38994377/16589714_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/scenic-aerial-view-of-lake-and-dam-38994377/",
+  "credit": "Manish jadhav / Pexels",
+  "focus": 0.5
+ },
+ "kids_run": {
+  "url": "https://videos.pexels.com/video-files/12851353/12851353-hd_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/children-walking-on-street-12851353/",
+  "credit": "Mr.Rabindra Bagh / Pexels",
+  "focus": 0.5
+ },
+ "thali_sink": {
+  "url": "https://videos.pexels.com/video-files/8811070/8811070-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/person-preparing-a-food-8811070/",
+  "credit": "Yan Krukau / Pexels",
+  "focus": 0.5
+ },
+ "rotis": {
+  "url": "https://videos.pexels.com/video-files/26852816/12021932_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/roti-recipe-makeing-roti-26852816/",
+  "credit": "astory sid / Pexels",
+  "focus": 0.5
+ },
+ "phone_ring": {
+  "url": "https://videos.pexels.com/video-files/8060389/8060389-hd_2048_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/close-up-footage-of-a-cellphone-ringing-8060389/",
+  "credit": "Ron Lach / Pexels",
+  "focus": 0.5
+ },
+ "mother_cook": {
+  "url": "https://videos.pexels.com/video-files/7351818/7351818-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/woman-preparing-food-in-the-kitchen-7351818/",
+  "credit": "Vivaan Rupani / Pexels",
+  "focus": 0.5
+ },
+ "family_eat": {
+  "url": "https://videos.pexels.com/video-files/8811044/8811044-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/people-eating-on-the-table-8811044/",
+  "credit": "Yan Krukau / Pexels",
+  "focus": 0.5
+ },
+ "pot_steam": {
+  "url": "https://videos.pexels.com/video-files/8094273/8094273-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/video-of-a-steaming-pot-8094273/",
+  "credit": "Mikhail Nilov / Pexels",
+  "focus": 0.5
+ },
+ "pot_lid": {
+  "url": "https://videos.pexels.com/video-files/5243514/5243514-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/view-of-a-cookware-5243514/",
+  "credit": "Bilal Moazzam / Pexels",
+  "focus": 0.5
+ },
+ "dal_heap": {
+  "url": "https://videos.pexels.com/video-files/12483136/12483136-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/sipping-food-from-bowl-to-heap-12483136/",
+  "credit": "Banti Kumar / Pexels",
+  "focus": 0.5
+ },
+ "mum_cook_v": {
+  "url": "https://videos.pexels.com/video-files/9347896/9347896-hd_1080_1920_24fps.mp4",
+  "page": "https://www.pexels.com/video/a-woman-cooking-in-the-kitchen-9347896/",
+  "credit": "Anna Pou / Pexels",
+  "focus": 0.5
+ },
+ "dishes_v": {
+  "url": "https://videos.pexels.com/video-files/6195943/6195943-hd_1080_1920_25fps.mp4",
+  "page": "https://www.pexels.com/video/woman-washing-dishes-6195943/",
+  "credit": "Tima Miroshnichenko / Pexels",
+  "focus": 0.5
+ },
+ "news_seller": {
+  "url": "https://videos.pexels.com/video-files/19494259/19494259-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-man-sitting-on-the-ground-with-newspapers-19494259/",
+  "credit": "manas patra / Pexels",
+  "focus": 0.5
+ },
+ "roll_dough": {
+  "url": "https://videos.pexels.com/video-files/3696030/3696030-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/a-person-tries-to-make-a-circle-dough-3696030/",
+  "credit": "Kelly / Pexels",
+  "focus": 0.5
+ },
+ "delhi_st": {
+  "url": "https://videos.pexels.com/video-files/35040252/14843192_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/bustling-delhi-street-traffic-scene-in-daylight-35040252/",
+  "credit": "md Jahangir alam / Pexels",
+  "focus": 0.5
+ },
+ "elder1": {
+  "url": "https://videos.pexels.com/video-files/34240793/14511105_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/emotional-portrait-of-an-elderly-woman-in-reflection-34240793/",
+  "credit": "RAJU THAPA / Pexels",
+  "focus": 0.5
+ },
+ "elder2": {
+  "url": "https://videos.pexels.com/video-files/34241000/14511117_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/somber-portrait-of-an-elderly-woman-34241000/",
+  "credit": "RAJU THAPA / Pexels",
+  "focus": 0.5
+ },
+ "woman_trad": {
+  "url": "https://videos.pexels.com/video-files/7684808/7684808-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/a-woman-wearing-a-beautiful-traditional-clothing-7684808/",
+  "credit": "RDNE Stock project / Pexels",
+  "focus": 0.5
+ },
+ "india_homes_night": {
+  "url": "https://videos.pexels.com/video-files/4073863/4073863-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/low-angle-shot-of-an-apartment-building-in-a-time-lapse-video-4073863/",
+  "credit": "Sharon Georgy Prasad / Pexels",
+  "focus": 0.5
+ },
+ "city_crowd": {
+  "url": "https://videos.pexels.com/video-files/30350783/13009508_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/busy-street-in-mumbai-with-traffic-and-buildings-30350783/",
+  "credit": "aksinfo7 universe / Pexels",
+  "focus": 0.5
+ },
+ "family_table_v": {
+  "url": "https://videos.pexels.com/video-files/9346274/9346274-hd_1080_1920_24fps.mp4",
+  "page": "https://www.pexels.com/video/a-family-sitting-at-the-table-9346274/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "rural_view": {
+  "url": "https://videos.pexels.com/video-files/3695950/3695950-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/view-of-a-rural-area-3695950/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "india_rain_street": {
+  "url": "https://videos.pexels.com/video-files/9481662/9481662-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/rain-in-the-streets-of-india-9481662/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "pots_pump": {
+  "url": "https://videos.pexels.com/video-files/15405847/15405847-hd_1920_1080_50fps.mp4",
+  "page": "https://www.pexels.com/video/pakistani-women-filling-water-pots-with-a-hand-pump-15405847/",
+  "credit": "Hamza Awan / Pexels",
+  "focus": 0.5
+ },
+ "pots_walk": {
+  "url": "https://videos.pexels.com/video-files/15405848/15405848-hd_1920_1080_50fps.mp4",
+  "page": "https://www.pexels.com/video/a-group-of-women-carrying-water-pots-on-their-heads-15405848/",
+  "credit": "Hamza Awan / Pexels",
+  "focus": 0.5
+ },
+ "well_air": {
+  "url": "https://videos.pexels.com/video-files/31638881/13479206_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/aerial-view-of-rural-livestock-water-well-31638881/",
+  "credit": "Kashif Shah / Pexels",
+  "focus": 0.5
+ },
+ "grocery": {
+  "url": "https://videos.pexels.com/video-files/39688924/16922654_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/busy-indian-grocery-store-interior-view-39688924/",
+  "credit": "Faisal Ibne Kalam / Pexels",
+  "focus": 0.5
+ },
+ "gran": {
+  "url": "https://videos.pexels.com/video-files/29734532/12782496_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/elderly-woman-engaging-in-animated-conversation-indoors-29734532/",
+  "credit": "dp singh Bhullar / Pexels",
+  "focus": 0.5
+ },
+ "pan_fill": {
+  "url": "https://videos.pexels.com/video-files/10432195/10432195-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/a-person-filling-a-saucepan-with-tap-water-10432195/",
+  "credit": "RDNE Stock project / Pexels",
+  "focus": 0.5
+ },
+ "tap_open": {
+  "url": "https://videos.pexels.com/video-files/5588610/5588610-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/opening-a-faucet-5588610/",
+  "credit": "Manuel Vasquez / Pexels",
+  "focus": 0.5
+ },
+ "doorbell": {
+  "url": "https://videos.pexels.com/video-files/7702049/7702049-hd_2048_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/person-ringing-the-doorbell-7702049/",
+  "credit": "MART PRODUCTION / Pexels",
+  "focus": 0.5
+ },
+ "family_bags": {
+  "url": "https://videos.pexels.com/video-files/36483568/15470296_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/bustling-delhi-train-station-with-passengers-36483568/",
+  "credit": "Samar L. / Pexels",
+  "focus": 0.5
+ },
+ "rain_umbrella": {
+  "url": "https://videos.pexels.com/video-files/28762470/12470550_1920_1080_50fps.mp4",
+  "page": "https://www.pexels.com/video/rainy-day-scene-with-two-people-under-umbrella-28762470/",
+  "credit": "Ankit Rainloure / Pexels",
+  "focus": 0.5
+ },
+ "rain_market": {
+  "url": "https://videos.pexels.com/video-files/39375415/16762954_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/rainy-day-in-bustling-indian-street-market-39375415/",
+  "credit": "utpal bhatt / Pexels",
+  "focus": 0.5
+ },
+ "rain_water": {
+  "url": "https://videos.pexels.com/video-files/26653307/11984489_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/rain-water-26653307/",
+  "credit": "SUMON AHMED / Pexels",
+  "focus": 0.5
+ },
+ "phone_hand": {
+  "url": "https://videos.pexels.com/video-files/8165702/8165702-uhd_2732_1440_25fps.mp4",
+  "page": "https://www.pexels.com/video/close-up-video-of-a-person-using-cellphone-8165702/",
+  "credit": "MART PRODUCTION / Pexels",
+  "focus": 0.5
+ }
+}
