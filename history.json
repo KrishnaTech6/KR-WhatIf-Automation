@@ -1,114 +1,119 @@
 {
- "_help": "Every topic already made or started. Claude never repeats one. Newest last.",
- "videos": [
-  {
-   "title": "What If Sirf Ek Sheher Mein Peene Ka Paani Ho?",
-   "status": "made before autopilot"
-  },
-  {
-   "title": "What If the Moon Disappeared Tomorrow?",
-   "status": "made before autopilot"
-  },
-  {
-   "title": "What If Every Human Suddenly Became 1 mm Tall?",
-   "status": "made before autopilot"
-  },
-  {
-   "title": "What If the Electric Motor Was Never Invented?",
-   "status": "made before autopilot"
-  },
-  {
-   "title": "What If Delhi's Smog Never Lifted?",
-   "status": "made before autopilot"
-  },
-  {
-   "title": "What If the Himalayas Disappeared Overnight?",
-   "status": "made before autopilot"
-  },
-  {
-   "title": "What If the Sun Vanished for 8 Minutes?",
-   "status": "published",
-   "date": "2026-11-11",
-   "slug": "sun-vanished-8-minutes",
-   "youtube": "https://youtu.be/0mCtbAI__9k",
-   "note": "Short + Reel posted manually earlier"
-  },
-  {
-   "title": "What If You Woke Up 300 Million Years Ago?",
-   "status": "published",
-   "slug": "woke-up-300-million-years-ago",
-   "date": "2026-11-12",
-   "youtube": "https://youtu.be/bJlNFWDoPek",
-   "shorts": [
-    "https://youtube.com/shorts/bHC5JXn4_Dg",
-    "https://youtube.com/shorts/ek5GqPS1-SQ"
-   ],
-   "note": "YouTube 20:00/20:30/21:00 IST 12 Nov; Instagram Reel + Short posted 21:06 IST; main video comment not posted (403 while private) - post by hand",
-   "instagram": [
-    "https://www.instagram.com/reel/DfpZNMWqcUt/",
-    "https://www.instagram.com/reel/DfpZWJWSNNO/"
-   ]
-  },
-  {
-   "title": "What If UPI Stopped Working for One Week?",
-   "status": "published",
-   "slug": "upi-stopped-one-week",
-   "date": "2026-11-14",
-   "youtube": "https://youtu.be/TmdZ7zeFApI",
-   "shorts": [
-    "https://youtube.com/shorts/P8twkS6UrQA",
-    "https://youtube.com/shorts/TsuFIdqzL2A"
-   ],
-   "instagram": [],
-   "note": "YouTube scheduled: main Sat 14 Nov 6 PM IST, Short Sun 15 Nov 9 AM, Reel Sun 15 Nov 8 PM. Instagram Short/Reel via scheduled tasks at the same D2 times. Main comment failed (403 while private) - post by hand."
-  },
-  {
-   "title": "What If You Didn't Use Your Phone for 30 Days?",
-   "status": "published",
-   "slug": "phone-free-30-days",
-   "date": "2026-11-17",
-   "youtube": "https://youtu.be/jxfziPoeLOE",
-   "shorts": [
-    "https://youtube.com/shorts/tMOsJTgbpRE",
-    "https://youtube.com/shorts/Ph30AWvB6Ds"
-   ],
-   "instagram": [],
-   "note": "YouTube scheduled: main Tue 17 Nov 6:10 PM IST, Short Wed 18 Nov 9:09 AM, Reel Wed 18 Nov 8:12 PM (times set by Krishna in Studio). Instagram Short/Reel via scheduled tasks at the same times. Main comment failed (403 while private)."
-  },
-  {
-   "title": "What If India's Population Started Shrinking?",
-   "status": "published",
-   "slug": "india-population-shrinking",
-   "date": "2026-11-15",
-   "youtube": "https://youtu.be/8Et89Xt8enA",
-   "shorts": [
-    "https://youtube.com/shorts/6qtLlbcDHmw",
-    "https://youtube.com/shorts/ln8WLM94qRs"
-   ],
-   "note": "Scheduled: YouTube main 15 Nov 18:07 IST, Short 16 Nov 09:04, Reel 16 Nov 20:06; Instagram tasks trig_01ABQXmdaLaxrk3z9WCukCAy (short) + trig_01KYyWT44dnJmbomM3HhW6CX (reel); main comment retried by the Short task"
-  },
-  {
-   "slug": "every-indian-1-crore",
-   "title": "What If Every Indian Got ₹1 Crore Tomorrow?",
-   "status": "published",
-   "date": "2026-11-26",
-   "youtube": "https://youtu.be/vo3Z2btALRM",
-   "shorts": [
-    "https://youtube.com/shorts/HBKKA0ZKTqU",
-    "https://youtube.com/shorts/HSII6wvHUGY"
-   ],
-   "note": "Voice: Krishna's own recording. Scheduled (times set by Krishna): YouTube main 26 Nov 14:05 IST, Short 16:30, Reel 19:30; Instagram tasks trig_01MeWXskwiQWBFnwGZkqtRsa (short 16:30), trig_013NeqjQ63qez5ht3Vvx1UEt (reel 19:30). Run files on branch claude/every-indian-1-crore. Instagram Short posted 26 Nov 16:32 IST. Instagram Reel posted 26 Nov 19:31 IST.",
-   "instagram": [
-    "https://www.instagram.com/reel/DgM83JrKYSQ/",
-    "https://www.instagram.com/reel/DgNRbHXTXkI/"
-   ]
-  },
-  {
-   "slug": "india-groundwater-ran-out",
-   "title": "What If India Ran Out of Groundwater?",
-   "status": "in progress",
-   "date": "2026-12-25",
-   "note": "Krishna's pick #1 of 25 Dec 2026. Run files on branch claude/india-groundwater-ran-out."
-  }
- ]
+  "_help": "Every topic already made or started. Claude never repeats one. Newest last.",
+  "videos": [
+    {
+      "title": "What If Sirf Ek Sheher Mein Peene Ka Paani Ho?",
+      "status": "made before autopilot"
+    },
+    {
+      "title": "What If the Moon Disappeared Tomorrow?",
+      "status": "made before autopilot"
+    },
+    {
+      "title": "What If Every Human Suddenly Became 1 mm Tall?",
+      "status": "made before autopilot"
+    },
+    {
+      "title": "What If the Electric Motor Was Never Invented?",
+      "status": "made before autopilot"
+    },
+    {
+      "title": "What If Delhi's Smog Never Lifted?",
+      "status": "made before autopilot"
+    },
+    {
+      "title": "What If the Himalayas Disappeared Overnight?",
+      "status": "made before autopilot"
+    },
+    {
+      "title": "What If the Sun Vanished for 8 Minutes?",
+      "status": "published",
+      "date": "2026-11-11",
+      "slug": "sun-vanished-8-minutes",
+      "youtube": "https://youtu.be/0mCtbAI__9k",
+      "note": "Short + Reel posted manually earlier"
+    },
+    {
+      "title": "What If You Woke Up 300 Million Years Ago?",
+      "status": "published",
+      "slug": "woke-up-300-million-years-ago",
+      "date": "2026-11-12",
+      "youtube": "https://youtu.be/bJlNFWDoPek",
+      "shorts": [
+        "https://youtube.com/shorts/bHC5JXn4_Dg",
+        "https://youtube.com/shorts/ek5GqPS1-SQ"
+      ],
+      "note": "YouTube 20:00/20:30/21:00 IST 12 Nov; Instagram Reel + Short posted 21:06 IST; main video comment not posted (403 while private) - post by hand",
+      "instagram": [
+        "https://www.instagram.com/reel/DfpZNMWqcUt/",
+        "https://www.instagram.com/reel/DfpZWJWSNNO/"
+      ]
+    },
+    {
+      "title": "What If UPI Stopped Working for One Week?",
+      "status": "published",
+      "slug": "upi-stopped-one-week",
+      "date": "2026-11-14",
+      "youtube": "https://youtu.be/TmdZ7zeFApI",
+      "shorts": [
+        "https://youtube.com/shorts/P8twkS6UrQA",
+        "https://youtube.com/shorts/TsuFIdqzL2A"
+      ],
+      "instagram": [],
+      "note": "YouTube scheduled: main Sat 14 Nov 6 PM IST, Short Sun 15 Nov 9 AM, Reel Sun 15 Nov 8 PM. Instagram Short/Reel via scheduled tasks at the same D2 times. Main comment failed (403 while private) - post by hand."
+    },
+    {
+      "title": "What If You Didn't Use Your Phone for 30 Days?",
+      "status": "published",
+      "slug": "phone-free-30-days",
+      "date": "2026-11-17",
+      "youtube": "https://youtu.be/jxfziPoeLOE",
+      "shorts": [
+        "https://youtube.com/shorts/tMOsJTgbpRE",
+        "https://youtube.com/shorts/Ph30AWvB6Ds"
+      ],
+      "instagram": [],
+      "note": "YouTube scheduled: main Tue 17 Nov 6:10 PM IST, Short Wed 18 Nov 9:09 AM, Reel Wed 18 Nov 8:12 PM (times set by Krishna in Studio). Instagram Short/Reel via scheduled tasks at the same times. Main comment failed (403 while private)."
+    },
+    {
+      "title": "What If India's Population Started Shrinking?",
+      "status": "published",
+      "slug": "india-population-shrinking",
+      "date": "2026-11-15",
+      "youtube": "https://youtu.be/8Et89Xt8enA",
+      "shorts": [
+        "https://youtube.com/shorts/6qtLlbcDHmw",
+        "https://youtube.com/shorts/ln8WLM94qRs"
+      ],
+      "note": "Scheduled: YouTube main 15 Nov 18:07 IST, Short 16 Nov 09:04, Reel 16 Nov 20:06; Instagram tasks trig_01ABQXmdaLaxrk3z9WCukCAy (short) + trig_01KYyWT44dnJmbomM3HhW6CX (reel); main comment retried by the Short task"
+    },
+    {
+      "slug": "every-indian-1-crore",
+      "title": "What If Every Indian Got ₹1 Crore Tomorrow?",
+      "status": "published",
+      "date": "2026-11-26",
+      "youtube": "https://youtu.be/vo3Z2btALRM",
+      "shorts": [
+        "https://youtube.com/shorts/HBKKA0ZKTqU",
+        "https://youtube.com/shorts/HSII6wvHUGY"
+      ],
+      "note": "Voice: Krishna's own recording. Scheduled (times set by Krishna): YouTube main 26 Nov 14:05 IST, Short 16:30, Reel 19:30; Instagram tasks trig_01MeWXskwiQWBFnwGZkqtRsa (short 16:30), trig_013NeqjQ63qez5ht3Vvx1UEt (reel 19:30). Run files on branch claude/every-indian-1-crore. Instagram Short posted 26 Nov 16:32 IST. Instagram Reel posted 26 Nov 19:31 IST.",
+      "instagram": [
+        "https://www.instagram.com/reel/DgM83JrKYSQ/",
+        "https://www.instagram.com/reel/DgNRbHXTXkI/"
+      ]
+    },
+    {
+      "slug": "india-groundwater-ran-out",
+      "title": "What If India Ran Out of Groundwater?",
+      "status": "published",
+      "date": "2026-12-26",
+      "note": "Krishna's pick #1 of 25 Dec 2026. Scheduled via vidIQ: main Sat 26 Dec 08:07 PM; short_yt Sun 27 Dec 11:55 PM; short_ig Sun 27 Dec 10:55 PM; reel_yt Mon 28 Dec 03:22 PM; reel_ig Mon 28 Dec 07:50 AM. Files on branch release-files/india-groundwater-ran-out.",
+      "youtube": "https://youtu.be/J6OPFXXBsNI",
+      "shorts": [
+        "https://youtube.com/shorts/IwWvBzDZLd4",
+        "https://youtube.com/shorts/y7hhg5uHskI"
+      ]
+    }
+  ]
 }
