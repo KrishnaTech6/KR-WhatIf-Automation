@@ -559,6 +559,12 @@ def patch(job, ref, path):
     new = load(path)
     fl = noise_floor(new)
     a, b = speech_bounds(new, 0, len(new) / SR, fl)
+    # speech_bounds stops at the first long pause; a redo with a pause inside it ("Today... no answer.") lost its end
+    n = SR // 100
+    lv = np.array([np.sqrt(np.mean(new[i:i + n] ** 2) + 1e-12) for i in range(0, len(new) - n, n)])
+    loud = np.where(lv > lv.max() * 0.05)[0]
+    if len(loud):
+        a, b = min(a, loud[0] / 100), max(b, (loud[-1] + 1) / 100)
     new = _fade(new[int(max(0, a - 0.04) * SR):int((b + 0.08) * SR)])
     cut_a = _quiet_cut(x, max(0, r["a"] - 0.25), r["a"] + 0.02)
     cut_b = _quiet_cut(x, r["b"] - 0.02, min(len(x) / SR, r["next"]))

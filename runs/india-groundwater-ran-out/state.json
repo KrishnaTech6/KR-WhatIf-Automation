@@ -1,8 +1,8 @@
 {
-  "stage": "waiting_script",
+  "stage": "voice",
   "title": "What If India Ran Out of Groundwater?",
   "fails": 0,
   "style": "cinematic (documentary rules)",
   "captions": "standard",
-  "notes": "Krishna picked #1 of the 25 Dec 2026 set. India, English, no memes. Draft 1 rejected 25 Dec (jargon, meaningless, not relatable); main, Short and Reel rewritten as one family's story counted in buckets, ~4:52. 0 fact fails. Waiting for checkpoint 1 on draft 2. Before the voice/shots stages, bring over the unmerged engine fixes (tools/krwi asr.py, awaaz.py, style.py) from claude/every-mother-on-strike."
+  "notes": "Krishna picked #1 of the 25 Dec 2026 set. India, English, no memes. Draft 1 rejected 25 Dec (jargon, meaningless, not relatable); main, Short and Reel rewritten as one family's story counted in buckets, ~4:52. 0 fact fails. Waiting for checkpoint 1 on draft 2. Before the voice/shots stages, bring over the unmerged engine fixes (tools/krwi asr.py, awaaz.py, style.py) from claude/every-mother-on-strike. Checkpoint 1 OK 25 Dec (package 1, draft 2)."
 }
