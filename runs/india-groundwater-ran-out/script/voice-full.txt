@@ -4,57 +4,52 @@ ENGINE: aiawaaz
 KEY_BEATS: hook, twist
 HARD_CUT_BEFORE: twist
 
-[Hook - the tanker | tense]
-The water tanker's here. And it's empty.
-India ran out of groundwater this morning, and that's where tankers fill up. Within a year, it's going to crack your building. Today, you just want a bath.
+[Hook - the shout | tense]
+Fill every bucket! The water's going!
+You know that shout. Your mother's filling everything, even the pressure cooker. Then the tap coughs, and stops.
+It won't be back by evening this time. India just ran out of groundwater.
 
-[The building - the group | playful]
-Your building's WhatsApp group has two hundred messages already. One uncle's sure it's the motor. (pause 0.6 reveal)
-You run down to buy drinking water. There are three cans left, and eleven people looking at them. So who still has water?
-Your cousin in Mumbai does. He sends you a photo of a full bucket. Mumbai's water comes from lakes, so he's fine, and he wants you to know it.
-{wonder} Everyone else has been pumping for years. People have pulled up so much groundwater that it moved the Earth's axis. About eighty centimetres, in under twenty years. (pause 0.8 reveal)
-And one of the two places that did the most was northwest India. So where did all that water go? Your bathroom, right?
+[Day one - the buckets | playful]
+So you count what you've got. Eight buckets. How long can that last?
+Well, a family of four in a city needs about twenty-seven buckets. Every day. (pause 0.8 reveal)
+So your mother makes rules. No baths. No washing a plate for one biscuit. And every flush is a third of a bucket, so now the whole family knows when you go. (pause 0.8 reveal)
+{tense} By night there are three buckets left. So you do the smart thing, and you call a water tanker.
+The tanker man just laughs. Where do you think I fill it from? (beat) A borewell. Same as you.
+So if the tanker's empty too, who still has water?
 
-[Day one - the train | neutral]
-Day one. In your grandmother's village, nobody's fine. About eighty-five percent of rural India's water comes from under the ground. She works the handpump up and down, and it just squeaks.
-{tense} So the government sends a train. In twenty nineteen, Chennai's reservoirs ran dry, and trains brought in water, twenty-five lakh litres at a time.
-Sounds like plenty. (beat) To live on trains alone, Chennai would've needed three hundred and thirty of them. Every single day. (pause 0.8 reveal)
+[Day three - the train | tense]
+Day three. Somebody in the building says a train's coming. A whole train, full of water.
+It sounds made up, but it's happened. In twenty nineteen, Chennai's lakes dried up, and trains really did bring in water.
+So now the whole city's at the station with buckets, and you're somewhere near the back.
+And here's the bad news. To give a city like Chennai all the water it needs, you'd want three hundred and thirty of those trains. Every single day. (pause 0.8 reveal)
 
-[Week one - the buckets | playful]
-Week one. You're having a bath with one mug of water, and honestly, you're quite proud of it.
-Now picture everything India pumps out of the ground as a hundred buckets. Every home in the country, all the bathing and cooking and washing, uses eleven. Factories take two.
-The other eighty-seven go to farms. (pause 0.8 reveal)
-So you could give up baths for the rest of your life, and please don't, and it'd barely make a dent.
-If you thought it was the bathroom too, leave a like. (pause 1.0 music)
-And tell me, what comes to your house? Borewell, tanker, river? If you don't know, ask at home.
+[Week two - the cousin | playful]
+Week two. You remember you've got a cousin in Mumbai.
+Mumbai drinks from lakes, so his tap still works. You've never loved him this much.
+You turn up with your whole family and one very big bag of laundry. You ring the bell, and your grandmother opens the door. (pause 0.8 reveal)
+She's been here since day one. In her village, the handpump just stopped, and there was no tanker to call. Most of the water India's villages use comes from under the ground, just like hers.
+So now it's your family, his family and your grandmother. One flat. One bathroom.
 
-[Month four - the wheat | tense]
-Month four. It's winter, and a farmer in Punjab is standing in a field that should be green by now.
-Wheat grows after the rains have gone, so a lot of it drinks from a borewell.
-Researchers once worked out what happens if only the worst-hit areas lose their wells. In the worst case, up to a fifth of India's winter crop area is gone.
-You've lost every well. (pause 0.8 weight)
-And Punjab and Haryana sell the government more than half the wheat it buys. A lot of that ends up in ration shops, and then in somebody's roti.
-So that's where the water went. You've been eating it. (pause 1.0 music)
+[Month three - the roti | tense]
+Month three. Your mother isn't counting buckets any more. She's counting rotis.
+All this time, you've been blaming the flush.
+But take a hundred buckets of water out of the ground in India. Every home in the country, all of us together, uses eleven. Factories take two.
+The other eighty-seven go to the fields. (pause 1.0 weight)
+That was your wheat. That was your rice. And now the field's dry too, and there's a line outside the shop for one bag of flour.
+{playful} So if anyone's ever shouted at you for taking a long bath, leave a like. It wasn't you. (pause 1.0 music)
+And tell me, what comes to your house? Borewell, tanker, or river?
 
-[Year one - the crack | deadpan]
-Year one. There's a crack in your building's wall, and the uncle says it's only the paint.
-It isn't the paint. Water under a city helps hold the ground up. Pump too much of it out, and the ground can sink.
-{tense} This one's already started. In Delhi, Mumbai and Chennai, a study estimated that about two thousand four hundred buildings are at high risk of damage.
-And some of that ground stays squashed for good. Even if the rain comes back, there's less room to keep it. (pause 1.0 transition)
-
-[The twist - the account | deep]
-A few years ago, a government report said twenty-one Indian cities would run out of groundwater by twenty twenty.
-Twenty twenty came, and it didn't happen. (beat) So was it all nonsense?
-It was half the story. Think of a bank account. The rain is the salary. They'd checked the salary and the spending, and left out the savings deep down.
-And out of every hundred rupees India can safely spend in a year, it spends about sixty. So on paper, the country looks okay. (pause 1.2 weight)
-Punjab spends a hundred and fifty-six. (pause 1.5 weight)
-So that empty tanker won't come to all of India on one morning. It's one borewell, and then the next one. About ten years ago, farmers up there found water at around thirty feet. Now they drill anywhere from eighty to two hundred.
-A farmer in Haryana said it himself. Every year, the borewell has to go deeper. (pause 1.2 weight)
+[The twist - the farmer | deep]
+Okay, real life. India won't run dry in one morning, because the rain fills the ground up again every year. Say it's safe to take a hundred buckets. India takes about sixty.
+So we're fine. (pause 1.0 weight) Then you get to Punjab, where so much of your wheat comes from. Where it's safe to take a hundred, they take a hundred and fifty-six. (pause 1.5 weight)
+Ten years ago, farmers there found water about thirty feet down. Now they have to drill eighty feet, sometimes two hundred.
+And every year, it's a bit deeper. Until one morning, a farmer switches on his motor, and it coughs, and stops. (pause 1.0 weight)
+And nobody told him to fill the buckets. (pause 1.2 music)
 
 [The rain - the roof | warm]
-An account can fill up again, though. In Alwar, in Rajasthan, there was a river that only ran in the monsoon. So the villages built small dams and ponds, more than two hundred of them, to make the rain stay and soak in.
-And one year, the monsoon ended. (beat) And the river didn't. (pause 1.2 music)
-Back at your building, it starts to rain. Everybody runs down with a bucket, even the uncle.
-And off your own roof, all of it goes straight down the drain. (beat) That was your salary. (pause 1.0 music)
-So does anything catch the rain on your roof? Just tell me, catch or drain. And subscribe, so you're here for the next one.
+Now back to our story. You're home again, and one evening, you hear that shout. Fill every bucket!
+It's raining. The whole building's up on the terrace, laughing, holding out anything that'll catch water. Your grandmother's got the pressure cooker.
+And your mother's looking at the pipe on the roof. All that rain's going down it, straight into the drain. It's done that every year of your life. (pause 1.0 music)
+In Rajasthan, some villages dug ponds to keep their rain. And wells that had been dry for years started filling up again.
+So what does your building do with its rain? Keep it, or drain it? Tell me. And subscribe, if you want to hear the next one.
 Next time: what if your salary stopped tomorrow?... But that story... is for the next What If.

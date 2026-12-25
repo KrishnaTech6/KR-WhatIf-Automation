@@ -4,16 +4,16 @@ ENGINE: aiawaaz
 KEY_BEATS: hook
 HARD_CUT_BEFORE:
 
-[Hook - the river | dramatic]
-This river was already dead. Seventy villages fixed it, mostly with mud. (pause 0.6 reveal)
+[Hook - the rain | playful]
+It rained all night. And this morning, you paid for a water tanker. (pause 0.6 reveal)
 
-[The village - the pond | warm]
-This was Alwar, in Rajasthan. The river there only ran in the monsoon. The rest of the year, it was just sand.
-The rain did come. It just ran off and left.
-So one village dug out a pond, to make the rain sit still for a while. It soaked in, and the wells nearby started to rise.
-Then the next village built one. And the next. Seventy villages. (pause 1.0 music)
-And about nine years later, the monsoon ended, like it always does. (beat) And the river didn't.
+[The roof - the pond | warm]
+All that rain fell on your own roof. It was free. And it went down the pipe, into the drain, and it was gone before you woke up.
+Some villages in Rajasthan had the same problem. It rained, the water ran off, and later their wells were dry.
+So they dug a pond. That's it. Just a place for the rain to sit and sink into the ground.
+And the dry wells started filling up again. (pause 1.0 music)
+Then seventy villages did it. And their river, the one that used to dry up after every monsoon, kept flowing.
 
-[The end - the roof | soft]
-Now think about your own roof. Next time it rains, where does all that water go? (pause 0.8 weight)
-And if every well in India went dry one morning? Full story on YouTube: K R's What If Explained.
+[The end - your building | soft]
+So what about your building? Does it keep the rain, or drain it? (pause 0.8 weight)
+Full story on YouTube: K R's What If Explained.

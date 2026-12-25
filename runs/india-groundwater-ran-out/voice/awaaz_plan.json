@@ -8,25 +8,25 @@
    "chunks": [
     {
      "idx": 1,
-     "title": "india-groundwater-ran-out main 01 Hook - the tanker",
-     "chars": 196,
-     "text": "The water tanker's here. And it's empty. India ran out of groundwater this morning, and that's where tankers fill up. Within a year, it's going to crack your building. Today, you just want a bath.",
+     "title": "india-groundwater-ran-out main 01 Hook - the shout",
+     "chars": 224,
+     "text": "Fill every bucket! The water's going! You know that shout. Your mother's filling everything, even the pressure cooker. Then the tap coughs, and stops. It won't be back by evening this time. India just ran out of groundwater.",
      "sents": [
       0,
       1,
       2,
       3,
-      4
+      4,
+      5,
+      6
      ]
     },
     {
      "idx": 2,
-     "title": "india-groundwater-ran-out main 02 The building - the group",
-     "chars": 648,
-     "text": "Your building's WhatsApp group has two hundred messages already. One uncle's sure it's the motor. <break time=\"0.6s\"/> You run down to buy drinking water. There are three cans left, and eleven people looking at them. So who still has water? Your cousin in Mumbai does. He sends you a photo of a full bucket. Mumbai's water comes from lakes, so he's fine, and he wants you to know it. Everyone else has been pumping for years. People have pulled up so much groundwater that it moved the Earth's axis. About eighty centimetres, in under twenty years. <break time=\"0.8s\"/> And one of the two places that did the most was northwest India. So where did all that water go? Your bathroom, right?",
+     "title": "india-groundwater-ran-out main 02 Day one - the buckets",
+     "chars": 540,
+     "text": "So you count what you've got. Eight buckets. How long can that last? Well, a family of four in a city needs about twenty-seven buckets. Every day. <break time=\"0.8s\"/> So your mother makes rules. No baths. No washing a plate for one biscuit. And every flush is a third of a bucket, so now the whole family knows when you go. <break time=\"0.8s\"/> By night there are three buckets left. So you do the smart thing, and you call a water tanker. The tanker man just laughs. Where do you think I fill it from? <break time=\"1.0s\"/> A borewell. Same as you. So if the tanker's empty too, who still has water?",
      "sents": [
-      5,
-      6,
       7,
       8,
       9,
@@ -38,69 +38,61 @@
       15,
       16,
       17,
-      18
+      18,
+      19,
+      20,
+      21,
+      22
      ]
     },
     {
      "idx": 3,
-     "title": "india-groundwater-ran-out main 03 Day one - the train",
-     "chars": 458,
-     "text": "Day one. In your grandmother's village, nobody's fine. About eighty-five percent of rural India's water comes from under the ground. She works the handpump up and down, and it just squeaks. So the government sends a train. In twenty nineteen, Chennai's reservoirs ran dry, and trains brought in water, twenty-five lakh litres at a time. Sounds like plenty. <break time=\"1.0s\"/> To live on trains alone, Chennai would've needed three hundred and thirty of them. Every single day. <break time=\"0.8s\"/>",
+     "title": "india-groundwater-ran-out main 03 Day three - the train",
+     "chars": 447,
+     "text": "Day three. Somebody in the building says a train's coming. A whole train, full of water. It sounds made up, but it's happened. In twenty nineteen, Chennai's lakes dried up, and trains really did bring in water. So now the whole city's at the station with buckets, and you're somewhere near the back. And here's the bad news. To give a city like Chennai all the water it needs, you'd want three hundred and thirty of those trains. Every single day. <break time=\"0.8s\"/>",
      "sents": [
-      19,
-      20,
-      21,
-      22,
       23,
       24,
       25,
       26,
-      27
+      27,
+      28,
+      29,
+      30,
+      31
      ]
     },
     {
      "idx": 4,
-     "title": "india-groundwater-ran-out main 04 Week one - the buckets",
-     "chars": 558,
-     "text": "Week one. You're having a bath with one mug of water, and honestly, you're quite proud of it. Now picture everything India pumps out of the ground as a hundred buckets. Every home in the country, all the bathing and cooking and washing, uses eleven. Factories take two. The other eighty-seven go to farms. <break time=\"0.8s\"/> So you could give up baths for the rest of your life, and please don't, and it'd barely make a dent. If you thought it was the bathroom too, leave a like. <break time=\"1.0s\"/> And tell me, what comes to your house? Borewell, tanker, river? If you don't know, ask at home.",
+     "title": "india-groundwater-ran-out main 04 Week two - the cousin",
+     "chars": 535,
+     "text": "Week two. You remember you've got a cousin in Mumbai. Mumbai drinks from lakes, so his tap still works. You've never loved him this much. You turn up with your whole family and one very big bag of laundry. You ring the bell, and your grandmother opens the door. <break time=\"0.8s\"/> She's been here since day one. In her village, the handpump just stopped, and there was no tanker to call. Most of the water India's villages use comes from under the ground, just like hers. So now it's your family, his family and your grandmother. One flat. One bathroom.",
      "sents": [
-      28,
-      29,
-      30,
-      31,
       32,
       33,
       34,
       35,
       36,
       37,
-      38
-     ]
-    },
-    {
-     "idx": 5,
-     "title": "india-groundwater-ran-out main 05 Month four - the wheat",
-     "chars": 559,
-     "text": "Month four. It's winter, and a farmer in Punjab is standing in a field that should be green by now. Wheat grows after the rains have gone, so a lot of it drinks from a borewell. Researchers once worked out what happens if only the worst-hit areas lose their wells. In the worst case, up to a fifth of India's winter crop area is gone. You've lost every well. <break time=\"0.8s\"/> And Punjab and Haryana sell the government more than half the wheat it buys. A lot of that ends up in ration shops, and then in somebody's roti. So that's where the water went. You've been eating it. <break time=\"1.0s\"/>",
-     "sents": [
+      38,
       39,
       40,
       41,
       42,
-      43,
+      43
+     ]
+    },
+    {
+     "idx": 5,
+     "title": "india-groundwater-ran-out main 05 Month three - the roti",
+     "chars": 595,
+     "text": "Month three. Your mother isn't counting buckets any more. She's counting rotis. All this time, you've been blaming the flush. But take a hundred buckets of water out of the ground in India. Every home in the country, all of us together, uses eleven. Factories take two. The other eighty-seven go to the fields. <break time=\"1.0s\"/> That was your wheat. That was your rice. And now the field's dry too, and there's a line outside the shop for one bag of flour. So if anyone's ever shouted at you for taking a long bath, leave a like. It wasn't you. <break time=\"1.0s\"/> And tell me, what comes to your house? Borewell, tanker, or river?",
+     "sents": [
       44,
       45,
       46,
       47,
-      48
-     ]
-    },
-    {
-     "idx": 6,
-     "title": "india-groundwater-ran-out main 06 Year one - the crack",
-     "chars": 464,
-     "text": "Year one. There's a crack in your building's wall, and the uncle says it's only the paint. It isn't the paint. Water under a city helps hold the ground up. Pump too much of it out, and the ground can sink. This one's already started. In Delhi, Mumbai and Chennai, a study estimated that about two thousand four hundred buildings are at high risk of damage. And some of that ground stays squashed for good. Even if the rain comes back, there's less room to keep it. <break time=\"1.0s\"/>",
-     "sents": [
+      48,
       49,
       50,
       51,
@@ -109,16 +101,16 @@
       54,
       55,
       56,
-      57
+      57,
+      58
      ]
     },
     {
-     "idx": 7,
-     "title": "india-groundwater-ran-out main 07 The twist - the account",
-     "chars": 810,
-     "text": "A few years ago, a government report said twenty-one Indian cities would run out of groundwater by twenty twenty. Twenty twenty came, and it didn't happen. <break time=\"1.0s\"/> So was it all nonsense? It was half the story. Think of a bank account. The rain is the salary. They'd checked the salary and the spending, and left out the savings deep down. And out of every hundred rupees India can safely spend in a year, it spends about sixty. So on paper, the country looks okay. <break time=\"1.0s\"/> Punjab spends a hundred and fifty-six. <break time=\"1.0s\"/> So that empty tanker won't come to all of India on one morning. It's one borewell, and then the next one. About ten years ago, farmers up there found water at around thirty feet. Now they drill anywhere from eighty to two hundred. A farmer in Haryana said it himself. Every year, the borewell has to go deeper. <break time=\"1.0s\"/>",
+     "idx": 6,
+     "title": "india-groundwater-ran-out main 06 The twist - the farmer",
+     "chars": 602,
+     "text": "Okay, real life. India won't run dry in one morning, because the rain fills the ground up again every year. Say it's safe to take a hundred buckets. India takes about sixty. So we're fine. <break time=\"1.0s\"/> Then you get to Punjab, where so much of your wheat comes from. Where it's safe to take a hundred, they take a hundred and fifty-six. <break time=\"1.0s\"/> Ten years ago, farmers there found water about thirty feet down. Now they have to drill eighty feet, sometimes two hundred. And every year, it's a bit deeper. Until one morning, a farmer switches on his motor, and it coughs, and stops. <break time=\"1.0s\"/> And nobody told him to fill the buckets. <break time=\"1.0s\"/>",
      "sents": [
-      58,
       59,
       60,
       61,
@@ -130,18 +122,18 @@
       67,
       68,
       69,
-      70,
-      71,
-      72,
-      73
+      70
      ]
     },
     {
-     "idx": 8,
-     "title": "india-groundwater-ran-out main 08 The rain - the roof",
-     "chars": 675,
-     "text": "An account can fill up again, though. In Alwar, in Rajasthan, there was a river that only ran in the monsoon. So the villages built small dams and ponds, more than two hundred of them, to make the rain stay and soak in. And one year, the monsoon ended. <break time=\"1.0s\"/> And the river didn't. <break time=\"1.0s\"/> Back at your building, it starts to rain. Everybody runs down with a bucket, even the uncle. And off your own roof, all of it goes straight down the drain. <break time=\"1.0s\"/> That was your salary. <break time=\"1.0s\"/> So does anything catch the rain on your roof? Just tell me, catch or drain. And subscribe, so you're here for the next one. Next time: what if your salary stopped tomorrow?... But that story... is for the next What If.",
+     "idx": 7,
+     "title": "india-groundwater-ran-out main 07 The rain - the roof",
+     "chars": 738,
+     "text": "Now back to our story. You're home again, and one evening, you hear that shout. Fill every bucket! It's raining. The whole building's up on the terrace, laughing, holding out anything that'll catch water. Your grandmother's got the pressure cooker. And your mother's looking at the pipe on the roof. All that rain's going down it, straight into the drain. It's done that every year of your life. <break time=\"1.0s\"/> In Rajasthan, some villages dug ponds to keep their rain. And wells that had been dry for years started filling up again. So what does your building do with its rain? Keep it, or drain it? Tell me. And subscribe, if you want to hear the next one. Next time: what if your salary stopped tomorrow?... But that story... is for the next What If.",
      "sents": [
+      71,
+      72,
+      73,
       74,
       75,
       76,
@@ -166,9 +158,9 @@
    "chunks": [
     {
      "idx": 1,
-     "title": "india-groundwater-ran-out short 01 Hook - the motor",
-     "chars": 72,
-     "text": "Your water motor's already helped tilt the Earth. By eighty centimetres. <break time=\"0.6s\"/>",
+     "title": "india-groundwater-ran-out short 01 Hook - the bath",
+     "chars": 59,
+     "text": "Stop bathing for a year. It still won't save India's water. <break time=\"0.6s\"/>",
      "sents": [
       0,
       1
@@ -176,9 +168,9 @@
     },
     {
      "idx": 2,
-     "title": "india-groundwater-ran-out short 02 How - the spinning top",
-     "chars": 503,
-     "text": "Water's heavy. And when you pump it up from under a field, a lot of it never goes back down there. It ends up in the sea. So all that weight moves to a different part of the planet. And the planet's spinning. Put your finger on one side of a spinning top, and it leans. <break time=\"0.8s\"/> Scientists worked it out. All the groundwater people pumped shifted the Earth's axis by about eighty centimetres, in under twenty years. And two places did the most. One was western North America. <break time=\"1.0s\"/> The other one was northwest India.",
+     "title": "india-groundwater-ran-out short 02 The buckets - the plate",
+     "chars": 367,
+     "text": "Say India pulls a hundred buckets of water out of the ground. Your bath, the dishes, the washing machine, the flush. Now add every other home in the country. All of that? Eleven buckets. Factories take two. So who's using the other eighty-seven? <break time=\"0.8s\"/> Look at your plate. It's the roti. It's the rice. Farms use eighty-seven buckets out of a hundred, to grow what you eat.",
      "sents": [
       2,
       3,
@@ -195,15 +187,14 @@
     },
     {
      "idx": 3,
-     "title": "india-groundwater-ran-out short 03 The end - the humming",
-     "chars": 264,
-     "text": "Don't worry, it won't change your summers. But under Punjab, water's still going out faster than the rain can put it back. So what happens the morning every borewell runs dry? That's the full video, on the channel. And that humming sound downstairs, every morning?",
+     "title": "india-groundwater-ran-out short 03 The end - the borewell",
+     "chars": 200,
+     "text": "And in Punjab, the borewells keep going deeper to find water. So what happens the day there's none left? That's the full video, on the channel. And if you think you can fix it by saving water at home?",
      "sents": [
       13,
       14,
       15,
-      16,
-      17
+      16
      ]
     }
    ]
@@ -213,9 +204,9 @@
    "chunks": [
     {
      "idx": 1,
-     "title": "india-groundwater-ran-out reel 01 Hook - the river",
-     "chars": 72,
-     "text": "This river was already dead. Seventy villages fixed it, mostly with mud. <break time=\"0.6s\"/>",
+     "title": "india-groundwater-ran-out reel 01 Hook - the rain",
+     "chars": 67,
+     "text": "It rained all night. And this morning, you paid for a water tanker. <break time=\"0.6s\"/>",
      "sents": [
       0,
       1
@@ -223,9 +214,9 @@
     },
     {
      "idx": 2,
-     "title": "india-groundwater-ran-out reel 02 The village - the pond",
-     "chars": 435,
-     "text": "This was Alwar, in Rajasthan. The river there only ran in the monsoon. The rest of the year, it was just sand. The rain did come. It just ran off and left. So one village dug out a pond, to make the rain sit still for a while. It soaked in, and the wells nearby started to rise. Then the next village built one. And the next. Seventy villages. <break time=\"1.0s\"/> And about nine years later, the monsoon ended, like it always does. <break time=\"1.0s\"/> And the river didn't.",
+     "title": "india-groundwater-ran-out reel 02 The roof - the pond",
+     "chars": 484,
+     "text": "All that rain fell on your own roof. It was free. And it went down the pipe, into the drain, and it was gone before you woke up. Some villages in Rajasthan had the same problem. It rained, the water ran off, and later their wells were dry. So they dug a pond. That's it. Just a place for the rain to sit and sink into the ground. And the dry wells started filling up again. <break time=\"1.0s\"/> Then seventy villages did it. And their river, the one that used to dry up after every monsoon, kept flowing.",
      "sents": [
       2,
       3,
@@ -237,25 +228,23 @@
       9,
       10,
       11,
-      12,
-      13
+      12
      ]
     },
     {
      "idx": 3,
-     "title": "india-groundwater-ran-out reel 03 The end - the roof",
-     "chars": 178,
-     "text": "Now think about your own roof. Next time it rains, where does all that water go? <break time=\"0.8s\"/> And if every well in India went dry one morning? Full story on YouTube: K R's What If Explained.",
+     "title": "india-groundwater-ran-out reel 03 The end - your building",
+     "chars": 113,
+     "text": "So what about your building? Does it keep the rain, or drain it? <break time=\"0.8s\"/> Full story on YouTube: K R's What If Explained.",
      "sents": [
+      13,
       14,
-      15,
-      16,
-      17
+      15
      ]
     }
    ]
   }
  },
- "chars": 5892,
- "with_reserve": 6775
+ "chars": 4971,
+ "with_reserve": 5716
 }

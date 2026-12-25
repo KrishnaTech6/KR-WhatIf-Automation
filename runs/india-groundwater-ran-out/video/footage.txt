@@ -1,21 +1,22 @@
 # time · file · line · what to show · Pexels search (landscape unless marked)
-0:00 · tanker_pots · "The water tanker's here. And it's empty." · people with plastic pots at a water tanker · water tanker india people pots
-0:00 · tap_last_drop · "And it's empty" · one drop hanging from a metal tap · dripping tap close up
-0:15 · phone_buzz · "Your building's WhatsApp group" · phone lighting up on a table · phone notification table
-0:24 · water_cans · "three cans left" · big drinking water cans in a shop · water cans shop
-0:33 · bucket_full · "a photo of a full bucket" · bucket filling to the brim · bucket filling water
-0:58 · bathroom_tap · "Your bathroom, right?" · running bathroom tap · bathroom tap water
-1:08 · handpump · "She works the handpump" · hands on a village handpump · hand pump village india (portrait too)
-1:20 · goods_train · "So the government sends a train" · Indian goods train · freight train india
-1:42 · mug_bath · "one mug of water" · mug pouring water from a bucket · mug bucket water pouring
-2:22 · dry_field_farmer · "a field that should be green" · farmer in a dry field · farmer dry field india
-2:30 · tubewell · "drinks from a borewell" · tubewell pouring into a field · tube well irrigation field
-2:48 · wheat_grain · "the wheat it buys" · grain pouring · wheat grain pouring
-2:54 · roti_plate · "You've been eating it" · roti being made, then on a plate · roti cooking india
-3:03 · wall_crack · "a crack in your building's wall" · crack in a painted wall · crack wall building
-3:15 · delhi_buildings · "Delhi, Mumbai and Chennai" · dense Indian city buildings · delhi buildings aerial
-4:35 · borewell_pipe · "the borewell has to go deeper" · drilling rig or hands on a pipe · borewell drilling
-4:50 · dry_river · "only ran in the monsoon" · dry sandy riverbed · dry river bed (portrait too)
-4:56 · pond_rain · "make the rain stay" · rain falling on a pond · rain pond village (portrait too)
-5:12 · rain_street · "it starts to rain" · first rain on an Indian street · monsoon rain street india
-5:20 · roof_drain · "straight down the drain" · water pouring off a roof into a drain · rain roof gutter water (portrait too)
+0:00 · buckets_tap · "Fill every bucket!" · bright buckets and pots under a tap, last trickle · filling buckets water tap india (portrait too)
+0:06 · tap_last_drop · "the tap coughs, and stops" · trickle to one hanging drop · dripping tap close up
+0:33 · rules_paper · "your mother makes rules" · hand writing on paper on a fridge · writing note fridge
+0:38 · toilet_flush · "every flush" · flush button pressed · toilet flush button
+0:48 · tanker_parked · "you call a water tanker" · water tanker in an Indian street · water tanker truck india
+1:05 · goods_train · "A whole train, full of water" · Indian goods train · freight train india
+1:18 · station_crowd · "the whole city's at the station" · crowded Indian platform · crowded railway station india
+1:38 · lake_hills · "Mumbai drinks from lakes" · lake with green hills · lake hills maharashtra
+1:42 · tap_running · "his tap still works" · clean running tap · running tap water
+1:48 · family_door · "your whole family" · family with bags at a door · family luggage door india
+1:53 · grandmother_door · "your grandmother opens the door" · elderly Indian woman at a door · indian grandmother home
+1:58 · handpump · "the handpump just stopped" · hands on a village handpump · hand pump village india
+2:14 · roti_plate · "She's counting rotis" · rotis on a plate · roti plate indian food (portrait too)
+2:40 · wheat_green · "That was your wheat" · green wheat field · wheat field india
+2:44 · dry_field · "now the field's dry too" · dry bare field · dry cracked farmland
+2:47 · shop_line · "a line outside the shop" · people queueing at a shop · queue shop india
+3:50 · motor_switch · "a farmer switches on his motor" · farmer at a pump, water stopping · tube well water pump farm
+4:08 · rain_street · "It's raining" · heavy rain, Indian street · monsoon rain india street (portrait too)
+4:12 · terrace_rain · "up on the terrace, laughing" · people enjoying rain on a roof · people dancing rain rooftop
+4:22 · roof_drain · "straight into the drain" · rain pouring from a roof pipe · rain gutter downpipe water (portrait too)
+4:34 · pond_rain · "dug ponds to keep their rain" · rain falling on a village pond · rain pond village (portrait too)

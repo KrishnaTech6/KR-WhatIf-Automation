@@ -4,17 +4,17 @@ ENGINE: aiawaaz
 KEY_BEATS: hook
 HARD_CUT_BEFORE:
 
-[Hook - the motor | dramatic]
-Your water motor's already helped tilt the Earth. By eighty centimetres. (pause 0.6 reveal)
+[Hook - the bath | playful]
+Stop bathing for a year. It still won't save India's water. (pause 0.6 reveal)
 
-[How - the spinning top | playful]
-Water's heavy. And when you pump it up from under a field, a lot of it never goes back down there. It ends up in the sea.
-So all that weight moves to a different part of the planet. And the planet's spinning.
-Put your finger on one side of a spinning top, and it leans. (pause 0.8 reveal)
-Scientists worked it out. All the groundwater people pumped shifted the Earth's axis by about eighty centimetres, in under twenty years.
-And two places did the most. One was western North America. (beat) The other one was northwest India.
+[The buckets - the plate | neutral]
+Say India pulls a hundred buckets of water out of the ground.
+Your bath, the dishes, the washing machine, the flush. Now add every other home in the country. All of that? Eleven buckets.
+Factories take two.
+So who's using the other eighty-seven? (pause 0.8 reveal)
+{dramatic} Look at your plate. It's the roti. It's the rice. Farms use eighty-seven buckets out of a hundred, to grow what you eat.
 
-[The end - the humming | tense]
-Don't worry, it won't change your summers. But under Punjab, water's still going out faster than the rain can put it back.
-So what happens the morning every borewell runs dry? That's the full video, on the channel.
-And that humming sound downstairs, every morning?
+[The end - the borewell | tense]
+And in Punjab, the borewells keep going deeper to find water.
+So what happens the day there's none left? That's the full video, on the channel.
+And if you think you can fix it by saving water at home?
