@@ -17,6 +17,6 @@ def HITS():
 def AMB():
     return [
         ("rain", B("the_twist"), T("the_twist", "fine") + 0.4, 0.5),
-        ("rain", T("the_rain", "fill") - 0.3, T("the_rain", "rajasthan") + 6.5, 0.7),
+        ("rain", T("the_rain", "evening") - 0.3, T("the_rain", "rajasthan") + 6.5, 0.7),
         ("rain", T("the_rain", "keep", 2) - 0.8, T("the_rain", "next", 2) - 0.2, 0.5),
     ]

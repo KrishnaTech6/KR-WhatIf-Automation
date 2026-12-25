@@ -203,10 +203,42 @@ def s_station(c, t, t0):
             bucket(c, x, y, s_ * p, COLORS[k], 0.0, t)
 
 
+def bright(name, start, k):
+    """A dark clip lifted by k."""
+    base = clip(name, start=start); m = [k, 0, 0, 0, .02, 0, k, 0, 0, .02, 0, 0, k, 0, .02, 0, 0, 0, 1, 0]
+    def f(c, t, t0):
+        c.saveLayer(None, skia.Paint(ColorFilter=skia.ColorFilters.Matrix(m))); base(c, t, t0); c.restore()
+    f.kind, f.clip, f.__name__ = "broll", name, "bright:" + name
+    return f
+
+
+def s_silence(c, t, t0):
+    """The silence before the twist: one last drop, in the dark."""
+    draw_clip(c, "tap_drop2", t, t0, W, H, 8.6, 1.0, (1.1, 1.16), None, True, 4.0); c.drawRect(skia.Rect(0, 0, W, H), paint("#000000", 0.45))
+
+
+def s_home(c, t, t0):
+    """Home again: lights come on, then the first rain, then the whole building hears it."""
+    a = T(RN, "evening"); draw_tag(c, "HOME AGAIN", span(t, T(RN, "home") - 0.1, T(RN, "home") + 0.25), 70, 130, 60)
+    for i in range(34):
+        w = T(RN, "back") + 0.2 + i * 0.1; q = span(t, w, w + 0.3)
+        if q > 0:
+            x = 420 + 1050 * rng(i, 3); y = 330 + 330 * rng(i, 5); glow(c, x, y, 46, "#FFC766", 0.55 * q); c.drawRect(skia.Rect(x - 8, y - 11, x + 8, y + 11), paint("#FFE3A0", 0.95 * q))
+    rain(c, t, a=0.75 * span(t, a - 0.2, a + 0.8)); low_shade(c, span(t, a, a + .5))
+    draw_headline(c, ["WAIT.", "*IS THAT RAIN?"], span(t, T(RN, "hear") - 0.1, T(RN, "hear") + 0.4), 70, 940, 170)
+
+
+def s_salary(c, t, t0):
+    a = T(RN, "stopped"); p = back_out(span(t, a - 0.1, a + 0.3))
+    if p > 0:
+        c.save(); c.translate(W / 2, 800); c.scale(p, p); c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-430, -105, 430, 95), 36, 36), paint(WHITE)); c.drawCircle(-345, -5, 46, paint(RED)); text(c, "!", -345, 24, font("extrabold", 78), paint(WHITE))
+        text(c, "SALARY CREDITED: ₹0", -270, 16, font("bold", 58), paint(INK), "left"); c.restore()
+
+
 def s_330(c, t, t0):
     """One train, then the wall of 330."""
     c.drawRect(skia.Rect(0, 0, W, H), vgrad(0, H, ["#123A55", "#071E33"]))
-    a, b = t0 + 0.35, T(D3, "thirty") + 0.3; n = int(1 + 329 * ease(span(t, a, b)) ** 1.6)
+    a, b = t0 + 0.15, T(D3, "thirty") + 0.2; n = int(1 + 329 * ease_out(span(t, a, b)))
     cols, dx, dy = 22, 86, 47
     for i in range(n):
         x = 57 + (i % cols) * dx; y = 330 + (i // cols) * dy
@@ -554,7 +586,7 @@ def SHOTS():
         (at(D3, "youd", -0.5), doc(s_330), "cut"),
         (E(D3) + 0.2, doc_card("WEEK 2", "THE COUSIN", "lake_dam"), "fade"),
         (at(W2, "you", -0.1), clp("city_crowd", news_tag("MUMBAI", T(W2, "mumbai") - 0.2, 70, 130, 60), start=0.3), "cut"),
-        (at(W2, "mumbai", -0.15, 2), clp("lake_dam", headline(["MUMBAI DRINKS", "*FROM LAKES"], T(W2, "drinks"), 70, 940, 150), start=3.0), "cut"),
+        (at(W2, "mumbai", -0.15, 2), layer(bright("lake_dam", 3.0, 1.75), headline(["MUMBAI DRINKS", "*FROM LAKES"], T(W2, "drinks"), 70, 940, 150)), "cut"),
         (at(W2, "so", -0.15), clp("tap_open", start=9.0), "cut"),
         (at(W2, "you", -0.2, 2), s_laundry, "cut"),
         (at(W2, "you", -0.2, 3), clp("doorbell", start=2.0), "cut"),
@@ -573,7 +605,7 @@ def SHOTS():
         (at(M3, "and", -0.15, 2), doc(s_flour), "cut"),
         (at(M3, "so", -0.15), clp("shower_bucket_v", headline("*IT WASN'T YOU.", T(M3, "wasnt") - 0.1, 70, 940, 180), start=3.0), "cut"),
         (at(M3, "and", -0.15, 3), doc_prompt("WHAT COMES TO YOUR HOUSE?", ["BOREWELL", "TANKER", "RIVER"], "tap_open", T(M3, "comes") - 0.2, 5.0), "fade"),
-        (E(M3) + 0.35, black(), "fade"),
+        (E(M3) + 0.35, doc(s_silence), "fade"),
         (B(TW) - 0.12, clp("rain_umbrella", news_tag("REAL LIFE", T(TW, "real") - 0.1, 70, 130, 56), headline(["RAIN FILLS THE GROUND", "*EVERY YEAR"], T(TW, "rain") - 0.1, 70, 940, 130), start=1.0), "fade"),
         (at(TW, "say", -0.2), doc(s_sixty), "cut"),
         (at(TW, "then", -0.3), clp("farmers_punjab", headline("*PUNJAB", T(TW, "punjab") - 0.1, 70, 940, 210), start=0.2, rate=0.9), "cut"),
@@ -583,7 +615,7 @@ def SHOTS():
         (at(TW, "until", -0.15), clp("pump_out", start=0.5), "cut"),
         (at(TW, "it", -0.2), doc(s_dry), "cut"),
         (at(TW, "and", -0.2, 5), clp("farm_india", start=10.5, push=(1.06, 1.14)), "fade"),
-        (E(TW) + 0.3, clp("india_homes_night", start=0.0, rate=0.45), "fade"),
+        (E(TW) + 0.3, layer(clip("india_homes_night", start=0.0, rate=0.45), s_home), "fade"),
         (at(RN, "fill", -0.15), doc(s_catch), "cut"),
         (at(RN, "the", -0.1), doc(s_terrace), "cut"),
         (at(RN, "your", -0.15), doc(s_gran_cooker), "cut"),
@@ -592,7 +624,7 @@ def SHOTS():
         (at(RN, "in", -0.25), doc(s_ponds), "fade"),
         (at(RN, "so", -0.15), doc_prompt("YOUR BUILDING'S RAIN?", ["KEEP IT", "DRAIN IT"], "roof_gutter", T(RN, "keep", 2) - 0.6, 2.0), "fade"),
         (at(RN, "and", -0.1, 4), doc(s_sub), "fade"),
-        (at(RN, "next", -0.2, 2), layer(doc(backdrop("city_crowd", 0.5, 16, 0.5), "tease"), headline(["NEXT: WHAT IF YOUR", "*SALARY STOPPED?"], T(RN, "salary") - 0.8, W / 2, 620, 170, "center")), "fade"),
+        (at(RN, "next", -0.2, 2), layer(doc(backdrop("city_crowd", 0.5, 16, 0.5), "tease"), headline(["NEXT: WHAT IF YOUR", "*SALARY STOPPED?"], T(RN, "salary") - 0.8, W / 2, 480, 170, "center"), s_salary), "fade"),
         (at(RN, "but", -0.15), end_screen(), "fade"),
     ]
 
