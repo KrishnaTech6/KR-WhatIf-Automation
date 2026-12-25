@@ -4,9 +4,10 @@ import math
 import skia
 from krwi.lib import *  # noqa: F401,F403
 from krwi.doc import *  # noqa: F401,F403
-from krwi.doc import low_shade, draw_headline, draw_tag, anton, backdrop, light_bg, YELLOW, RED, INK, WHITE
+from krwi.doc import shadow, low_shade, draw_headline, draw_tag, anton, backdrop, light_bg, YELLOW, RED, INK, WHITE
 from krwi.broll import _draw as draw_clip
 from art import *  # noqa: F401,F403
+from people import mum_half
 
 HK, D1, D3, W2, M3, TW, RN = "hook", "day_one", "day_three", "week_two", "month_three", "the_twist", "the_rain"
 
@@ -48,6 +49,104 @@ def s_open(c, t, t0):
     drop(c, 930, 628 + 210 * q * q, 1.25, 1 - q * 0.4)
 
 
+def _wash_area(c, t):
+    """The tap corner of an Indian home: tiles, a pipe, a wet floor."""
+    c.drawRect(skia.Rect(0, 0, W, 800), vgrad(0, 800, ["#F6E3BF", "#EFCF9B"])); c.drawRect(skia.Rect(0, 380, W, 800), paint("#BFE0E2"))
+    for i in range(17):
+        c.drawLine(i * 120, 380, i * 120, 800, paint("#8FBEC2", 0.9, stroke=4))
+    for j in range(4):
+        c.drawLine(0, 380 + j * 120, W, 380 + j * 120, paint("#8FBEC2", 0.9, stroke=4))
+    c.drawRect(skia.Rect(0, 366, W, 384), paint("#4E8F95")); c.drawRect(skia.Rect(0, 800, W, H), vgrad(800, H, ["#A9B7B9", "#7C8B8E"]))
+    for x, y, r in ((500, 905, 190), (1250, 960, 260), (1700, 890, 170)):
+        c.drawOval(skia.Rect(x - r, y - r * .13, x + r, y + r * .13), paint("#D5F0FA", 0.4))
+
+
+def _tap_stream(c, x, y, t, flow, floor):
+    """Wall tap at (x, y) = its mouth; `flow` 1 = full, near 0 = a thread."""
+    st = ["#7B858F", "#F2F6F9", "#C2CBD3", "#6A747D"]
+    c.drawRect(skia.Rect(x + 60, y - 88, W, y - 44), vgrad(y - 88, y - 44, st)); c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(x - 30, y - 92, x + 90, y - 36), 24, 24), vgrad(y - 92, y - 36, st))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(x - 30, y - 70, x + 28, y), 14, 14), hgrad(x - 30, x + 28, st)); c.drawRect(skia.Rect(x + 34, y - 130, x + 52, y - 90), paint("#8D98A3")); c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(x - 8, y - 152, x + 94, y - 124), 13, 13), vgrad(y - 152, y - 124, st))
+    w = 4 + 34 * flow; wob = 3 * math.sin(t * 23)
+    p = skia.Path(); p.moveTo(x - w / 2, y); p.quadTo(x - w / 2 + wob, (y + floor) / 2, x - w * .42, floor); p.lineTo(x + w * .42, floor); p.quadTo(x + w / 2 + wob, (y + floor) / 2, x + w / 2, y); p.close()
+    c.drawPath(p, hgrad(x - w / 2, x + w / 2, ["#58BDE8", "#E9F9FF", "#7FD0F2"]))
+    for i in range(int(8 * flow) + 2):
+        r = (t * 2.6 + rng(i, 3)) % 1; c.drawCircle(x + (rng(i, 5) - .5) * 190 * r, floor - 80 * math.sin(math.pi * r) * flow, 7 * flow + 2, paint("#BFEAFB", 0.9 * (1 - r)))
+
+
+def s_shout(c, t, t0):
+    """Frame 0: water's still coming, but it's going thin, and she's shouting for every bucket in the house."""
+    k = 1 + 0.045 * ease(span(t, 0, 3.0)); c.save(); c.translate(500, 420); c.scale(k, k); c.translate(-500, -420)
+    _wash_area(c, t); fl = 0.8 - 0.35 * span(t, 0, 3.0)
+    for x, y, s_, i in ((1130, 860, .95, 3), (1800, 870, .95, 2)):
+        bucket(c, x, y, s_, COLORS[i], 0.0, t)
+    _tap_stream(c, 1490, 440, t, fl, 740); bucket(c, 1490, 930, 1.35, COLORS[1], 0.45 + 0.15 * t, t)
+    cooker(c, 1665, 1060, 0.72, t); bucket(c, 1190, 1050, 1.3, COLORS[0], 0.0, t)
+    mum_half(c, 470, 1085, 1.36, t, "shout", (0.85, 0.25), 0.0, 0.12, "cup", "point", -4)
+    for i in range(5):                                                     # the shout
+        a = math.radians(-34 + i * 15); r = 215 + 26 * abs(math.sin(t * 9)); x, y = 545 + r * math.cos(a), 400 + r * math.sin(a)
+        c.drawLine(x, y, x + 74 * math.cos(a), y + 74 * math.sin(a), paint(RED, 0.95, stroke=15))
+    c.restore()
+    draw_headline(c, ["FILL EVERY", "*BUCKET!"], 1.0, 860, 330, 150)
+    if t > T(HK, "waters") - 0.1:
+        draw_tag(c, "THE WATER'S GOING!", span(t, T(HK, "waters") - 0.1, T(HK, "waters") + 0.2), 1390, 330, 46, RED)
+
+
+def s_fill(c, t, t0):
+    """You know that shout: she swaps one bucket after another under a tap that's running thinner."""
+    _wash_area(c, t); n = 5; step = (T(HK, "even") - 0.1 - t0) / n; j = min(n - 1, int((t - t0) / step)); q = span(t, t0 + j * step, t0 + (j + 1) * step)
+    mum_half(c, 330, 1085, 1.12, t, "talk", (0.9, 0.5), 0.1, 0.08, "hip", "point", 3)
+    slots = [1770, 1530, 1130, 905, 700]
+    for i in range(j):                                                     # done: full and parked
+        bucket(c, slots[i], 1050 if i % 2 == 0 else 1010, 1.08, COLORS[(0, 3, 2, 4, 5)[i]], 1.0, t)
+    fl = 0.45 - 0.3 * span(t, t0, T(HK, "even")); _tap_stream(c, 1340, 380, t, fl, 700)
+    sl = ease_out(span(q, 0, 0.25)); bucket(c, 1340 - 260 * (1 - sl), 880, 1.22, COLORS[(0, 3, 2, 4, 5)[j]], 0.15 + 0.85 * span(q, .2, .95), t)
+    draw_headline(c, ["YOU KNOW", "*THAT SHOUT."], span(t, T(HK, "know") - 0.1, T(HK, "know") + 0.4), 620, 330, 130)
+
+
+def s_rules(c, t, t0):
+    """Her new rules, on paper, on the wall."""
+    c.drawRect(skia.Rect(0, 0, W, H), vgrad(0, H, ["#F6E3BF", "#E9BE84"])); c.drawRect(skia.Rect(0, 900, W, H), vgrad(900, H, ["#9A6238", "#6B3F1F"]))
+    mum_half(c, 450, 1085, 1.32, t, "talk", (0.8, 0.0), 0.1, 0.1, "hip", "point", 3)
+    c.save(); c.translate(1370, 500); c.rotate(1.2); c.drawRect(skia.Rect(-430, -390, 450, 420), skia.Paint(Color=skia.Color(0, 0, 0, 70), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 16)))
+    c.drawRect(skia.Rect(-440, -410, 440, 400), paint("#FFFBEF"))
+    for i in range(9):
+        c.drawLine(-440, -190 + i * 68, 440, -190 + i * 68, paint("#A9C7E8", 0.55, stroke=3))
+    c.drawRect(skia.Rect(-90, -440, 90, -385), paint("#F2D36B", 0.85)); text(c, "MUM'S RULES", 0, -245, anton(118), paint(RED))
+    for i, (s_, w) in enumerate((("1. NO BATHS", T(D1, "baths") - 0.25), ("2. NO EXTRA PLATES", T(D1, "washing") - 0.1))):
+        p = span(t, w, w + 0.45)
+        if p > 0:
+            f = anton(96); c.save(); c.clipRect(skia.Rect(-400, -140 + i * 190, -400 + 820 * p, 60 + i * 190)); text(c, s_, -380, -10 + i * 190, f, paint(INK), "left"); c.restore()
+    c.restore()
+
+
+def s_rotis(c, t, t0):
+    """She used to count buckets. Now it's three rotis for four plates."""
+    c.drawRect(skia.Rect(0, 0, W, H), vgrad(0, 760, ["#F2D19A", "#E3B06E"])); c.drawRect(skia.Rect(1180, 90, 1760, 420), paint("#7A4C2A")); c.drawRect(skia.Rect(1200, 110, 1740, 400), vgrad(110, 400, ["#26364F", "#4B5F7D"]))
+    c.drawRect(skia.Rect(1462, 110, 1478, 400), paint("#7A4C2A"))
+    a, b = T(M3, "counting"), T(M3, "shes"); cs = [b, T(M3, "counting", 2), T(M3, "rotis")]
+    now = sum(t > w - 0.05 for w in cs)
+    mum_half(c, 420, 900, 1.2, t, "sad", (0.8, 0.8), 0.25, 0.05, "rest", "point" if t > b - 0.2 else "rest", 5)
+    c.drawRect(skia.Rect(0, 800, W, H), vgrad(800, H, ["#9A6238", "#5E3719"])); c.drawRect(skia.Rect(0, 790, W, 812), paint("#C08552"))
+    out = ease(span(t, a + 0.1, b - 0.1))
+    if out < 1:
+        for i in range(5):
+            bucket(c, 860 + i * 215, 960 + 260 * ease(span(out, i * .1, .6 + i * .1)), 0.95, COLORS[i], 0.0, t, shadow=False)
+    p = ease_out(span(t, b - 0.45, b))
+    if p > 0:
+        for i, x in enumerate((800, 1100, 1400, 1700)):
+            y = 945 + 260 * (1 - p); soft_shadow(c, x, y + 20, 135, 20, .4); c.drawOval(skia.Rect(x - 135, y - 42, x + 135, y + 42), hgrad(x - 135, x + 135, ["#8D959D", "#F4F7FA", "#A7B0B8"])); c.drawOval(skia.Rect(x - 108, y - 31, x + 108, y + 29), paint("#C6CDD4"))
+            if i < 3:
+                w = cs[i]; e = back_out(span(t, w - 0.1, w + 0.2))
+                if e > 0:
+                    c.drawOval(skia.Rect(x - 92 * e, y - 32 * e, x + 92 * e, y + 22 * e), paint("#B9843F")); c.drawOval(skia.Rect(x - 90 * e, y - 36 * e, x + 90 * e, y + 16 * e), paint("#EBC98E"))
+                    for k_ in range(6):
+                        c.drawOval(skia.Rect(x + (rng(k_, i + 2) - .5) * 110 * e - 9, y - 10 + (rng(k_, i + 7) - .5) * 28 - 4, x + (rng(k_, i + 2) - .5) * 110 * e + 9, y - 10 + (rng(k_, i + 7) - .5) * 28 + 4), paint("#9C6428", 0.75))
+                    text(c, str(i + 1), x, y - 80, anton(120), shadow(.5)); text(c, str(i + 1), x, y - 84, anton(120), paint(YELLOW))
+            elif now == 3:
+                text(c, "?", x, y - 84, anton(140), paint(RED, span(t, cs[2] + .15, cs[2] + .4)))
+    draw_headline(c, ["3 ROTIS.", "*4 PEOPLE."], span(t, cs[2] - 0.05, cs[2] + 0.4), 960, 600, 165)
+
+
 def s_mother(c, t, t0):
     """Your mother, and one bucket after another."""
     draw_clip(c, "mother_cook", t, t0, W, H, 12.0, 1.0, (1.0, 1.05), None, True, 5.0); low_shade(c, 1.0)
@@ -56,7 +155,7 @@ def s_mother(c, t, t0):
 
 
 def s_cooker(c, t, t0):
-    backdrop("mother_cook", 4, 22, 0.35)(c, t, t0)
+    _wash_area(c, t); c.drawRect(skia.Rect(0, 0, W, H), paint("#0B2A33", 0.18))
     a = T(HK, "pressure")
     for i, x in enumerate((330, 1590)):
         bucket(c, x, 1000, 1.75, COLORS[(1, 0)[i]], 0.95, t)
@@ -561,14 +660,14 @@ def s_ponds(c, t, t0):
 def SHOTS():
     clp = lambda n, *o, **k: layer(clip(n, **k), *o)
     return [
-        (0.0, layer(s_open, headline(["FILL EVERY", "*BUCKET!"], -1.0, 70, 370, 150), news_tag("WATER RUNNING OUT", -1.0, 70, 470, 50, RED)), "cut"),
-        (at(HK, "know", -0.35), s_mother, "cut"),
+        (0.0, doc(s_shout), "cut"),
+        (at(HK, "you", -0.1), doc(s_fill), "cut"),
         (at(HK, "even", -0.1), doc(s_cooker), "cut"),
         (at(HK, "then", -0.2), clp("tap_drop2", headline("*AND STOPS.", T(HK, "stops") - 0.05, 70, 940, 190), start=9.0), "cut"),
         (at(HK, "wont", -0.5), doc(s_ground), "cut"),
-        (E(HK) + 0.0, doc_card("DAY 1", "EIGHT BUCKETS", "mother_cook"), "fade"),
+        (E(HK) + 0.0, doc_card("DAY 1", "EIGHT BUCKETS", "tap_drop"), "fade"),
         (at(D1, "eight", -0.12), doc(s_eight), "cut"),
-        (at(D1, "so", -0.15, 2), clp("mother_cook", news_tag("RULE 1: NO BATHS", T(D1, "baths") - 0.2, 70, 130, 56), news_tag("RULE 2: NO EXTRA PLATES", T(D1, "plate") - 0.3, 70, 240, 56), start=1.0), "cut"),
+        (at(D1, "so", -0.15, 2), doc(s_rules), "cut"),
         (at(D1, "and", -0.1), s_flush, "cut"),
         (at(D1, "so", -0.1, 3), clp("family_eat", headline("*EVERYONE KNOWS.", T(D1, "knows"), 70, 940, 150), start=2.0), "cut"),
         (at(D1, "by", -0.15), doc(s_three), "cut"),
@@ -595,8 +694,7 @@ def SHOTS():
         (at(W2, "most", -0.2), clp("handpump", headline(["*85% OF VILLAGE WATER", "COMES FROM UNDER THE GROUND"], T(W2, "indias"), 70, 940, 110), start=12.0), "cut"),
         (at(W2, "so", -0.15, 2), doc(s_queue), "cut"),
         (E(W2) + 0.3, doc_card("MONTH 3", "THE ROTIS", "rotis"), "fade"),
-        (at(M3, "your", -0.15), clp("mother_cook", s_fadeout, start=7.6, rate=0.8), "cut"),
-        (at(M3, "shes", -0.15), clp("rotis", headline("*1...", T(M3, "shes"), 70, 930, 230, until=T(M3, "counting", 2) + 0.05), headline("*2...", T(M3, "counting", 2) + 0.05, 70, 930, 230, until=T(M3, "rotis") + 0.1), headline("*3 ROTIS.", T(M3, "rotis") + 0.1, 70, 930, 230), start=6.0), "cut"),
+        (at(M3, "your", -0.15), doc(s_rotis), "cut"),
         (at(M3, "all", -0.15), clp("flush", headline("*NOT THIS.", T(M3, "flush") + 0.1, 70, 940, 180), start=8.0), "cut"),
         (at(M3, "but", -0.15), doc(s_hundred), "cut"),
         (at(M3, "that", -0.3), clp("farm_india", headline("YOUR WHEAT", T(M3, "wheat") - 0.15, 70, 940, 150), start=30.0), "cut"),
