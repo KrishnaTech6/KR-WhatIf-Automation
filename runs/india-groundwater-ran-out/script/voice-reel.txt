@@ -1,0 +1,19 @@
+TITLE: What If India Ran Out of Groundwater? — Reel
+LANG: en
+ENGINE: aiawaaz
+KEY_BEATS: hook
+HARD_CUT_BEFORE:
+
+[Hook - the river | dramatic]
+This river was already dead. Seventy villages fixed it, mostly with mud. (pause 0.6 reveal)
+
+[The village - the pond | warm]
+This was Alwar, in Rajasthan. The river there only ran in the monsoon. The rest of the year, it was just sand.
+The rain did come. It just ran off and left.
+So one village dug out a pond, to make the rain sit still for a while. It soaked in, and the wells nearby started to rise.
+Then the next village built one. And the next. Seventy villages. (pause 1.0 music)
+And about nine years later, the monsoon ended, like it always does. (beat) And the river didn't.
+
+[The end - the roof | soft]
+Now think about your own roof. Next time it rains, where does all that water go? (pause 0.8 weight)
+And if every well in India went dry one morning? Full story on YouTube: K R's What If Explained.

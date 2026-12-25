@@ -1,0 +1,8 @@
+{
+  "stage": "waiting_script",
+  "title": "What If India Ran Out of Groundwater?",
+  "fails": 0,
+  "style": "cinematic (documentary rules)",
+  "captions": "standard",
+  "notes": "Krishna picked #1 of the 25 Dec 2026 set. India, English, no memes. Fact check 17 claims, 0 fail. Reviewers on the draft before fixes: retention 7/7/6, engagement 8/7.5/7; fixes applied. ~5:48, over the 4-5 min target. Before the voice/shots stages, bring over the unmerged engine fixes (tools/krwi asr.py, awaaz.py, style.py) from claude/every-mother-on-strike."
+}
