@@ -1,4 +1,4 @@
-# Posting-time test (updated Sat 26 Dec 2026, 10:17 PM IST)
+# Posting-time test (updated Sun 27 Dec 2026, 10:44 PM IST)
 
 Each post goes out at a random time inside one window. Score = median of (views at 48 h ÷ that track's typical 48 h views); 1.00 = typical, 1.50 = 50% better. A window counts once it has 3 measured posts; until every window has, posts are spread evenly (exploring). After that 70% of posts go to the best window and the rest keep testing the others.
 
@@ -19,14 +19,14 @@ Status: exploring (needs 3 measured posts in every window).
 
 | Window (IST) | Planned | Measured | Median views @48h | Score |
 | --- | --- | --- | --- | --- |
-| 7-10 AM | 3 | 6 | 71 | 1.86 |
-| 10 AM-1 PM | 3 | 7 | 31 | 0.81 |
+| 7-10 AM | 3 | 6 | 71 | 1.83 |
+| 10 AM-1 PM | 3 | 7 | 31 | 0.79 |
 | 1-4 PM | 4 | 5 | 15 | 0.39 |
-| 4-7 PM | 3 | 2 | 293 | 7.65 ⭐ |
-| 7-10 PM | 6 | 10 | 59 | 1.54 |
-| 10 PM-12 AM | 4 | 3 | 8 | 0.21 |
+| 4-7 PM | 3 | 3 | 475 | 12.17 ⭐ |
+| 7-10 PM | 6 | 10 | 59 | 1.51 |
+| 10 PM-12 AM | 4 | 4 | 27 | 0.69 |
 
-Status: exploring (needs 3 measured posts in every window).
+Status: **best = 4-7 PM**
 
 ## Instagram Reels
 
