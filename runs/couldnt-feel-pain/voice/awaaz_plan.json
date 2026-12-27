@@ -1,0 +1,262 @@
+{
+ "voice_id": "AIA-RZNJ-7A6J-7CSH",
+ "model": "v2",
+ "language": "en-IN",
+ "jobs": {
+  "main": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "couldnt-feel-pain main 01 Hook - the smell",
+     "chars": 231,
+     "text": "[whispering] You can smell something burning. [concerned] It's your hand. You can't feel pain. Not at all. [playful] Sounds like a superpower. [serious] But now nothing can warn you... that your body is breaking. [softly] And it may already be happening... to someone in your home.",
+     "sents": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "couldnt-feel-pain main 02 One second in - the toe",
+     "chars": 420,
+     "text": "One second in. You stub your toe on the bed. Hard. Normally, that hurts twice. A sharp flash... then a slow ache. [amazed] The two pains travel on different wires. The flash moves as fast as a car on an open road. The ache? It crawls up your leg at walking speed. <break time=\"0.8s\"/> [playful] Today? Neither one shows up. [mysterious] That's the first injury you'll never notice. By month six, rats could bite your fingers while you sleep... and you wouldn't wake up.",
+     "sents": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "idx": 3,
+     "title": "couldnt-feel-pain main 03 Minute ten - the tea",
+     "chars": 469,
+     "text": "Minute ten. You drink your tea straight off the stove. Your tongue blisters. It just feels... warm. You lean on the counter while the tawa heats up. [concerned] And then, that smell again. [serious] This is real. A woman in Scotland lived like this her whole life. She'd often smell her own skin burning... before she noticed she'd been burnt. At sixty-five, doctors found her hip was completely worn out. It had never hurt. Not once. <break time=\"0.8s\"/> [curious] So what happens to a child... who is born like this?",
+     "sents": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    },
+    {
+     "idx": 4,
+     "title": "couldnt-feel-pain main 04 Day three - the street show",
+     "chars": 770,
+     "text": "Day three. Now imagine being born this way. It's thought to affect about one in a million people. In northern Pakistan, there was a boy who did a street show. He walked on burning coals. [dramatic] He stabbed knives into his own arms. The crowd watched. He felt nothing. [sad] Around his fourteenth birthday, he jumped off a house roof. <break time=\"1.0s\"/> He didn't survive. <break time=\"1.0s\"/> His relatives had bitten through their own lips and tongues. Some had broken bones, and never knew. Little children like this can bite off the tips of their own fingers... because nothing tells them to stop. [thoughtful] Pain isn't what hurts you. Pain is what stops you. [warm] If that changed how you see pain, hit like, so it reaches someone else. [curious] Would you switch off your pain for one day, knowing this? Yes or no, tell me in the comments.",
+     "sents": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+     ]
+    },
+    {
+     "idx": 5,
+     "title": "couldnt-feel-pain main 05 Month six - the rats",
+     "chars": 552,
+     "text": "Month six. Your fingers are covered in cuts you don't remember getting. You've probably heard that leprosy makes fingers fall off. [surprised] That's a myth. In nineteen forty-six, a surgeon called Paul Brand came to a hospital in Vellore, in Tamil Nadu. He watched his patients closely. The disease wasn't eating their fingers. It was killing the nerves that feel pain. So they'd burn a hand on a hot stove, or wear a shoe that cut them all day. [whispering] And at night, rats bit their fingers... and they slept right through it. <break time=\"1.0s\"/> [thoughtful] He called pain... the gift nobody wants.",
+     "sents": [
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+     ]
+    },
+    {
+     "idx": 6,
+     "title": "couldnt-feel-pain main 06 The twist - feet",
+     "chars": 523,
+     "text": "Here's the part nobody tells you. You don't have to be born like this. [softly] It may already be happening... to someone in your home. [serious] One hundred and one million Indians have diabetes. Over the years, high sugar can quietly kill the nerves in the feet. A stone in the shoe. A crack in the heel. A cut that never hurts... so it never gets shown to a doctor. The W H O once worked it out. Every thirty seconds, somewhere in the world, someone loses a leg to diabetes. <break time=\"1.0s\"/> [softly] Not because it hurt too much. Because it didn't hurt at all.",
+     "sents": [
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85
+     ]
+    },
+    {
+     "idx": 7,
+     "title": "couldnt-feel-pain main 07 The ending - your toe",
+     "chars": 491,
+     "text": "[warm] And that woman in Scotland? Scientists now study her genes, hoping for better painkillers. <break time=\"0.8s\"/> So the next time you stub your toe... and that slow ache walks up your leg... [softly] That's your body saying, I've got you. If someone at home has diabetes, send them this, and check their feet tonight. [curious] What's the worst pain you've ever felt? Tell me below. And subscribe, there's a new What If every few days. [mysterious] Next time: what if you never felt tired again?... But that story... is for the next What If.",
+     "sents": [
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97
+     ]
+    }
+   ]
+  },
+  "short": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "couldnt-feel-pain short 01 Hook - the rats",
+     "chars": 99,
+     "text": "Nineteen forty-six, Vellore. Rats bite your fingers while you sleep... [whispering] and you don't even wake up.",
+     "sents": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "couldnt-feel-pain short 02 The myth - vellore",
+     "chars": 385,
+     "text": "That was life for leprosy patients. You've heard leprosy makes fingers fall off. [surprised] It doesn't. A surgeon called Paul Brand watched his patients closely. [serious] The disease was killing one thing. The nerves that feel pain. So a hot stove burned a hand, and nobody pulled away. A tight shoe cut a foot all day. The fingers weren't rotting. They were getting hurt again and again, with no alarm. <break time=\"0.8s\"/>",
+     "sents": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "idx": 3,
+     "title": "couldnt-feel-pain short 03 The turn - homes",
+     "chars": 182,
+     "text": "[concerned] And you don't need leprosy for this. [softly] Something like it is already happening, quietly, in millions of Indian homes. The full story is on the channel. It all started... with the rats.",
+     "sents": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  "reel": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "couldnt-feel-pain reel 01 Hook - the smell",
+     "chars": 74,
+     "text": "At sixty-five, her hip was destroyed. [surprised] You'd never guess... it never hurt.",
+     "sents": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "couldnt-feel-pain reel 02 The woman - scotland",
+     "chars": 304,
+     "text": "[softly] She's from Scotland, and she's lived almost without pain. Burns, cuts, even hand surgery. Nothing. She'd often smell her own skin burning... before she noticed the burn. Then they tested her for anxiety. [amazed] She scored zero. She says she never panics, even in danger. [playful] Sounds like the perfect life... right? <break time=\"0.8s\"/>",
+     "sents": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "idx": 3,
+     "title": "couldnt-feel-pain reel 03 The turn - you",
+     "chars": 271,
+     "text": "[thoughtful] For most people born without pain, it doesn't end well. They bite through their tongues, break bones, and never know. And something like it is already happening to millions in India. [curious] Would you trade your pain for her life? Full story on YouTube: K R's What If Explained.",
+     "sents": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  }
+ },
+ "chars": 4771,
+ "with_reserve": 5486
+}

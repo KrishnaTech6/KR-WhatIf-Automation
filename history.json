@@ -100,8 +100,31 @@
    "note": "Voice: Krishna's own recording. Scheduled (times set by Krishna): YouTube main 26 Nov 14:05 IST, Short 16:30, Reel 19:30; Instagram tasks trig_01MeWXskwiQWBFnwGZkqtRsa (short 16:30), trig_013NeqjQ63qez5ht3Vvx1UEt (reel 19:30). Run files on branch claude/every-indian-1-crore. Instagram Short posted 26 Nov 16:32 IST. Instagram Reel posted 26 Nov 19:31 IST.",
    "instagram": [
     "https://www.instagram.com/reel/DgM83JrKYSQ/",
-  "https://www.instagram.com/reel/DgNRbHXTXkI/"
+    "https://www.instagram.com/reel/DgNRbHXTXkI/"
    ]
+  },
+  {
+   "slug": "india-groundwater-ran-out",
+   "title": "What If India Ran Out of Groundwater?",
+   "status": "published",
+   "date": "2026-12-26",
+   "note": "Krishna's pick #1 of 25 Dec 2026. Scheduled via vidIQ: main Sat 26 Dec 08:07 PM; short_yt Sun 27 Dec 11:55 PM; short_ig Sun 27 Dec 10:55 PM; reel_yt Mon 28 Dec 03:22 PM; reel_ig Mon 28 Dec 07:50 AM. Files on branch release-files/india-groundwater-ran-out.",
+   "youtube": "https://youtu.be/J6OPFXXBsNI",
+   "shorts": [
+    "https://youtube.com/shorts/IwWvBzDZLd4",
+    "https://youtube.com/shorts/y7hhg5uHskI"
+   ]
+  },
+  {
+   "slug": "couldnt-feel-pain",
+   "title": "What If You Couldn't Feel Pain?",
+   "status": "in progress",
+   "started": "2026-12-27",
+   "options": {
+    "language": "en",
+    "memes": "no",
+    "scope": "global/India"
+   }
   }
  ]
 }

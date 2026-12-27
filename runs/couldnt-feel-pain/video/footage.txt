@@ -1,0 +1,18 @@
+# time | file | line | what to show | pexels search
+0:00 | hand_tawa | "It's your hand." | hand resting near a hot pan with smoke, relaxed | hot pan smoke hand kitchen (also portrait)
+0:03 | face_sniff | "smell something burning" | calm face sniffing, glance down | person smelling kitchen
+0:16 | toe_bed | "stub your toe on the bed" | bare foot bumping a bed leg | bare foot bed night
+0:49 | tea_pour | "tea straight off the stove" | tea poured from pan, sipped | pouring tea pan india
+0:55 | tawa_flame | "the tawa heats up" | Indian kitchen tawa on flame | tawa roti kitchen india
+1:35 | coals | "walked on burning coals" | fire-walk glowing coals | fire walking coals
+2:15 | cut_fingers | "cuts you don't remember" | hands with plasters | bandaged fingers (also portrait)
+2:36 | stove_flame | "hot stove" | stove flame close | gas stove flame (also portrait)
+2:38 | old_shoe | "a shoe that cut them" | worn leather shoe | old leather shoe
+2:56 | chappals_door | twist opener | slippers at an Indian doorway | slippers doorway (also portrait)
+3:02 | glucometer | "have diabetes" | finger-prick glucose meter | glucometer test
+3:06 | old_feet | "nerves in the feet" | older feet in sandals | elderly feet sandals (also portrait)
+3:12 | stone_shoe | "A stone in the shoe" | close-up | stone in shoe
+3:14 | cracked_heel | "A crack in the heel" | close-up | cracked heel
+3:31 | lab | "studying her genes" | lab pipette, DNA | dna lab pipette
+3:38 | toe_bed | callback | same as 0:16 | (reuse)
+3:46 | parent_foot | "check their feet tonight" | hands holding an older person's foot | massage elderly feet

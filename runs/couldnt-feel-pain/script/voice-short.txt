@@ -1,0 +1,19 @@
+TITLE: What If You Couldn't Feel Pain? — Short
+LANG: en
+ENGINE: aiawaaz
+KEY_BEATS: hook
+HARD_CUT_BEFORE:
+
+[Hook - the rats | dramatic]
+Nineteen forty-six, Vellore. Rats bite your fingers while you sleep... [whispering] and you don't even wake up.
+
+[The myth - vellore | playful]
+That was life for leprosy patients. You've heard leprosy makes fingers fall off. [surprised] It doesn't.
+A surgeon called Paul Brand watched his patients closely.
+[serious] The disease was killing one thing. The nerves that feel pain.
+So a hot stove burned a hand, and nobody pulled away. A tight shoe cut a foot all day.
+The fingers weren't rotting. They were getting hurt again and again, with no alarm. (pause 0.8 reveal)
+
+[The turn - homes | tense]
+[concerned] And you don't need leprosy for this. [softly] Something like it is already happening, quietly, in millions of Indian homes.
+The full story is on the channel. It all started... with the rats.
