@@ -1,6 +1,6 @@
 {
- "stage": "waiting_script",
+ "stage": "frames",
  "title": "What If You Couldn't Feel Pain?",
  "fails": 0,
- "notes": "✅1 sent 27 Dec. Package 1, style atlas, bold captions on verticals. Hook voice sample = audio/chunks/main_01.mp3 (reusable as main chunk 1 if approved)."
+ "notes": "✅1 OK 28 Dec. Voice gate PASS (0 fail). Style collage (Krishna 28 Dec). Audio files are local only (gitignored)."
 }

@@ -1,6 +1,6 @@
 # What If You Couldn't Feel Pain? — Script
 
-Settings: global with India in it · English · 4–5 min (633 words, runs ~4:15 with pauses) · no memes. Krishna's pick #1 from the weird + personal set, 27 Dec 2026. Style: **atlas** (how the body works). Verticals: **bold captions** (both fact-led; the last two videos used standard).
+Settings: global with India in it · English · 4–5 min (633 words, runs ~4:15 with pauses) · no memes. Krishna's pick #1 from the weird + personal set, 27 Dec 2026. Style: **collage** (Krishna, 28 Dec: he loved the mother-strike animation style). Verticals: **bold captions** (both fact-led; the last two videos used standard).
 
 Krishna's notes for this one (27 Dec): weird, astonishing true facts to grab attention (not silly weird); use AI Awaaz expression tags properly so the voice has life; the script must hit hard; copy what made the mother-strike Short work.
 
@@ -237,7 +237,7 @@ Titles not scored on vidIQ: 0 credits left today.
 
 ## Visual approach
 
-- **Style: atlas** (the topic is how the body works: two pain wires, nerves going dark, joints). Cinematic also fits the danger, but the toe/nerve diagrams are the heart of it and atlas draws mechanisms best. Last two videos were cinematic and collage, so this keeps variety.
+- **Style: collage** (Krishna, 28 Dec 2026: he loved the paper-collage look of the mother-strike video and its Reel did well). Collage signature: torn paper strips with typewriter labels, stamps, red marker circles, KR as a paper cut-out; the nerve wires, the speed race and the hip/ankle diagrams are drawn as cut-paper diagrams.
 - **Footage ~60%:** hands, kitchens, tawa, tea, feet, stairs, market, stove, shoes, labs. Animation ~40%: nerve wires, speed race, X-ray hip, 1-in-a-million dots, Vellore map, rats at night, counters.
 - **Chapter cards:** ONE SECOND IN — The toe · MINUTE 10 — The tea · DAY 3 — The street show · MONTH 6 — The rats · (silence) The twist · Back to the toe.
 - **Verticals:** bold captions YES (both are fact-led myth/reveal stories; the last two videos used standard).
@@ -313,7 +313,7 @@ Angle: the leprosy myth, busted in India; ends on "it's already happening in Ind
 | Time | Voiceover | Visual (9:16) | On-screen text |
 | --- | --- | --- | --- |
 | 0:00 | Nineteen forty-six, Vellore. Rats bite your fingers while you sleep... and you don't even wake up. | Frame 0: moonlit hand on a hospital blanket, a rat's shadow at the fingertips, eyes closed | RATS BIT THEM. NOBODY WOKE UP. |
-| 0:06 | That was life for leprosy patients. You've heard leprosy makes fingers fall off. It doesn't. | "LEPROSY ROTS FINGERS" stamped MYTH | MYTH |
+| 0:06 | That was life for leprosy patients. You've heard leprosy makes fingers fall off. It does not. | "LEPROSY ROTS FINGERS" stamped MYTH | MYTH |
 | 0:13 | A surgeon called Paul Brand watched his patients closely. | vertical India pin on Vellore; old hospital | VELLORE, 1946 |
 | 0:20 | The disease was killing one thing. The nerves that feel pain. | hand nerves going dark | IT KILLS PAIN |
 | 0:25 | So a hot stove burned a hand, and nobody pulled away. A tight shoe cut a foot all day. | portrait stove flame; old shoe | |
