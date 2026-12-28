@@ -1,4 +1,4 @@
-# Posting-time test (updated Mon 28 Dec 2026, 05:20 PM IST)
+# Posting-time test (updated Tue 29 Dec 2026, 02:46 AM IST)
 
 Each post goes out at a random time inside one window. Score = median of (views at 48 h ÷ that track's typical 48 h views); 1.00 = typical, 1.50 = 50% better. A window counts once it has 3 measured posts; until every window has, posts are spread evenly (exploring). After that 70% of posts go to the best window and the rest keep testing the others.
 
@@ -43,7 +43,6 @@ Status: exploring (needs 3 measured posts in every window).
 
 ## Coming up
 
-- Mon 28 Dec 11:18 PM · YouTube main videos · couldnt-feel-pain main (10 PM-12 AM)
 - Tue 29 Dec 09:05 AM · YouTube Shorts · couldnt-feel-pain short (7-10 AM)
 - Tue 29 Dec 04:13 PM · Instagram Reels · couldnt-feel-pain short (4-7 PM)
 - Wed 30 Dec 03:27 PM · Instagram Reels · couldnt-feel-pain reel (1-4 PM)
