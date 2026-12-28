@@ -1,6 +1,6 @@
 {
- "stage": "frames",
+ "stage": "waiting_frames",
  "title": "What If You Couldn't Feel Pain?",
  "fails": 0,
- "notes": "✅1 OK 28 Dec. Voice gate PASS (0 fail). Style collage (Krishna 28 Dec). Audio files are local only (gitignored)."
+ "notes": "✅1 OK 28 Dec. Voice gate PASS. Style collage. ✅2 sent 28 Dec: 6 sheets; footage ~22% (no Chrome in cloud run, clips reused from earlier runs)."
 }

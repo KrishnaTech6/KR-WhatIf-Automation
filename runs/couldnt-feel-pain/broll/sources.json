@@ -1,0 +1,146 @@
+{
+ "pan_smoke": {
+  "url": "https://videos.pexels.com/video-files/7696837/7696837-hd_2048_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/holding-the-handle-of-a-hot-frying-pan-7696837/",
+  "credit": "cottonbro studio / Pexels",
+  "focus": 0.5
+ },
+ "burner": {
+  "url": "https://videos.pexels.com/video-files/9685496/9685496-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/close-up-of-a-stove-being-lit-9685496/",
+  "credit": "Klaus / Pexels",
+  "focus": 0.5
+ },
+ "gas": {
+  "url": "https://videos.pexels.com/video-files/4696093/4696093-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/close-up-of-a-gas-stove-burner-4696093/",
+  "credit": "Suresh Palaniswamy / Pexels",
+  "focus": 0.5
+ },
+ "pot_steam": {
+  "url": "https://videos.pexels.com/video-files/8094273/8094273-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/video-of-a-steaming-pot-8094273/",
+  "credit": "Mikhail Nilov / Pexels",
+  "focus": 0.5
+ },
+ "tadka": {
+  "url": "https://videos.pexels.com/video-files/5025808/5025808-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/person-cooking-food-5025808/",
+  "credit": "Bilal Moazzam / Pexels",
+  "focus": 0.5
+ },
+ "mother_cook": {
+  "url": "https://videos.pexels.com/video-files/7351818/7351818-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/woman-preparing-food-in-the-kitchen-7351818/",
+  "credit": "Vivaan Rupani / Pexels",
+  "focus": 0.5
+ },
+ "mum_cook_v": {
+  "url": "https://videos.pexels.com/video-files/9347896/9347896-hd_1080_1920_24fps.mp4",
+  "page": "https://www.pexels.com/video/a-woman-cooking-in-the-kitchen-9347896/",
+  "credit": "Anna Pou / Pexels",
+  "focus": 0.5
+ },
+ "child_sleep": {
+  "url": "https://videos.pexels.com/video-files/7505280/7505280-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/mother-touching-her-daughter-while-sleeping-on-a-bed-7505280/",
+  "credit": "Artem Podrez / Pexels",
+  "focus": 0.5
+ },
+ "kids_run": {
+  "url": "https://videos.pexels.com/video-files/12851353/12851353-hd_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/children-walking-on-street-12851353/",
+  "credit": "Mr.Rabindra Bagh / Pexels",
+  "focus": 0.5
+ },
+ "elder1": {
+  "url": "https://videos.pexels.com/video-files/34240793/14511105_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/emotional-portrait-of-an-elderly-woman-in-reflection-34240793/",
+  "credit": "RAJU THAPA / Pexels",
+  "focus": 0.5
+ },
+ "elder2": {
+  "url": "https://videos.pexels.com/video-files/34241000/14511117_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/somber-portrait-of-an-elderly-woman-34241000/",
+  "credit": "RAJU THAPA / Pexels",
+  "focus": 0.5
+ },
+ "gran": {
+  "url": "https://videos.pexels.com/video-files/29734532/12782496_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/elderly-woman-engaging-in-animated-conversation-indoors-29734532/",
+  "credit": "dp singh Bhullar / Pexels",
+  "focus": 0.5
+ },
+ "hand_hold_v": {
+  "url": "https://videos.pexels.com/video-files/7516765/7516765-hd_1080_1920_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-man-holding-another-person-s-hand-7516765/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "india_homes_night": {
+  "url": "https://videos.pexels.com/video-files/4073863/4073863-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/low-angle-shot-of-an-apartment-building-in-a-time-lapse-video-4073863/",
+  "credit": "Sharon Georgy Prasad / Pexels",
+  "focus": 0.5
+ },
+ "city_crowd": {
+  "url": "https://videos.pexels.com/video-files/30350783/13009508_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/busy-street-in-mumbai-with-traffic-and-buildings-30350783/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "delhi_st": {
+  "url": "https://videos.pexels.com/video-files/35040252/14843192_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/bustling-delhi-street-traffic-scene-in-daylight-35040252/",
+  "credit": "md Jahangir alam / Pexels",
+  "focus": 0.5
+ },
+ "sausages": {
+  "url": "https://videos.pexels.com/video-files/36003039/15266966_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/sizzling-sausages-cooking-in-a-pan-36003039/",
+  "credit": "IslandHopper X / Pexels",
+  "focus": 0.5
+ },
+ "sausages_v": {
+  "url": "https://videos.pexels.com/video-files/39895906/17020699_1080_1920_30fps.mp4",
+  "page": "https://www.pexels.com/video/sizzling-sausages-cooking-in-a-pan-39895906/",
+  "credit": "Alexander Mass / Pexels",
+  "focus": 0.5
+ },
+ "boy_wakes_phone": {
+  "url": "https://videos.pexels.com/video-files/10387904/10387904-hd_1366_720_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-boy-getting-up-from-his-bed-while-holding-his-mobile-phone-10387904/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "mom_daughter_kitchen": {
+  "url": "https://videos.pexels.com/video-files/6161932/6161932-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/mother-and-daughter-in-the-kitchen-6161932/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "food_stall": {
+  "url": "https://videos.pexels.com/video-files/31852375/13569329_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/street-vendor-selling-indian-pani-puri-snacks-31852375/",
+  "credit": "Arijit Dey / Pexels",
+  "focus": 0.5
+ },
+ "terrace_v": {
+  "url": "https://videos.pexels.com/video-files/36159116/15334303_1080_1920_60fps.mp4",
+  "page": "https://www.pexels.com/video/vibrant-rooftop-activity-in-urban-india-36159116/",
+  "credit": "Ankur Khandelwal / Pexels",
+  "focus": 0.5
+ },
+ "handpump": {
+  "url": "https://videos.pexels.com/video-files/12108855/12108855-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/people-pumping-water-from-well-12108855/",
+  "credit": "manas patra / Pexels",
+  "focus": 0.5
+ },
+ "station1": {
+  "url": "https://videos.pexels.com/video-files/35333284/14970632_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/crowded-indian-railway-platform-at-daytime-35333284/",
+  "credit": "Aamir Somewhere / Pexels",
+  "focus": 0.5
+ }
+}
