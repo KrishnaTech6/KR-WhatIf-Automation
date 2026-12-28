@@ -275,9 +275,9 @@ def s_shadowrat(c, t, t0):
     bed_side(c, 1120, 790, "#3D5A80", dark=True)
     sw = 2.5 * math.sin(t * 1.5)
     def man(k):
-        k.save(); k.translate(1330, 430); k.rotate(-84); son_head(k, 0, 0, 112, 1.815, mouth="shut", foamy=False, wide=.95); k.restore()
+        k.save(); k.translate(1290, 392); k.rotate(-80); son_head(k, 0, 0, 112, 1.815, mouth="shut", foamy=False, wide=.95); k.restore()
     cutout(c, man, border=5, shadow=(5, 8))
-    cutout(c, lambda k: (taper(k, (1240, 545), (1128, 640), 118, 98, "#8E6448"), pipe(k, (1560, 470), (1232, 560), 176, 150, "#C9D2E4", "#8FA0BC", 30), st(k, "palm", 1118, 612, 300, rot=188 + sw, ay=.95, border=0, tint=None)), border=6, shadow=(7, 11))
+    cutout(c, lambda k: (taper(k, (1240, 590), (1130, 660), 118, 98, "#8E6448"), pipe(k, (1580, 566), (1236, 592), 160, 146, "#C9D2E4", "#8FA0BC", 30), st(k, "palm", 1118, 632, 300, rot=188 + sw, ay=.95, border=0, tint=None)), border=6, shadow=(7, 11))
     c.saveLayer(None, skia.Paint(BlendMode=skia.BlendMode.kMultiply)); c.drawRect(rect(900, 480, 1500, 960), paint("#AFC0E0", .35)); c.restore()
     rx = -160 + 1010 * ease(span(t, tr - .5, tb + .5)); rh = abs(math.sin(t * 9)) * 13 * (t < tb + .5)
     st(c, "rat", rx, 968 - rh, 210, flip=True, rot=2 * math.sin(t * 9), ay=1)
@@ -406,10 +406,8 @@ def s_scotland(c, t, t0):
     strip(c, "THIS IS REAL", 1290, 1005, 70, T(TEA, "real") - .1, t, seed=42, ink=RED_INK)
 
 
-def s_hip(c, t, t0):
-    """An X-ray on a light box: pelvis, two hip joints. One socket is crushed flat. It never hurt."""
-    c.drawRect(rect(0, 0, W, H), paint("#1A2028")); ht(c, rect(0, 0, W, H), "#000000", .35, 24)
-    fl = 1 if t > t0 + .35 else (.35 + .65 * (math.sin(t * 60) > 0))
+def xray(c, t, fl=1.0):
+    """The light box: pelvis and two hip joints, the right-hand socket worn flat."""
     cutout(c, lambda k: (k.drawRRect(rr(400, 60, 1520, 1020, 26), paint("#D8DEE3")), k.drawRect(rect(440, 100, 1480, 980), paint("#123047" if fl > .5 else "#0B1B29"))), border=6, shadow=(10, 14))
     c.save(); c.clipRect(rect(440, 100, 1480, 980)); glow_ = skia.GradientShader.MakeRadial(skia.Point(960, 520), 620, [skia.Color(70, 140, 180, int(150 * fl)), skia.Color(10, 30, 50, 0)])
     c.drawRect(rect(440, 100, 1480, 980), skia.Paint(Shader=glow_))
@@ -428,12 +426,28 @@ def s_hip(c, t, t0):
             hx = 960 + sg * 272
             fem = P(("M", 1200, 520), ("C", 1262, 500, 1290, 560, 1300, 580), ("C", 1350, 560, 1390, 580, 1396, 640), ("C", 1392, 720, 1372, 860, 1370, 1000), ("L", 1290, 1000), ("C", 1286, 860, 1290, 760, 1262, 690), ("C", 1236, 650, 1200, 640, 1190, 600), ("Z",))
             k.drawPath(fem, paint(B1, .92)); k.drawPath(fem, paint(B2, .9, stroke=5))
-            hd = skia.Path(); hd.addOval(rect(hx - 66, 505 + (30 if w else 0), hx + 48, 617 + (6 if w else 0)))
-            k.drawPath(hd, paint("#F2F9FC", .95)); k.drawPath(hd, paint(B2, 1, stroke=5))
-            if w:
-                for i in range(7):
-                    k.drawLine(hx - 62 + i * 17, 532, hx - 54 + i * 17, 510 + (i % 2) * 14, paint("#F2F9FC", .95, stroke=7))
+            if not w:
+                hd = skia.Path(); hd.addOval(rect(hx - 66, 505, hx + 48, 617))
+                k.drawPath(hd, paint("#F2F9FC", .95)); k.drawPath(hd, paint(B2, 1, stroke=5))
+                continue
+            # the bad side: the ball is crushed flat and eaten away, no gap left, dark holes in the bone, cracks into the socket
+            g = skia.GradientShader.MakeRadial(skia.Point(hx, 560), 150, [skia.Color(235, 70, 40, 190), skia.Color(235, 70, 40, 0)]); k.drawCircle(hx, 560, 150, skia.Paint(Shader=g))
+            DK = "#0E2A3C"
+            k.drawPath(path(("M", hx - 92, 520), ("L", hx - 70, 486), ("L", hx - 44, 506), ("L", hx - 20, 474), ("L", hx + 6, 504), ("L", hx + 34, 480), ("L", hx + 66, 520), ("L", hx + 88, 560), ("L", hx + 60, 600), ("L", hx - 60, 612), ("Z",)), paint(DK, .95))
+            hd = path(("M", hx - 74, 560), ("L", hx - 58, 534), ("L", hx - 36, 548), ("L", hx - 18, 522), ("L", hx + 4, 546), ("L", hx + 26, 528), ("L", hx + 40, 552), ("L", hx + 64, 556), ("L", hx + 50, 596), ("L", hx + 8, 622), ("L", hx - 46, 612), ("Z",))
+            k.drawPath(hd, paint("#FFF1E8", .98)); k.drawPath(hd, paint("#E8502E", 1, stroke=6))
+            for pts in (((-36, 550), (-20, 572), (-32, 590), (-18, 612)), ((26, 532), (14, 560), (28, 578), (16, 616)), ((-20, 572), (14, 560)), ((-44, 506), (-58, 470), (-42, 440), (-60, 404)), ((6, 504), (18, 462), (4, 430)), ((40, 600), (62, 640), (52, 676), (76, 716))):
+                k.drawPath(path(*[("M" if i == 0 else "L", hx + x, y) for i, (x, y) in enumerate(pts)]), paint(DK, .95, stroke=9 if max(abs(p[0]) for p in pts) > 40 or pts[0][1] < 510 else 6))
+            for x, y, r in ((-88, 500, 8), (80, 508, 9), (-66, 636, 7)):
+                k.drawRect(rect(hx + x - r, y - r, hx + x + r, y + r), paint("#F2F9FC", .95))
     bones(c); halftone(c, skia.Path().addRect(rect(440, 100, 1480, 980)), "#06131E", .30, step=15); c.restore()
+
+
+def s_hip(c, t, t0):
+    """An X-ray on a light box: pelvis, two hip joints. One socket is crushed flat. It never hurt."""
+    c.drawRect(rect(0, 0, W, H), paint("#1A2028")); ht(c, rect(0, 0, W, H), "#000000", .35, 24)
+    fl = 1 if t > t0 + .35 else (.35 + .65 * (math.sin(t * 60) > 0))
+    xray(c, t, fl)
     tw, tn = T(TEA, "worn"), T(TEA, "never")
     marker_circle(c, 1226, 560, 140, 118, span(t, tw - .25, tw + .4), width=16)
     label(c, "AGE 65", 230, 240, 66, T(TEA, "sixtyfive"), t, rot=-6)
@@ -443,13 +457,28 @@ def s_hip(c, t, t0):
 
 # ================================================================ DAY THREE
 def s_onein(c, t, t0):
-    clip("kids_run", start=1.0)(c, t, t0); dim(0.22)(c, t, t0)
-    tm = T(D3, "million")
-    strip(c, "IMAGINE BEING BORN THIS WAY", W / 2, 112, 62, T(D3, "imagine"), t, seed=51)
-    f = fall(t, tm - .75, 900, .7)
+    """One red paper child fills the frame; the view pulls back and back until he is lost in a sea of others."""
+    collage_bg(c, t); tm = T(D3, "million")
+    z = 6.2 * math.exp(-math.log(6.2) * ease(span(t, t0 + .9, tm + .5)))
+    cw, ch = 60, 84; ox, oy = 960, 560
+    c.save(); c.translate(ox, oy); c.scale(z, z)
+    nx, ny = int(960 / z / cw) + 2, int(620 / z / ch) + 2
+    cols = ("#5C86A8", "#7F8C8D", "#8AA38C", "#A79C86"); P = {k: skia.Path() for k in cols}; E_ = skia.Path(); one = skia.Path()
+    for r_ in range(-ny, ny + 1):
+        for q_ in range(-nx, nx + 1):
+            x, y = q_ * cw, r_ * ch + 2 * math.sin(t * 2 + q_ * 1.3 + r_)
+            for p in ((one,) if (q_, r_) == (0, 0) else (P[cols[(q_ * 7 + r_ * 5) % 4]], E_)):
+                p.addCircle(x, y - 22, 13); p.addRRect(rr(x - 15, y - 7, x + 15, y + 30, 10))
+    c.save(); c.translate(2, 3); c.drawPath(E_, paint("#000000", .20)); c.restore(); c.drawPath(E_, paint(PAPER, stroke=5))
+    for k, p in P.items():
+        c.drawPath(p, paint(k))
+    k1 = 1 + .25 * span(t, tm - .3, tm + .3); c.scale(k1, k1); c.drawPath(one, paint(PAPER, stroke=7)); c.drawPath(one, paint("#C0392B")); c.restore()
+    marker_circle(c, ox, oy, 62, 74, span(t, tm + .2, tm + .7), width=10)
+    strip(c, "IMAGINE BEING BORN THIS WAY", W / 2, 112, 66, T(D3, "imagine"), t, seed=51)
+    f = fall(t, tm - .3, 600, .6)
     if f is not None:
-        c.save(); c.translate(960, 850 + f); c.rotate(-2); index_card(c, 0, 0, 1040, 300, rot=0, seed=21)
-        type_text(c, "ABOUT 1 IN 1,000,000", 0, -20, 92, 1.0, color=RED_INK); type_text(c, "estimate (GeneReviews)", 0, 92, 36, 1.0); c.restore()
+        c.save(); c.translate(960, 900 + f); c.rotate(-2); index_card(c, 0, 0, 1040, 260, rot=0, seed=21)
+        type_text(c, "ABOUT 1 IN 1,000,000", 0, -14, 92, 1.0, color=RED_INK); type_text(c, "estimate (GeneReviews)", 0, 80, 36, 1.0); c.restore()
 
 
 @cached
@@ -619,6 +648,10 @@ def s_switch(c, t, t0):
     type_text(c, "PAIN", 910, 200, 54, 1.0); type_text(c, "ON" if on else "OFF", 910, 692, 60, 1.0, color=RED_INK)
     px = 480 + 170 * ease(span(t, t0, tw - .1)) - 190 * ease(span(t, tw + .35, tw + .9))
     cutout(c, lambda k: (taper(k, (px - 700, 760), (px - 100, 500 + 60 * fl), 190, 140, SHIRT), st(k, "hand_r", px + 40, 460 + 90 * fl, 260, rot=8, border=0)), border=7, shadow=(8, 12))
+    for s_, w_, x_, r_, cc in (("YES", "yes", 330, -8, "#2E8B57"), ("NO", "no", 1500, 7, "#B3261E")):
+        q = settle(t, T(D3, w_) - .1, .4)
+        if q > 0:
+            c.save(); c.translate(x_, 250 if x_ < 960 else 700); c.scale(q, q); c.rotate(r_); torn_strip(c, 0, 0, 380, 190, seed=len(s_)); type_text(c, s_, 0, 4, 130, 1.0, color=cc); c.restore()
     comment_card(c, W / 2, 905, 1.0, "WOULD YOU SWITCH OFF YOUR PAIN FOR A DAY?", span(t, T(D3, "would"), T(D3, "would") + .6), t)
 
 
@@ -658,6 +691,25 @@ def s_myth(c, t, t0):
         c.clipPath(up, doAntiAlias=True); c.clipRect(rect(xa, -400, xb, H)); bighand(c, t, 1, h, x, y); c.restore()
     strip(c, "\"LEPROSY MAKES FINGERS FALL OFF\"", W / 2, 105, 64, tl - .1, t, seed=62)
     slam(c, "MYTH", 960, 640, tm, t, rot=-12, k=2.3)
+
+
+def s_vellore(c, t, t0):
+    """1946. A surgeon's bag of notes on the left, the whole map of India, a pin dropping on Vellore."""
+    collage_bg(c, t); tv, ts = T(M6, "vellore"), T(M6, "surgeon"); q = settle(t, t0, .6)
+    P = india_map(c, 1270 + (1 - q) * 900, 545, 29)
+    k_ = settle(t, t0 + .05, .5); c.save(); c.translate(430, 250); c.scale(k_, k_); c.rotate(-4); torn_strip(c, 0, 0, 620, 260, seed=6); type_text(c, "1946", 0, 6, 200, 1.0, color=RED_INK); c.restore()
+    if t > ts - .2:
+        k_ = settle(t, ts - .2, .5); c.save(); c.translate(430, 700); c.scale(k_, k_); c.rotate(3); index_card(c, 0, 0, 640, 480, rot=0, seed=77)
+        cutout(c, lambda k: (k.drawRRect(rr(-150, -110, 150, 90, 26), paint("#6B3F1D")), k.drawRect(rect(-150, -40, 150, -24), paint("#4A2A12")), k.drawPath(path(("M", -56, -108), ("C", -56, -176, 56, -176, 56, -108)), paint("#4A2A12", stroke=20)), k.drawCircle(0, 18, 46, paint("#FBF7EC")),
+                             k.drawRect(rect(-30, 8, 30, 28), paint("#B3261E")), k.drawRect(rect(-10, -12, 10, 48), paint("#B3261E"))), border=6)
+        type_text(c, "PAUL BRAND", 0, 142, 60, span(t, T(M6, "paul") - .15, T(M6, "brand") + .25)); type_text(c, "surgeon", 0, 200, 40, span(t, T(M6, "brand"), T(M6, "brand") + .4), color="#6F675C"); c.restore()
+    f = fall(t, tv - .35, 700, .55)
+    if f is not None:
+        x, y = P(79.13, 12.92)
+        for j in range(2):
+            ph = (t * .8 + j * .5) % 1; c.drawCircle(x, y, 16 + 80 * ph, paint("#D62828", .7 * (1 - ph) * (f > -2), stroke=6))
+        c.drawLine(x, y + f, x, y - 74 + f, paint("#4A4A55", stroke=7)); c.drawCircle(x, y - 84 + f, 30, paint("#D62828")); c.drawCircle(x - 9, y - 93 + f, 8, paint("#FFFFFF", .7))
+        label(c, "VELLORE", x + 215, y + 16, 60, tv + .15, t, rot=-4)
 
 
 def s_nerves(c, t, t0):
@@ -833,7 +885,8 @@ def s_doctor(c, t, t0):
     """The doctor waits at an open door. You walk straight past: nothing hurts."""
     _clinic(c)
     ts, td = T(TW, "shown"), T(TW, "doctor")
-    c.save(); c.clipRect(rect(1130, 210, 1530, 900)); st(c, "doctor", 1330, 752, 300, rot=2 * math.sin(t * 2)); c.restore()
+    c.save(); c.clipRect(rect(1130, 210, 1530, 900)); st(c, "doctor", 1330, 640, 300, rot=2 * math.sin(t * 2))
+    cutout(c, lambda k: (k.drawRect(rect(1100, 760, 1560, 792), paint("#8B5A32")), k.drawRect(rect(1130, 792, 1530, 910), paint("#6B3F1D")), k.drawRect(rect(1390, 716, 1470, 762), paint("#F4EFE3"))), border=4); c.restore()
     u = span(t, t0, td + .35); x = 120 + 1660 * u; s_ = math.sin(t * 7)
     st(c, "walker", x, 1040 - 10 * abs(s_), 560, rot=2.5 * s_, ay=1, kx=.93 + .09 * s_)
     for i in range(int((x - 120) / 120)):
@@ -895,7 +948,8 @@ def s_dna(c, t, t0):
                 a, b = seg[i], seg[i + 1]
                 if ((a[2] * s_) < 0) == back:
                     c.drawLine(a[0], a[k_], b[0], b[k_], paint(col_, stroke=30 + 10 * a[2] * s_))
-    label(c, "HER GENES", 1310, 240, 62, T(EN, "genes"), t, rot=-3)
+    label(c, "THE WOMAN IN SCOTLAND", 1310, 150, 58, T(EN, "woman"), t, rot=-2)
+    label(c, "HER GENES", 1310, 290, 58, T(EN, "genes"), t, rot=2)
     strip(c, "BETTER PAINKILLERS?", 1310, 940, 74, T(EN, "painkillers"), t, seed=81)
 
 
@@ -1004,7 +1058,7 @@ def SHOTS():
         (B(M6) - 0.6, card("MONTH 6", "The rats"), "fade"),
         (at(M6, "your", -0.2), s_cuts, "cut"),
         (at(M6, "youve", -0.2), s_myth, "cut"),
-        (at(M6, "nineteen", -0.6), india_pin("VELLORE · 1946", 79.13, 12.92, pin_at=T(M6, "vellore") - .2), "cut"),
+        (at(M6, "nineteen", 0.45), s_vellore, "cut"),
         (at(M6, "he", -0.2), s_nerves, "cut"),
         (at(M6, "so", -0.2), L("burner", hl("A HOT STOVE", T(M6, "stove") - .2, y=140, size=66), start=4.0), "cut"),
         (at(M6, "or", -0.2), s_shoe, "cut"),

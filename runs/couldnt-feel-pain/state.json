@@ -1,6 +1,6 @@
 {
- "stage": "waiting_frames",
+ "stage": "waiting_final",
  "title": "What If You Couldn't Feel Pain?",
  "fails": 0,
- "notes": "28 Dec: Krishna asked for no shot #12 (roti clip) and better animation. All drawn shots redone (sets.py, printed stickers, smooth 30 fps motion via run.json motion=smooth). ✅2 re-sent with sheets + 2 motion previews. Render time ~20-25 min. Audio is local only (gitignored); regenerate from voice/ if the container is gone. Footage 18% (no Chrome in cloud)."
+ "notes": "28 Dec: ✅2 OK'd ('Let go'). MAIN 280.3 s, SHORT 51.4 s, REEL 54.0 s rendered, QA pass, check 0 FAIL. Boredom-audit fixes in. Waiting for Krishna's ✅3 OK; nothing published. Next: A7 package. Audio + mp4 are local only (gitignored); if the container is gone, regenerate voice from voice/ and re-render (~30 min). Credit Noto Emoji (Apache-2.0) + Pexels in the description."
 }
