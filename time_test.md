@@ -1,4 +1,4 @@
-# Posting-time test (updated Sun 27 Dec 2026, 10:44 PM IST)
+# Posting-time test (updated Mon 28 Dec 2026, 03:36 PM IST)
 
 Each post goes out at a random time inside one window. Score = median of (views at 48 h ÷ that track's typical 48 h views); 1.00 = typical, 1.50 = 50% better. A window counts once it has 3 measured posts; until every window has, posts are spread evenly (exploring). After that 70% of posts go to the best window and the rest keep testing the others.
 
@@ -11,7 +11,7 @@ Each post goes out at a random time inside one window. Score = median of (views 
 | 1-4 PM | 1 | 1 | 1 | 0.13 |
 | 4-7 PM | 4 | 5 | 3 | 0.39 |
 | 7-10 PM | 2 | 3 | 174 | 22.67 ⭐ |
-| 10 PM-12 AM | 2 | 3 | 3 | 0.39 |
+| 10 PM-12 AM | 3 | 3 | 3 | 0.39 |
 
 Status: exploring (needs 3 measured posts in every window).
 
@@ -19,10 +19,10 @@ Status: exploring (needs 3 measured posts in every window).
 
 | Window (IST) | Planned | Measured | Median views @48h | Score |
 | --- | --- | --- | --- | --- |
-| 7-10 AM | 3 | 6 | 71 | 1.83 |
+| 7-10 AM | 4 | 6 | 71 | 1.83 |
 | 10 AM-1 PM | 3 | 7 | 31 | 0.79 |
 | 1-4 PM | 4 | 5 | 15 | 0.39 |
-| 4-7 PM | 3 | 3 | 475 | 12.17 ⭐ |
+| 4-7 PM | 4 | 3 | 475 | 12.17 ⭐ |
 | 7-10 PM | 6 | 10 | 59 | 1.51 |
 | 10 PM-12 AM | 4 | 4 | 27 | 0.69 |
 
@@ -34,8 +34,8 @@ Status: **best = 4-7 PM**
 | --- | --- | --- | --- | --- |
 | 7-10 AM | 4 | 1 | 142 | 1.91 ⭐ |
 | 10 AM-1 PM | 3 | 0 | – | – |
-| 1-4 PM | 3 | 1 | 7 | 0.09 |
-| 4-7 PM | 3 | 0 | – | – |
+| 1-4 PM | 4 | 1 | 7 | 0.09 |
+| 4-7 PM | 4 | 0 | – | – |
 | 7-10 PM | 6 | 0 | – | – |
 | 10 PM-12 AM | 4 | 0 | – | – |
 
@@ -43,7 +43,8 @@ Status: exploring (needs 3 measured posts in every window).
 
 ## Coming up
 
-- Sun 27 Dec 10:55 PM · Instagram Reels · india-groundwater-ran-out short (10 PM-12 AM)
-- Sun 27 Dec 11:55 PM · YouTube Shorts · india-groundwater-ran-out short (10 PM-12 AM)
-- Mon 28 Dec 07:50 AM · Instagram Reels · india-groundwater-ran-out reel (7-10 AM)
-- Mon 28 Dec 03:22 PM · YouTube Shorts · india-groundwater-ran-out reel (1-4 PM)
+- Mon 28 Dec 11:18 PM · YouTube main videos · couldnt-feel-pain main (10 PM-12 AM)
+- Tue 29 Dec 09:05 AM · YouTube Shorts · couldnt-feel-pain short (7-10 AM)
+- Tue 29 Dec 04:13 PM · Instagram Reels · couldnt-feel-pain short (4-7 PM)
+- Wed 30 Dec 03:27 PM · Instagram Reels · couldnt-feel-pain reel (1-4 PM)
+- Wed 30 Dec 05:56 PM · YouTube Shorts · couldnt-feel-pain reel (4-7 PM)
