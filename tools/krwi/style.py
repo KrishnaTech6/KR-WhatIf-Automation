@@ -48,7 +48,15 @@ def _load():
     return s
 
 
+def _smooth():
+    """run.json "motion": "smooth" = collage pieces move at the full 30 fps (paper look, no 12 fps stop-motion).
+    Default stays stop-motion."""
+    p = os.path.join(ctx.VIDEO, "run.json")
+    return os.path.exists(p) and json.load(open(p)).get("motion") == "smooth"
+
+
 NAME = _load()
+SMOOTH = _smooth()
 
 
 def rng(i, k=1.0):
@@ -87,7 +95,7 @@ def type_font(s, size):
 # ---------------------------------------------------------------- time: collage is stop-motion
 def frame_time(t, kind=None):
     """Time the shot is drawn at. Collage holds each drawing for 1/12 s (brand moments stay smooth)."""
-    if NAME == "collage" and kind not in ("logo", "end", "broll"):     # real footage always plays smooth
+    if NAME == "collage" and not SMOOTH and kind not in ("logo", "end", "broll"):     # real footage always plays smooth
         return math.floor(t * 12 + 1e-6) / 12
     return t
 
@@ -96,13 +104,16 @@ def jit(key, t, amt=3.0):
     """Per-element stop-motion wobble for collage art: (dx, dy, degrees), new every 1/12 s. Zero in other styles."""
     if NAME != "collage":
         return 0.0, 0.0, 0.0
+    if SMOOTH:                                # smooth motion: a slow paper sway instead of the 12 fps wobble
+        ph = _seed(key) * 0.7
+        return (math.sin(t * 1.7 + ph) * amt * 0.45, math.sin(t * 1.3 + ph * 1.9) * amt * 0.45, math.sin(t * 1.1 + ph) * 0.3)
     n = int(t * 12 + 1e-6) + _seed(key) * 31
     return (rng(n, 1) - 0.5) * 2 * amt, (rng(n, 2) - 0.5) * 2 * amt, (rng(n, 3) - 0.5) * 1.2
 
 
 def frame_jitter(c, W, H, t, kind=None):
     """Whole-frame stop-motion boil for collage (scaled 0.4% so edges never show)."""
-    if NAME != "collage" or kind in ("logo", "end", "broll"):
+    if NAME != "collage" or SMOOTH or kind in ("logo", "end", "broll"):
         return
     dx, dy, r = jit("frame", t, 1.6)
     c.translate(W / 2 + dx, H / 2 + dy); c.rotate(r * 0.25); c.scale(1.004, 1.004); c.translate(-W / 2, -H / 2)
@@ -488,7 +499,7 @@ def comment_card(c, x, y, s, q, p, t):
     c.save(); c.translate(x, y); c.scale(k * s, k * s)
     index_card(c, 0, 0, 1100, 260, -1.5)
     c.save(); c.rotate(-1.5)
-    type_text(c, "TELL ME IN THE COMMENTS:", 0, -70, 34, 1.0, RED_INK)
+    type_text(c, "TELL ME IN THE COMMENTS:", 0, -92, 34, 1.0, RED_INK)      # above the card's ruled line
     type_text(c, q, 0, 30, 46, span(p, 0.2, 1.0), INK)
     c.restore(); c.restore()
     return True

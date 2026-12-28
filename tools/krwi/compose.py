@@ -80,7 +80,7 @@ def logo_bug(c, t, x=W - 92, y=92, s=0.2):
 def frame_key(t, shots):
     """Same key = same picture (collage holds each drawing 1/12 s), so renders can reuse the last frame.
     None = always draw (atlas, cinematic, brand moments)."""
-    if style.NAME != "collage":
+    if style.NAME != "collage" or style.SMOOTH:
         return None
     idx = max(i for i, s in enumerate(shots) if s[0] <= t or i == 0)
     kind = getattr(shots[idx][1], "kind", None)

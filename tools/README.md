@@ -135,7 +135,9 @@ is drawn in the style with its helpers (all exported by `krwi.lib`): collage `cu
 `paper_circle`, `halftone`, `tape`, `torn_strip`, `type_text`, `index_card`, `marker_circle`, `marker_line`,
 `red_string`, `pin`, `jit(key, t)`; cinematic `cinematic_bg`, `bloom`, `light_stream`, `shock_ring`, `countdown`,
 `starfield`. `brand/styles/demo/video/shots.py` shows one shot drawn in all three (branch on `STYLE`).
-Verticals: `CAPTIONS = "bold"` in `vertical_plan.py` gives the Style 2 caption look (Anton, white + yellow, black
+`run.json` `"motion": "smooth"` makes collage move at the full 30 fps instead of 12 fps stop-motion (about 2.5x the
+render time). `krwi/stickers.py` `st(c, "foot", x, y, h)` draws printed paper objects (hands, feet, brain, rat, shoe...;
+list in `krwi/stickers/`). Verticals: `CAPTIONS = "bold"` in `vertical_plan.py` gives the Style 2 caption look (Anton, white + yellow, black
 outline, pop); use it only sometimes (rule in `brand/styles/README.md`).
 
 ## Sound (automatic)

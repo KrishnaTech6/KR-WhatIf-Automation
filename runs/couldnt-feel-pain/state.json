@@ -2,5 +2,5 @@
  "stage": "waiting_frames",
  "title": "What If You Couldn't Feel Pain?",
  "fails": 0,
- "notes": "✅1 OK 28 Dec. Voice gate PASS. Style collage. ✅2 sent 28 Dec: 6 sheets; footage ~22% (no Chrome in cloud run, clips reused from earlier runs)."
+ "notes": "28 Dec: Krishna asked for no shot #12 (roti clip) and better animation. All drawn shots redone (sets.py, printed stickers, smooth 30 fps motion via run.json motion=smooth). ✅2 re-sent with sheets + 2 motion previews. Render time ~20-25 min. Audio is local only (gitignored); regenerate from voice/ if the container is gone. Footage 18% (no Chrome in cloud)."
 }
