@@ -1,0 +1,20 @@
+TITLE: What If You Never Felt Tired Again? — Short
+LANG: en
+ENGINE: aiawaaz
+KEY_BEATS: hook
+HARD_CUT_BEFORE:
+
+[Hook - eyes open | tense]
+You're awake. One part of your brain is not.
+
+[The rats - the miss | neutral]
+Scientists kept some rats awake, four hours past their bedtime.
+They looked completely normal. Busy. Eyes open.
+[whispering] But inside, small groups of brain cells were switching off, here and there, for a split second. (pause 0.6 reveal)
+And when it happened in the wrong spot, the rat reached for its food... and missed.
+{playful} So that time you put your phone in the fridge? You were awake. But maybe one small part of you wasn't. (pause 0.6 reveal)
+
+[The turn - the wheel | tense]
+[serious] Now think of a truck, at three in the morning. In one Indian survey, about half the drivers said they keep driving even when they're sleepy.
+At least they can feel it. What if you couldn't? That's the full video, on the channel.
+Because right now, you feel awake...

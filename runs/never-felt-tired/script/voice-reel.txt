@@ -1,0 +1,19 @@
+TITLE: What If You Never Felt Tired Again? — Reel
+LANG: en
+ENGINE: aiawaaz
+KEY_BEATS: hook
+HARD_CUT_BEFORE:
+
+[Hook - not lazy | warm]
+You're not lazy. You're tired. Eight cyclists found out why that matters.
+
+[The race - no brakes | wonder]
+Scientists gave them an injection in the lower back, to block the signals coming from their tired legs.
+[amazed] And they flew. They started harder than they did on a normal day.
+Then, halfway, their legs had nothing left. (pause 0.8 reveal)
+They finished in about the same time as always. But this time, all eight needed help to get off the bike... and stand up. (pause 0.8 weight)
+
+[The turn - you | warm]
+[softly] All along, being tired had been saving something... for the way home. (pause 1.0 music)
+[thoughtful] So when your body says stop for today, who do you listen to? Your body... or your boss?
+The full story is on YouTube: K R's What If Explained.
