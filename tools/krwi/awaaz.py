@@ -309,6 +309,30 @@ def measure(paths):
               f"pitch range {st:.1f} st, loudness movement {ld:.1f} dB")
 
 
+def spoken_numbers(words):
+    """The speech-to-text writes numbers as digits ("Night 3", "1964", "17 year old"): the words they were spoken as."""
+    ones = ("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+            "seventeen eighteen nineteen").split()
+    tens = "twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+    def two(n):
+        return ones[n] if n < 20 else tens[n // 10 - 2] + (ones[n % 10] if n % 10 else "")
+    ws = [re.sub(r"[^a-z0-9]", "", w.lower()) for _, w in words]
+    out = set()
+    for i, w in enumerate(ws):
+        if w.isdigit() and len(w) <= 2:
+            n = two(int(w)); out.add(n)
+            if ws[i + 1:i + 3] == ["year", "old"]:
+                out.add(n + "yearold")
+        elif w.isdigit() and len(w) == 4:
+            out |= {two(int(w[:2])), two(int(w[2:]))}
+        if i + 1 < len(ws):
+            out.add(w + ws[i + 1])                             # "ninety hour" for "ninety-hour"
+        if w == "anymore":
+            out |= {"any", "more"}
+    return out
+
+
 def qa(jobs):
     """Per sentence: speed, gap after it, pitch range, loudness movement, word match. Writes audio/qa_JOB.json."""
     from .asr import transcribe, _match
@@ -333,7 +357,7 @@ def qa(jobs):
             fl = noise_floor(x)
             sw = [(si, w) for si in c["sents"] for w in sents[si]["words"]]
             times, _ = _match([norm(w) for _, w in sw], words, 0.35)
-            heard = {norm(w) for _, w in words}
+            heard = {norm(w) for _, w in words} | spoken_numbers(words)
             for k, si in enumerate(c["sents"]):
                 idx = [n for n, (s, _) in enumerate(sw) if s == si]
                 t0 = times[idx[0]]
@@ -558,7 +582,9 @@ def patch(job, ref, path):
     x = load(keep)
     new = load(path)
     fl = noise_floor(new)
-    a, b = speech_bounds(new, 0, len(new) / SR, fl)
+    from .asr import transcribe                                # a pause inside the new take must not end it early
+    sf.write("/tmp/_redo.wav", new, SR)
+    a, b = speech_bounds(new, 0, len(new) / SR, fl, transcribe("/tmp/_redo.wav")[0][-1][0])
     new = _fade(new[int(max(0, a - 0.04) * SR):int((b + 0.08) * SR)])
     cut_a = _quiet_cut(x, max(0, r["a"] - 0.25), r["a"] + 0.02)
     cut_b = _quiet_cut(x, r["b"] - 0.02, min(len(x) / SR, r["next"]))

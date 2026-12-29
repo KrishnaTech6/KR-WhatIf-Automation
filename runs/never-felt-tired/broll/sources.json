@@ -1,0 +1,218 @@
+{
+ "fridge_a": {
+  "url": "https://videos.pexels.com/video-files/6898048/6898048-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-woman-placing-leftovers-inside-a-fridge-6898048/",
+  "credit": "Mikhail Nilov / Pexels",
+  "focus": 0.5
+ },
+ "fridge_c": {
+  "url": "https://videos.pexels.com/video-files/7801575/7801575-uhd_2732_1154_25fps.mp4",
+  "page": "https://www.pexels.com/video/woman-opening-the-refrigerator-7801575/",
+  "credit": "Pavel Danilyuk / Pexels",
+  "focus": 0.5
+ },
+ "guitar_a": {
+  "url": "https://videos.pexels.com/video-files/6722772/6722772-hd_2048_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/man-playing-guitar-while-lying-down-6722772/",
+  "credit": "cottonbro studio / Pexels",
+  "focus": 0.5
+ },
+ "guitar_b": {
+  "url": "https://videos.pexels.com/video-files/8090962/8090962-hd_2048_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/a-person-strumming-a-guitar-8090962/",
+  "credit": "Yaroslav Shuraev / Pexels",
+  "focus": 0.5
+ },
+ "closet_b": {
+  "url": "https://videos.pexels.com/video-files/37356841/15823219_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/woman-organizing-clothes-in-closet-at-home-37356841/",
+  "credit": "Letícia Alvares / Pexels",
+  "focus": 0.5
+ },
+ "coffee_a": {
+  "url": "https://videos.pexels.com/video-files/852348/852348-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/coffee-at-the-morning-852348/",
+  "credit": "Distill / Pexels",
+  "focus": 0.5
+ },
+ "race_a": {
+  "url": "https://videos.pexels.com/video-files/32141712/13704395_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/high-speed-cycling-race-on-city-streets-32141712/",
+  "credit": "Peter Jochim / Pexels",
+  "focus": 0.5
+ },
+ "race_c": {
+  "url": "https://videos.pexels.com/video-files/32571962/13888926_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/large-group-of-cyclists-racing-outdoors-32571962/",
+  "credit": "Efrem Efre / Pexels",
+  "focus": 0.5
+ },
+ "bird_b": {
+  "url": "https://videos.pexels.com/video-files/3062903/3062903-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/bird-avian-flying-soaring-sky-skyline-wings-spread-flaps-airborne-animal-long-shot-low-angle-slow-motion-3062903/",
+  "credit": "Ricky Esquivel / Pexels",
+  "focus": 0.5
+ },
+ "bird_c": {
+  "url": "https://videos.pexels.com/video-files/32726980/13953568_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/soaring-bird-over-blue-ocean-horizon-32726980/",
+  "credit": "Kelly / Pexels",
+  "focus": 0.5
+ },
+ "tiredbike": {
+  "url": "https://videos.pexels.com/video-files/5917637/5917637-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/young-man-sitting-on-ground-with-bicycle-5917637/",
+  "credit": "cottonbro studio / Pexels",
+  "focus": 0.5
+ },
+ "micro": {
+  "url": "https://videos.pexels.com/video-files/6130128/6130128-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/a-man-looking-at-a-microscope-6130128/",
+  "credit": "RDNE Stock project / Pexels",
+  "focus": 0.5
+ },
+ "truck_a": {
+  "url": "https://videos.pexels.com/video-files/40396433/17259530_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/night-highway-traffic-with-trucks-and-cars-40396433/",
+  "credit": "Altaf Shah / Pexels",
+  "focus": 0.5
+ },
+ "carkey": {
+  "url": "https://videos.pexels.com/video-files/4513068/4513068-hd_2048_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/person-getting-car-key-4513068/",
+  "credit": "Anastasia Shuraeva / Pexels",
+  "focus": 0.5
+ },
+ "yawn_a": {
+  "url": "https://videos.pexels.com/video-files/7597577/7597577-hd_2048_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/tired-man-working-at-home-7597577/",
+  "credit": "MART PRODUCTION / Pexels",
+  "focus": 0.5
+ },
+ "yawn_b": {
+  "url": "https://videos.pexels.com/video-files/10374924/10374924-hd_1920_1080_24fps.mp4",
+  "page": "https://www.pexels.com/video/tired-man-working-on-laptop-10374924/",
+  "credit": "RDNE Stock project / Pexels",
+  "focus": 0.5
+ },
+ "lamp_b": {
+  "url": "https://videos.pexels.com/video-files/10387906/10387906-hd_2048_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/an-elderly-man-turning-on-the-lights-while-looking-on-the-other-bed-10387906/",
+  "credit": "Ron Lach / Pexels",
+  "focus": 0.5
+ },
+ "legs_b": {
+  "url": "https://videos.pexels.com/video-files/12359587/12359587-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/close-up-of-cyclist-on-bicycle-12359587/",
+  "credit": "Csaba Városi / Pexels",
+  "focus": 0.5
+ },
+ "legs_a": {
+  "url": "https://videos.pexels.com/video-files/12359518/12359518-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/close-up-of-bicycle-while-cycling-12359518/",
+  "credit": "Csaba Városi / Pexels",
+  "focus": 0.5
+ },
+ "bike_v1": {
+  "url": "https://videos.pexels.com/video-files/8992656/8992656-hd_1080_1920_30fps.mp4",
+  "page": "https://www.pexels.com/video/man-riding-bicycle-on-the-street-8992656/",
+  "credit": "Artem Podrez / Pexels",
+  "focus": 0.5
+ },
+ "bike_v3": {
+  "url": "https://videos.pexels.com/video-files/15552891/15552891-hd_1080_1920_24fps.mp4",
+  "page": "https://www.pexels.com/video/gyn-fixa-15552891/",
+  "credit": "João Pedro / Pexels",
+  "focus": 0.5
+ },
+ "truck_v1": {
+  "url": "https://videos.pexels.com/video-files/32726958/13952264_1080_1920_30fps.mp4",
+  "page": "https://www.pexels.com/video/nighttime-traffic-on-busy-city-highway-32726958/",
+  "credit": "Ayush Shakya / Pexels",
+  "focus": 0.5
+ },
+ "desk_v2": {
+  "url": "https://videos.pexels.com/video-files/6913257/6913257-hd_1080_1920_25fps.mp4",
+  "page": "https://www.pexels.com/video/an-exhausted-man-at-work-6913257/",
+  "credit": "Tima Miroshnichenko / Pexels",
+  "focus": 0.5
+ },
+ "tv_a": {
+  "url": "https://videos.pexels.com/video-files/9902347/9902347-hd_2048_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-man-eating-canned-food-while-watching-tv-9902347/",
+  "credit": "Ron Lach / Pexels",
+  "focus": 0.5
+ },
+ "tv_b": {
+  "url": "https://videos.pexels.com/video-files/6951594/6951594-hd_2048_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-woman-wrapping-herself-with-a-blanket-6951594/",
+  "credit": "cottonbro studio / Pexels",
+  "focus": 0.5
+ },
+ "type_b": {
+  "url": "https://videos.pexels.com/video-files/7272375/7272375-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/person-using-a-laptop-7272375/",
+  "credit": "Hugo Butery / Pexels",
+  "focus": 0.5
+ },
+ "phone_bed_lying": {
+  "url": "https://videos.pexels.com/video-files/8070886/8070886-hd_1366_720_25fps.mp4",
+  "page": "https://www.pexels.com/video/man-browsing-on-his-phone-while-lying-down-on-the-bed-8070886/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "office_exit": {
+  "url": "https://videos.pexels.com/video-files/8371851/8371851-uhd_2732_1440_25fps.mp4",
+  "page": "https://www.pexels.com/video/men-leaving-the-office-8371851/",
+  "credit": "cottonbro studio / Pexels",
+  "focus": 0.5
+ },
+ "study_tired": {
+  "url": "https://videos.pexels.com/video-files/5182689/5182689-hd_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/boy-looking-tired-while-self-studying-at-his-home-5182689/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "stressed_banker": {
+  "url": "https://videos.pexels.com/video-files/6615062/6615062-uhd_2560_1440_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-man-sleeping-on-his-office-desk-then-waking-up-6615062/",
+  "credit": "Tima Miroshnichenko / Pexels",
+  "focus": 0.5
+ },
+ "india_homes_night": {
+  "url": "https://videos.pexels.com/video-files/4073863/4073863-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/low-angle-shot-of-an-apartment-building-in-a-time-lapse-video-4073863/",
+  "credit": "Sharon Georgy Prasad / Pexels",
+  "focus": 0.5
+ },
+ "alarm_off": {
+  "url": "https://videos.pexels.com/video-files/6963821/6963821-uhd_2732_1440_25fps.mp4",
+  "page": "https://www.pexels.com/video/close-up-view-of-woman-turning-off-alarm-clock-6963821/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "mum_cook_v": {
+  "url": "https://videos.pexels.com/video-files/9347896/9347896-hd_1080_1920_24fps.mp4",
+  "page": "https://www.pexels.com/video/a-woman-cooking-in-the-kitchen-9347896/",
+  "credit": "Anna Pou / Pexels",
+  "focus": 0.5
+ },
+ "man_kitchen": {
+  "url": "https://videos.pexels.com/video-files/6949812/6949812-hd_1920_1080_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-happy-couple-in-the-kitchen-6949812/",
+  "credit": "Andy Barbour / Pexels",
+  "focus": 0.5
+ },
+ "wake_check_v": {
+  "url": "https://videos.pexels.com/video-files/7236779/7236779-hd_1080_1920_24fps.mp4",
+  "page": "https://www.pexels.com/video/man-waking-up-and-checking-his-cellphone-7236779/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5
+ },
+ "bored_office": {
+  "url": "https://videos.pexels.com/video-files/9068781/9068781-uhd_2732_1440_25fps.mp4",
+  "page": "https://www.pexels.com/video/man-getting-bored-at-the-office-9068781/",
+  "credit": "cottonbro studio / Pexels",
+  "focus": 0.5
+ }
+}

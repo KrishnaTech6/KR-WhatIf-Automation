@@ -103,9 +103,13 @@ def _reader(name, w, h, focus, grade, rate):
     if focus is None:
         focus = float(sources().get(name, {}).get("focus", 0.5))
     key = (name, w, h, round(focus, 3), grade, rate)
-    if key not in _readers:
-        _readers[key] = Reader(p, w, h, focus, grade, rate)
-    return _readers[key]
+    r = _readers.pop(key, None) or Reader(p, w, h, focus, grade, rate)
+    _readers[key] = r                                     # most recent last
+    while len(_readers) > 4:                              # a long video has 30+ clips: open decoders ate all the memory
+        old = _readers.pop(next(iter(_readers)))
+        if old.proc is not None:
+            old.proc.kill(); old.proc.wait()
+    return r
 
 
 def _missing(c, w, h, name):
