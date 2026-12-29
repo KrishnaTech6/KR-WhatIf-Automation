@@ -1,6 +1,6 @@
 # What If You Never Felt Tired Again? — Script
 
-Settings: India · English · 4–5 min (694 words, runs ~4:55 with pauses) · no memes. Krishna's pick #1, 29 Dec 2026. Style: **atlas** (how the body works). Verticals: **standard captions** (the last video used bold).
+Settings: India · English · 4–5 min (750 words, runs ~5:00 with pauses) · no memes. Krishna's pick #1, 29 Dec 2026. Style: **atlas** (how the body works). Verticals: **standard captions** (the last video used bold).
 
 ## Package
 
@@ -41,196 +41,184 @@ Titles not scored on vidIQ: 0 credits until 22 Jan.
 
 ## Structure, voice and sound
 
-- **Premise:** eleven nights without sleep, you feel amazing, and parts of your brain are dozing off.
-- **Journey:** night one, the gift → night three, your boss takes it → night five, the race → night eleven, the brain → car keys (silence).
-- **Climax:** six hours a night for two weeks. They'd just stopped feeling it. So, maybe, have you.
-- **Conclusion:** the bird that sleeps when it gets home; your heavy eyes are your body calling you home.
-- **What the data changed:** a main-video streak is open (Groundwater, 8x normal), and our hits are about India's shared life, so the boss, the 90-hour week, truck drivers and India's sleep survey carry the middle. Biggest drops sit at 0:07–0:17, so the brain threat lands by ~0:07 and night one opens on action, not explanation.
-- **Two reviewers (scores before fixes):** retention main 6.5 · Short 5.5 · Reel 7; engagement main 7.5 · Short 6 · Reel 6.5. Applied: shorter hook, the title idea at night one, "still there, you just can't feel it" plants the twist, a yes/no boss question, "never slowing them down" removed because it was wrong, the car keys get put down at the end, clearer Short ending, new Reel hook. Not applied: cutting the like line and the fixed sign-off.
+- **Premise:** night eleven, you feel great, and you've just put your phone in the fridge.
+- **Journey:** night one, the free hours → night three, your boss takes it → night five, the race → night eleven, the fridge again and the rats → car keys (silence).
+- **Climax:** six hours a night for two weeks. They thought they were fine. You could be that tired right now.
+- **Conclusion:** the bird that sleeps when it gets home; keys back, phone out of the fridge, go to bed.
+- **What the data changed:** a main-video streak is open (Groundwater, 8x normal), and our hits are about India's shared life, so the boss, the 90-hour week, truck drivers and India's sleep survey carry the middle. Biggest drops sit at 0:07–0:17, so the strange thing (phone in the fridge) is line 1 and the brain line lands by 0:14. Like Groundwater, it opens on a real moment at home.
+- **Rewrite, 29 Dec (Krishna: "it feels like AI"):** all three scripts redone in plain speech. Trailer-style fragments, dramatic pauses mid-sentence and neat closing lines are gone. A fresh reader who saw only the new scripts gave "sounds like a real person" main 7.5 · Short 7 · Reel 6 before their fixes; nearly all fixes applied.
+- **Two reviewers (on the first draft):** retention main 6.5 · Short 5.5 · Reel 7; engagement main 7.5 · Short 6 · Reel 6.5. Their main fixes are kept in this version.
 - **Fact check (separate agent, 14 claims):** 0 fail, 5 reworded. The big one: six hours equals **one** full night without sleep, not two. After it, the cyclist story moved to the 2009 study, where all eight needed help to stand.
-- **My scores:** hook 9 · value 9 · clarity 9 · accuracy 9 · retention 8.
-- **Kept WARNs:** ~45 s after the twist (bird + callback), night five and eleven both high energy, Short hook 62–78 depending on "one" or "1".
+- **Kept WARNs:** title words come at ~0:05 (line 2), hook ~15 s, one spoken question in minute one, ~45 s after the twist, night five and eleven both high energy, Short line 1 is one natural 4 s sentence.
 - **Voice:** AI Awaaz "Krishna Raba", v2, speed 1.0, max 2 tags per beat.
 - **Music:** ticking + music-box (hook) → pizzicato → marimba (boss) → contrabass pulse (race) → mysterious pizzicato (rats) → hard silence → drone + cello + heartbeat → choir + harp (bird) → soft piano + motif → low rumble (tease).
 
 ## Full script
 
-### 0:00–0:11 · Hook — Eleven nights
+### 0:00–0:14 · Hook — The fridge
 
-> Eleven nights without sleep. And you never feel tired.
+> You just put your phone in the fridge.
 >
-> You feel amazing.
+> You haven't slept in eleven nights, but you never feel tired any more, so you feel great.
 >
-> But parts of your brain have started dozing off... while your eyes are still open.
+> But a small part of your brain just dozed off while you stood there.
 
-- **Tone:** quiet and proud, then a whisper on the brain line.
+- **Tone:** plain and a little amused, then lower on the brain line.
 - **Scenes:**
-  1. Animation, frame 0: 3 AM bedroom, one lamp on. A drawn person sits up in bed grinning, eyes wide open, eleven nights crossed off on a wall calendar. Inside the see-through head, half of the brain has little sleeping "z" lights. Text: 11 NIGHTS. NO SLEEP.
-  2. Footage: a city at night, one window lit.
-  3. Animation: push into the head; small patches of the brain dim one by one, eyes still wide open (on "dozing off").
-- **Sound:** soft ticking + music-box motif.
-- **On-screen text:** 11 NIGHTS. NO SLEEP. · small corner logo
+  1. Footage/animation, frame 0: a dark kitchen at 4 AM, open fridge light, a phone standing next to the milk, a hand letting go of it. Text: DAY 11. NO SLEEP.
+  2. Animation: the person at the fridge from behind, relaxed; eleven nights crossed off on the fridge-door calendar.
+  3. Animation: a see-through head; one small patch of the brain dims for a second while the eyes stay open.
+- **Sound:** fridge hum, soft ticking + music-box motif.
+- **On-screen text:** DAY 11. NO SLEEP. · small corner logo
 
-### 0:12–0:52 · Night one — The gift
+### 0:15–0:58 · Night one — The guitar
 
-> Night one. The tiredness just never comes.
+> Go back to night one. It's two in the morning, and you're just not sleepy.
 >
-> It's two in the morning. You've cleaned the cupboard, finished the series, and now you're learning the guitar. Very, very quietly.
+> You've cleaned the cupboard, you've finished the series, and now you're learning the guitar. Very, very quietly.
 >
-> All day, a chemical called adenosine builds up in your brain, and makes you sleepy.
+> Normally, a chemical called adenosine piles up in your brain all day and makes you sleepy.
 >
-> Coffee doesn't clear it away. It just hides it for a few hours.
+> Coffee doesn't clear it, by the way. It just hides it for a few hours.
 >
-> Yours is hidden forever. Still there... you just can't feel it.
+> And in your brain, it's still piling up. You just can't feel it.
 >
-> So now you've got eight free hours, every night. Add them up, and that's four extra months... every year.
+> But who cares? You've got eight extra hours every night. That's four extra months a year.
 >
-> But who gets those four months? You... or somebody else?
+> So what would you do with four months? You don't get to find out, because you do something silly.
 
-- **Tone:** playful; surprised on coffee; quieter on "still there".
+- **Tone:** playful, like telling a friend; quieter on "you just can't feel it".
 - **Scenes:**
-  1. Chapter card NIGHT 1 — The gift.
-  2. Footage: a tidy cupboard being filled; a TV glow in a dark room; fingers on a guitar, very gently.
-  3. Animation: a brain slowly filling with sand-like dots labelled ADENOSINE through the day; eyelids get heavy.
-  4. Footage: coffee being poured. Animation: a cup slides a curtain across the dots. They're still behind it.
-  5. Animation, counter: 8 hours × 365 → 122 full days → 4 MONTHS A YEAR, as pages on a calendar.
+  1. Chapter card NIGHT 1 — The guitar.
+  2. Footage: clothes going into a cupboard; TV glow in a dark room; fingers on a guitar, very gently.
+  3. Animation: a brain slowly filling with sand-like dots labelled ADENOSINE.
+  4. Footage: coffee being poured. Animation: a cup slides a curtain across the dots. They keep piling up behind it.
+  5. Animation, counter: 8 hours × 365 → 122 full days → 4 MONTHS A YEAR, as calendar pages.
 - **Sound:** pizzicato groove; swell in the music pause.
-- **On-screen text:** ADENOSINE · STILL THERE · +4 MONTHS A YEAR
+- **On-screen text:** ADENOSINE · STILL PILING UP · +4 MONTHS A YEAR
 
-### 0:53–1:31 · Night three — The boss
+### 0:59–1:37 · Night three — The boss
 
-> Night three. You answer an email at four A M. Big mistake.
+> Night three. You reply to a work email at four in the morning. Now your boss knows you're awake.
 >
-> Because now your boss knows.
+> By Friday you've got a meeting at midnight and another one at five, and nobody even says sorry, because you're not tired, right?
 >
-> By Friday, there's a meeting at midnight, and another one at five. Nobody even says sorry. You're not tired, right?
+> And real life isn't that far off. The head of one of India's biggest companies has already asked for a ninety-hour week.
 >
-> It sounds like a joke. But the head of one of India's biggest companies has already asked for a ninety-hour week.
+> And he was talking to people who do get tired.
 >
-> And that was for people who still get tired.
->
-> So those four months... they were never going to be yours.
+> So that's your four months gone. Your boss has them.
 >
 > Does your boss message you at night? Yes or no, in the comments.
 
-- **Tone:** deadpan, then a cold beat on ninety hours.
+- **Tone:** deadpan.
 - **Scenes:**
   1. Chapter card NIGHT 3 — The boss.
   2. Footage: a phone lighting up in the dark, thumbs typing.
-  3. Animation: a week calendar filling with meetings at 12 AM and 5 AM, one stamp each.
+  3. Animation: a week calendar filling with meetings at 12 AM and 5 AM.
   4. Animation, papers: "90 hours a week", January 2025 (no face, no company logo).
   5. KR moment: KR hugs the four calendar months; a big hand slides them away. comment_prompt: YES / NO.
 - **Sound:** marimba, dry; one stamp hit.
 - **On-screen text:** 90 HOURS A WEEK · DOES YOUR BOSS TEXT AT NIGHT?
 
-### 1:32–2:24 · Night five — The race
+### 1:38–2:26 · Night five — The race
 
-> Night five. Fine. You'll use your body instead. You get on a cycle, and you race.
+> Night five. You take your cycle out and race your friends, and your legs don't hurt at all.
 >
-> Your legs don't burn. Nothing tells you to slow down.
+> Scientists have tried something close to this. They gave eight cyclists an injection in the lower back, to block the signals from their tired legs, and made them race.
 >
-> Scientists have really tried something like this. They gave eight cyclists an injection in the lower back, to block the signals coming from their tired legs.
+> They went off faster than normal. But about halfway, their legs had nothing left, so they finished in about the same time as always.
 >
-> And they flew. They started harder than they did on a normal day.
+> And this time, all eight of them needed help just to get off the cycle and stand up.
 >
-> Then, halfway, their legs had nothing left. They finished in about the same time as always.
+> Because normally, when you get tired, you slow down and save a little energy, so you can still get home.
 >
-> Only this time, all eight needed help to get off the bike... and stand up.
->
-> All along, their tiredness had been saving something... for the way home.
->
-> So if you've ever called yourself lazy for being tired, leave a like. You weren't.
+> So if anyone's ever called you lazy when you were just tired, leave a like.
 
-- **Tone:** wonder and speed, a drop at halfway, then warm.
+- **Tone:** light and fast, then slower and warm.
 - **Scenes:**
   1. Chapter card NIGHT 5 — The race.
   2. Footage: road cyclists from low and close, wheels, legs.
   3. Animation: signals run from leg to brain as gold sparks; a gate at the lower back stops them.
-  4. Animation: two cyclists on one track, one normal, one with the gate. The second shoots ahead, then fades. Both cross together.
-  5. Footage: a cyclist bent over, exhausted. Animation: eight bike outlines, two helpers at each.
-  6. Animation: an almost empty fuel tank with a small glowing reserve marked THE WAY HOME. KR nods for the like line.
-- **Sound:** contrabass pulse, thins out at halfway; soft harp on "way home".
+  4. Animation: two cyclists on one track, one with the gate. That one shoots ahead, then fades. Both finish together.
+  5. Footage: a cyclist bent over, exhausted. Animation: eight cycles, helpers holding each rider up.
+  6. Animation: an energy tank with a small part kept aside, marked FOR GETTING HOME. KR nods for the like line.
+- **Sound:** contrabass pulse, thins out at halfway; soft harp after it.
 - **On-screen text:** 8 CYCLISTS · SAME FINISH TIME · ALL 8 NEEDED HELP
 
-### 2:25–3:20 · Night eleven — The switch
+### 2:27–3:18 · Night eleven — The rats
 
-> Night eleven. A real person has been here.
+> Night eleven. You're back at the fridge, looking for your phone.
 >
-> In January nineteen sixty-four, a seventeen-year-old in California finished eleven days awake, for a science fair.
+> Somebody's really been awake this long. In nineteen sixty-four, a seventeen-year-old in California finished eleven days without sleep, for a science fair. By about day five, he'd started forgetting things.
 >
-> He could still walk. He could still play basketball. But by day five, his memory was already slipping.
+> Years later, scientists kept some rats awake, just four hours past their bedtime, and watched their brains.
 >
-> Years later, scientists looked inside the brains of rats they'd kept awake.
+> The rats looked fine, eyes open and everything. But little groups of brain cells kept switching off for a moment, the way they do in sleep.
 >
-> The rats looked fine. Busy, eyes open. But here and there, small groups of brain cells were switching off, the way they do in sleep.
+> And if that happened in the wrong part of the brain, the rat reached for its food and missed.
 >
-> And when it happened in the wrong spot, the rat reached for its food... and missed.
+> In one Indian survey, about half the truck drivers said they keep driving even when they're sleepy.
 >
-> Now put a tired brain behind the wheel of a truck.
->
-> In one Indian survey, about half the truck drivers said they keep driving even when they're sleepy. At least they can feel it.
->
-> You feel amazing. So you pick up the car keys.
+> But at least they know they're sleepy. You feel great, so you've just picked up the car keys.
 
-- **Tone:** calm telling, then mysterious, then serious.
+- **Tone:** calm telling, curious, then serious.
 - **Scenes:**
-  1. Chapter card NIGHT 11 — The switch.
-  2. Animation, papers: SAN DIEGO, JANUARY 1964, 264 HOURS (drawn boy, no real photo). Basketball goes in; a sheet of notes loses its words.
-  3. Animation: a rat, bright-eyed, reaching for a pellet; in its head, small lights blink off; the paw misses.
-  4. Footage: a truck on an Indian highway at night, headlights.
-  5. Animation, bars: about 1 in 2 truck drivers.
-  6. Footage: a hand picking up car keys. Hold. Cut to silence.
+  1. Chapter card NIGHT 11 — The rats. The kitchen again; the phone rings inside the fridge.
+  2. Animation, papers: SAN DIEGO, JANUARY 1964, 264 HOURS (drawn boy, no real photo).
+  3. Animation: a bright-eyed rat reaching for food; in its head, small lights blink off; the paw misses.
+  4. Footage: a truck on an Indian highway at night. Animation: 1 in 2 drivers.
+  5. Footage: a hand picking up car keys. Hold. Cut to silence.
 - **Sound:** mysterious pizzicato, rising pulse; everything stops on the keys.
-- **On-screen text:** 1964 · 264 HOURS · EYES OPEN, CELLS OFF · 1 IN 2 DRIVERS
+- **On-screen text:** 1964 · 11 DAYS · EYES OPEN, CELLS OFF · 1 IN 2 DRIVERS
 
-### 3:24–4:11 · The twist — Used to it (after the hard silence)
+### 3:22–4:10 · The twist — Six hours (after the hard silence)
 
-> Now stop. Because this part is not a what if.
+> Okay, forget the fridge for a minute, because this one could be you.
 >
-> Scientists took healthy people, and gave some of them six hours in bed a night. For two weeks.
+> Scientists took healthy people and gave some of them six hours in bed a night, for two weeks.
 >
-> By the end, they did as badly on tests as someone who'd been awake all night.
+> By the end, they did as badly on the tests as somebody who'd been up all night.
 >
-> Then they were asked, how sleepy are you?
+> So they asked them, how sleepy are you?
 >
-> Only a little, they said.
+> And they said, only a little.
 >
-> They weren't fine. They'd just stopped feeling it.
+> And they meant it. They'd got so used to it, they couldn't tell any more.
 >
 > And in a big survey in twenty twenty-six, almost half the Indians who answered said they get less than six hours of unbroken sleep.
 >
-> So maybe this has already happened to you. Years ago. You just called it... getting used to it.
+> So you could be that tired right now, and think this is just how you always feel.
 
-- **Tone:** deep and slow; "only a little" almost thrown away; softly on the last lines.
+- **Tone:** slow and close; "only a little" almost thrown away.
 - **Scenes:**
-  1. Black, then a plain lab bedroom fades in, empty bed, a clock.
+  1. Black, then a plain lab bedroom, empty bed, a clock.
   2. Animation: 14 nights tick past, a test score sliding down until it meets the line AWAKE ALL NIGHT.
-  3. Animation: a sleepiness meter that hardly moves.
-  4. Statement: THEY'D JUST STOPPED FEELING IT.
-  5. Animation: India map made of windows at night; almost half stay lit (46%).
-  6. Footage: an ordinary morning, someone yawning over a phone, already dressed for work.
+  3. Animation: a sleepiness meter that hardly moves: ONLY A LITTLE.
+  4. Animation: India map made of windows at night; almost half stay lit (46%).
+  5. Footage: an ordinary morning, someone yawning over a phone, already dressed for work.
 - **Sound:** drone + cello + heartbeat; near silence in the pauses.
-- **On-screen text:** 6 HOURS × 14 NIGHTS · "ONLY A LITTLE" · 46% UNDER 6 HOURS
+- **On-screen text:** 6 HOURS × 14 NIGHTS · ONLY A LITTLE · 46% UNDER 6 HOURS
 
-### 4:12–4:56 · Home — The bird
+### 4:12–4:57 · Home — The bird
 
-> There's a bird that can fly over the ocean for ten days without landing, on about forty minutes of sleep a day.
+> There's a bird that can fly over the ocean for ten days without landing, and up there it sleeps about forty minutes a day.
 >
-> And when it finally gets home? It sleeps for more than twelve hours a day.
+> Then it gets home, and it sleeps more than twelve hours a day. And nobody calls it lazy.
 >
-> So put the car keys down. And tonight, when your eyes get heavy, and your thumb wants one more video...
+> So put the car keys back, and get your phone out of the fridge.
 >
-> don't fight it. That's your body, calling you home.
+> And tonight, when your eyes are closing and you want to watch one more video, just go to bed. The video will still be there tomorrow.
 >
-> How many hours did you sleep last night? Just write the number below. And subscribe, so the next story finds you... after you've slept.
+> How many hours did you sleep last night? Just write the number below. And subscribe before you go to sleep.
 >
 > Next time: what if every Indian in the Gulf came home tomorrow?... But that story... is for the next What If.
 
-- **Tone:** amazed and wide, then warm and quiet; playful on subscribe.
+- **Tone:** amazed, then warm and ordinary.
 - **Scenes:**
   1. Footage: a frigatebird gliding over open sea; it lands on its nest and tucks its head in.
-  2. Footage: car keys going back on a hook.
-  3. Animation: the bedroom from frame 0, same lamp. This time the lamp goes off and the whole brain glows softly, asleep.
+  2. Footage: car keys going back on a hook; a hand takes a cold phone out of the fridge.
+  3. Animation: the bedroom, a phone put face down, the lamp goes off.
   4. KR yawns; comment_prompt: YOUR NUMBER?
   5. end_screen + tease card: every Indian in the Gulf came home?
 - **Sound:** choir + harp on the bird, soft piano + music-box callback, low rumble on the tease, hard cut.
@@ -239,81 +227,81 @@ Titles not scored on vidIQ: 0 credits until 22 Jan.
 ## Visual approach
 
 - **Style: atlas**, because it's about how the body works. `collage` would also fit the boss chapter, but the last video used it.
-- **Footage ~60%, animation ~40%** (`video/footage.txt`, 18 clips).
-- **Chapter cards:** NIGHT 1 — The gift · NIGHT 3 — The boss · NIGHT 5 — The race · NIGHT 11 — The switch · 14 NIGHTS — Used to it · Home — The bird.
+- **Footage ~60%, animation ~40%** (`video/footage.txt`, 19 clips).
+- **Chapter cards:** NIGHT 1 — The guitar · NIGHT 3 — The boss · NIGHT 5 — The race · NIGHT 11 — The rats · 14 NIGHTS — Six hours · Home — The bird.
 - **KR moments:** the four months, the like line, the end yawn.
-- **Three visual threads:** the 3 AM bedroom returns with the lamp off; small brain lights dimming recur in every chapter; the car keys sit quietly on the table in night one.
-- **Thumbnail echo:** frame 0 uses the lit bed, the wide-awake figure and the half-asleep brain in its own composition.
+- **Three visual threads:** the phone in the fridge (hook, night eleven, ending); small brain lights dimming; the car keys sit on the kitchen table in the hook.
+- **Thumbnail echo:** the hook uses the wide-awake figure, the 4 AM dark and the half-asleep brain in its own composition.
 
 ## Retention map
 
 | Time | Line | Job | Energy |
 | --- | --- | --- | --- |
-| 0:00 | Eleven nights… You feel amazing | C | high |
-| 0:06 | parts of your brain dozing off, eyes open | C (loop 1, paid at 2:40) | high |
-| 0:12 | cupboard, series, guitar | A | low |
-| 0:22 | adenosine; coffee only hides it | P | low |
-| 0:33 | still there, you just can't feel it | C (plants the twist) | high |
-| 0:39 | four extra months… who gets them? | P → C (loop 2, paid at 1:20) | high |
-| 0:53 | 4 AM email, midnight meetings | A | low |
-| 1:12 | ninety-hour week | P | high |
-| 1:24 | comment prompt 1 | — | low |
-| 1:32 | the race, eight cyclists | A | high |
-| 2:02 | all eight needed help to stand | P | high |
-| 2:12 | saving something for the way home; like | P | low |
-| 2:25 | the 17-year-old | A | low |
-| 2:42 | rat reaches, misses | P (loop 1) | high |
-| 3:02 | trucks; you pick up the car keys | C | high |
-| 3:21 | hard silence | — | — |
-| 3:24 | six hours, two weeks, "only a little" | P (twist) | high |
-| 4:00 | maybe this has already happened to you | P | high |
+| 0:00 | phone in the fridge | C | high |
+| 0:05 | eleven nights, never tired, feel great | A | high |
+| 0:10 | a small part of your brain dozed off | C (loop 1, paid at 2:50) | high |
+| 0:15 | cupboard, series, guitar | A | low |
+| 0:28 | adenosine; coffee only hides it | P | low |
+| 0:38 | still piling up, you can't feel it | C (plants the twist) | high |
+| 0:44 | four extra months; something silly | P → C (loop 2, paid at 1:25) | high |
+| 0:59 | 4 AM email, midnight meetings | A | low |
+| 1:14 | ninety-hour week | P | high |
+| 1:27 | your boss has them; comment prompt 1 | P | low |
+| 1:38 | the race, eight cyclists | A | high |
+| 2:05 | all eight needed help to stand | P | high |
+| 2:14 | saving energy to get home; like | P | low |
+| 2:27 | back at the fridge; the 17-year-old | A | low |
+| 2:42 | the rat reaches and misses | P (loop 1) | high |
+| 3:04 | truck drivers; you pick up the car keys | C | high |
+| 3:19 | hard silence | — | — |
+| 3:22 | six hours, two weeks, "only a little" | P (twist) | high |
+| 4:00 | you could be that tired right now | P | high |
 | 4:12 | the bird | P (bonus) | low (wonder) |
-| 4:26 | keys down; calling you home | P (callback) | low (warm) |
-| 4:40 | comment prompt 2, subscribe, tease | — | low |
+| 4:27 | keys back, phone out of the fridge, go to bed | P (callback) | low (warm) |
+| 4:42 | comment prompt 2, subscribe, tease | — | low |
 
-**Minute one:** 0:03 "And you never feel tired." · 0:07 "parts of your brain have started dozing off… while your eyes are still open." · 0:30 "Coffee doesn't clear it away. It just hides it." · 0:50 "who gets those four months? You… or somebody else?"
+**Minute one:** 0:03 "You just put your phone in the fridge." · 0:10 "a small part of your brain just dozed off while you stood there." · 0:30 "Coffee doesn't clear it, by the way. It just hides it for a few hours." · 0:55 "You don't get to find out, because you do something silly."
 
-**Cut first if long:** "He could still walk. He could still play basketball."
+**Cut first if long:** the seventeen-year-old's two sentences.
 
 ## YouTube Short (the shock: awake, but not all of you)
 
-~48 s, 129 words. Loops: "Because right now, you feel awake…" → "You're awake. One part of your brain is not."
+~57 s, 148 words. Hook score 81 STRONG. Loops: "And right now..." → "You're awake, but one part of your brain might not be."
 
 | # | Voiceover | Visual (9:16) | On-screen text |
 | --- | --- | --- | --- |
-| 1 | You're awake. One part of your brain is not. | Frame 0: a wide-awake rat face-on, paw reaching past the food; inside its see-through head one patch has gone dark | AWAKE. BUT NOT ALL OF IT. |
-| 2 | Scientists kept some rats awake, four hours past their bedtime. | lab clock moving four hours past a drawn bed | 4 HOURS PAST BEDTIME |
-| 3 | They looked completely normal. Busy. Eyes open. | the rat busy with a new toy, eyes bright |  |
-| 4 | But inside, small groups of brain cells were switching off, here and there, for a split second. | push into the head, small lights blink off here and there | SWITCHING OFF |
-| 5 | And when it happened in the wrong spot, the rat reached for its food... and missed. | slow reach, lights off, paw misses | MISSED |
-| 6 | So that time you put your phone in the fridge? You were awake. But maybe one small part of you wasn't. | portrait footage: a fridge opens, a phone sits next to the milk | YOU, LAST TUESDAY |
-| 7 | Now think of a truck, at three in the morning. In one Indian survey, about half the drivers said they keep driving even when they're sleepy. | portrait footage: truck headlights at night; 1 in 2 icons | 1 IN 2 DRIVERS |
-| 8 | At least they can feel it. What if you couldn't? That's the full video, on the channel. | a sleepiness meter with its needle removed | WHAT IF YOU COULDN'T FEEL IT? |
-| 9 | Because right now, you feel awake... | back to the wide-awake rat, loop |  |
+| 1 | You're awake, but one part of your brain might not be. | Frame 0: a wide-awake rat face-on, paw reaching past the food; one patch in its see-through head has gone dark | AWAKE. BUT NOT ALL OF IT. |
+| 2 | Scientists kept some rats awake for four hours past their bedtime, and they looked completely fine. They were busy, and their eyes were open. | lab clock moving four hours past a drawn bed; the rat busy, eyes bright | 4 HOURS PAST BEDTIME |
+| 3 | But inside their heads, little groups of brain cells kept switching off for a moment, the way they do in sleep. | push into the head, small lights blink off here and there | SWITCHING OFF |
+| 4 | And if that happened in the wrong part of the brain, the rat reached for its food and missed. | slow reach, lights off, paw misses | MISSED |
+| 5 | So when you walk into the kitchen and can't remember why you came, maybe a bit of you was asleep too. | portrait footage: someone stops in the middle of a kitchen, confused | WHY DID I COME HERE? |
+| 6 | Now think about a truck at three in the morning. In one Indian survey, about half the drivers said they keep driving even when they're sleepy. | portrait footage: truck headlights at night; 1 in 2 icons | 1 IN 2 DRIVERS |
+| 7 | And they can feel that they're sleepy. What if you never could? That whole story is in the full video on the channel. | a sleepiness meter with its needle removed | WHAT IF YOU NEVER COULD? |
+| 8 | And right now... | back to the wide-awake rat, loops into line 1 |  |
 
 Posting kit:
-- **Title:** You're Awake. Part of Your Brain Isn't. #shorts #whatif #brain
+- **Title:** You're Awake. Part of Your Brain Might Not Be. #shorts #whatif #brain
 - **Description:** Tired brain cells can switch off while the eyes stay open. Full video: {MAIN_URL}
 - **Pinned comment:** What's the silliest thing you've done half asleep?
 - **Instagram caption (draft):** Your eyes can be open while part of your brain dozes off. Full story on YouTube. What's the silliest thing you've done half asleep? #whatif #sleep #brain
 
 ## Instagram Reel (the feeling: you're not lazy)
 
-~45 s, 114 words. Hook score 79 STRONG. Ends on a question.
+~52 s, 127 words. Hook score 75 STRONG. Ends on a question.
 
 | # | Voiceover | Visual (9:16) | On-screen text |
 | --- | --- | --- | --- |
-| 1 | You're not lazy. You're tired. Eight cyclists found out why that matters. | Frame 0: a cyclist being held up by two people beside a fallen bike, drawn | ALL 8 NEEDED HELP TO STAND |
-| 2 | Scientists gave them an injection in the lower back, to block the signals coming from their tired legs. | leg-to-brain sparks stopped at a gate in the lower back | SIGNALS BLOCKED |
-| 3 | And they flew. They started harder than they did on a normal day. | portrait footage: road cyclist sprinting | FASTER THAN NORMAL |
-| 4 | Then, halfway, their legs had nothing left. | the race from the main video, re-laid vertically; the leader fades | HALFWAY... |
-| 5 | They finished in about the same time as always. But this time, all eight needed help to get off the bike... and stand up. | both cross together; then eight bikes, helpers beside each | SAME TIME. COULDN'T STAND. |
-| 6 | All along, being tired had been saving something... for the way home. | fuel tank with a small glowing reserve | SAVED FOR THE WAY HOME |
-| 7 | So when your body says stop for today, who do you listen to? Your body... or your boss? | portrait footage: tired person on a train home, phone buzzing | BODY OR BOSS? |
+| 1 | You're not lazy, you're tired. Just look at what happened to these eight cyclists. | Frame 0: a cyclist being held up by two people beside a fallen cycle, drawn | ALL 8 NEEDED HELP TO STAND |
+| 2 | Scientists gave them an injection in the lower back, to block the signals from their tired legs, and then they made them race. | leg-to-brain sparks stopped at a gate in the lower back | SIGNALS BLOCKED |
+| 3 | They went off faster than normal. And about halfway, their legs had nothing left. | portrait footage: road cyclist sprinting; then the vertical race, the leader fades | FASTER... THEN HALFWAY |
+| 4 | So they finished in about the same time as always. | both cross the line together | SAME TIME |
+| 5 | But this time, all eight of them needed help just to get off the cycle and stand up. | eight cycles, helpers beside each | COULDN'T STAND ALONE |
+| 6 | Because normally, when you get tired, you slow down and save a little energy, so you can still get home. | energy tank with a small part kept aside | SAVED FOR GETTING HOME |
+| 7 | So next time you're really tired and your boss says, just one more thing, what do you do? | portrait footage: tired person packing up at work, phone buzzing | JUST ONE MORE THING? |
 | 8 | The full story is on YouTube: KR's What If Explained. | end card | FULL STORY ON YOUTUBE |
 
 Posting kit:
 - **YouTube title:** You're Not Lazy. You're Tired. #shorts #whatif #sleep
 - **Description:** Eight cyclists raced with their tired signals blocked. Then they needed help to stand. Full video: {MAIN_URL}
-- **Pinned comment:** Who do you listen to, your body or your boss?
-- **Instagram caption (draft):** Being tired isn't laziness. Eight cyclists found out what it's really for. Full story on YouTube. Your body or your boss, who wins? #whatif #sleep #worklife
+- **Pinned comment:** Your boss says "just one more thing". What do you do?
+- **Instagram caption (draft):** Being tired isn't laziness. Eight cyclists found out what it's really for. Full story on YouTube. What do you say when your boss wants just one more thing? #whatif #sleep #worklife

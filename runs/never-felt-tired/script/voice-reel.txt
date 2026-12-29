@@ -5,15 +5,15 @@ KEY_BEATS: hook
 HARD_CUT_BEFORE:
 
 [Hook - not lazy | warm]
-You're not lazy. You're tired. Eight cyclists found out why that matters.
+You're not lazy, you're tired. Just look at what happened to these eight cyclists.
 
-[The race - no brakes | wonder]
-Scientists gave them an injection in the lower back, to block the signals coming from their tired legs.
-[amazed] And they flew. They started harder than they did on a normal day.
-Then, halfway, their legs had nothing left. (pause 0.8 reveal)
-They finished in about the same time as always. But this time, all eight needed help to get off the bike... and stand up. (pause 0.8 weight)
+[The race - the injection | wonder]
+Scientists gave them an injection in the lower back, to block the signals from their tired legs, and then they made them race.
+[amazed] They went off faster than normal. And about halfway, their legs had nothing left.
+So they finished in about the same time as always. (pause 0.8 reveal)
+But this time, all eight of them needed help just to get off the cycle and stand up. (pause 0.8 weight)
 
 [The turn - you | warm]
-[softly] All along, being tired had been saving something... for the way home. (pause 1.0 music)
-[thoughtful] So when your body says stop for today, who do you listen to? Your body... or your boss?
+[warm] Because normally, when you get tired, you slow down and save a little energy, so you can still get home. (pause 1.0 music)
+So next time you're really tired and your boss says, just one more thing, what do you do?
 The full story is on YouTube: K R's What If Explained.

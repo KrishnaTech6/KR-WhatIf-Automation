@@ -2,5 +2,5 @@
  "stage": "waiting_script",
  "title": "What If You Never Felt Tired Again?",
  "fails": 0,
- "notes": "29 Dec: script + 3 voice scripts sent at checkpoint 1. Style atlas, standard captions. Branch is based on claude/couldnt-feel-pain (newest engine) + main."
+ "notes": "29 Dec: all three scripts rewritten in plain speech after Krishna said the hook felt like AI; re-sent at checkpoint 1. Style atlas, standard captions. Branch is based on claude/couldnt-feel-pain (newest engine) + main."
 }

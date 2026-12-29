@@ -4,64 +4,59 @@ ENGINE: aiawaaz
 KEY_BEATS: hook, twist
 HARD_CUT_BEFORE: twist
 
-[Hook - eleven nights | tense]
-Eleven nights without sleep. And you never feel tired.
-You feel amazing.
-[whispering] But parts of your brain have started dozing off... while your eyes are still open.
+[Hook - the fridge | tense]
+You just put your phone in the fridge.
+You haven't slept in eleven nights, but you never feel tired any more, so you feel great.
+But a small part of your brain just dozed off while you stood there.
 
-[Night one - the gift | playful]
-Night one. The tiredness just never comes.
-It's two in the morning. You've cleaned the cupboard, finished the series, and now you're learning the guitar. Very, very quietly.
-All day, a chemical called adenosine builds up in your brain, and makes you sleepy.
-[surprised] Coffee doesn't clear it away. It just hides it for a few hours. (pause 0.8 reveal)
-{tense} Yours is hidden forever. Still there... you just can't feel it.
-{wonder} So now you've got eight free hours, every night. Add them up, and that's four extra months... every year. (pause 1.0 music)
-[curious] But who gets those four months? You... or somebody else?
+[Night one - the guitar | playful]
+Go back to night one. It's two in the morning, and you're just not sleepy.
+You've cleaned the cupboard, you've finished the series, and now you're learning the guitar. Very, very quietly.
+Normally, a chemical called adenosine piles up in your brain all day and makes you sleepy.
+Coffee doesn't clear it, by the way. It just hides it for a few hours. (pause 0.8 reveal)
+{tense} And in your brain, it's still piling up. You just can't feel it.
+{wonder} But who cares? You've got eight extra hours every night. That's four extra months a year. (pause 1.0 music)
+[curious] So what would you do with four months? You don't get to find out, because you do something silly.
 
 [Night three - the boss | deadpan]
-Night three. You answer an email at four A M. Big mistake.
-Because now your boss knows.
-By Friday, there's a meeting at midnight, and another one at five. Nobody even says sorry. You're not tired, right?
-{tense} It sounds like a joke. But the head of one of India's biggest companies has already asked for a ninety-hour week. (pause 0.8 reveal)
-And that was for people who still get tired.
-[thoughtful] So those four months... they were never going to be yours. (pause 0.8 weight)
-{playful} Does your boss message you at night? Yes or no, in the comments.
+Night three. You reply to a work email at four in the morning. Now your boss knows you're awake.
+By Friday you've got a meeting at midnight and another one at five, and nobody even says sorry, because you're not tired, right?
+{tense} And real life isn't that far off. The head of one of India's biggest companies has already asked for a ninety-hour week. (pause 0.8 reveal)
+And he was talking to people who do get tired.
+{playful} So that's your four months gone. Your boss has them. (pause 0.8 weight)
+Does your boss message you at night? Yes or no, in the comments.
 
 [Night five - the race | wonder]
-Night five. Fine. You'll use your body instead. You get on a cycle, and you race.
-Your legs don't burn. Nothing tells you to slow down.
-[curious] Scientists have really tried something like this. They gave eight cyclists an injection in the lower back, to block the signals coming from their tired legs.
-And they flew. They started harder than they did on a normal day.
-Then, halfway, their legs had nothing left. (beat) They finished in about the same time as always. (pause 0.8 reveal)
-{tense} Only this time, all eight needed help to get off the bike... and stand up. (pause 0.8 weight)
-{warm} [warm] All along, their tiredness had been saving something... for the way home. (pause 1.0 music)
-So if you've ever called yourself lazy for being tired, leave a like. You weren't.
+Night five. You take your cycle out and race your friends, and your legs don't hurt at all.
+[curious] Scientists have tried something close to this. They gave eight cyclists an injection in the lower back, to block the signals from their tired legs, and made them race.
+They went off faster than normal. But about halfway, their legs had nothing left, so they finished in about the same time as always. (pause 0.8 reveal)
+{tense} And this time, all eight of them needed help just to get off the cycle and stand up. (pause 1.0 weight)
+{warm} [warm] Because normally, when you get tired, you slow down and save a little energy, so you can still get home. (pause 1.0 music)
+So if anyone's ever called you lazy when you were just tired, leave a like.
 
-[Night eleven - the switch | neutral]
-Night eleven. A real person has been here.
-In January nineteen sixty-four, a seventeen-year-old in California finished eleven days awake, for a science fair.
-He could still walk. He could still play basketball. But by day five, his memory was already slipping.
-{tense} [mysterious] Years later, scientists looked inside the brains of rats they'd kept awake.
-The rats looked fine. Busy, eyes open. But here and there, small groups of brain cells were switching off, the way they do in sleep.
-And when it happened in the wrong spot, the rat reached for its food... and missed. (pause 0.8 reveal)
-[serious] Now put a tired brain behind the wheel of a truck.
-In one Indian survey, about half the truck drivers said they keep driving even when they're sleepy. At least they can feel it.
-You feel amazing. So you pick up the car keys.
+[Night eleven - the rats | neutral]
+Night eleven. You're back at the fridge, looking for your phone.
+Somebody's really been awake this long. In nineteen sixty-four, a seventeen-year-old in California finished eleven days without sleep, for a science fair. By about day five, he'd started forgetting things.
+{tense} [curious] Years later, scientists kept some rats awake, just four hours past their bedtime, and watched their brains.
+The rats looked fine, eyes open and everything. But little groups of brain cells kept switching off for a moment, the way they do in sleep.
+And if that happened in the wrong part of the brain, the rat reached for its food and missed. (pause 0.8 reveal)
+[serious] In one Indian survey, about half the truck drivers said they keep driving even when they're sleepy.
+But at least they know they're sleepy. You feel great, so you've just picked up the car keys.
 
-[The twist - used to it | deep]
-[serious] Now stop. Because this part is not a what if.
-Scientists took healthy people, and gave some of them six hours in bed a night. For two weeks.
-By the end, they did as badly on tests as someone who'd been awake all night.
-Then they were asked, how sleepy are you? (pause 1.0 weight)
-Only a little, they said. (pause 0.8 weight)
-[softly] They weren't fine. They'd just stopped feeling it. (pause 1.5 weight)
+[The twist - six hours | deep]
+[serious] Okay, forget the fridge for a minute, because this one could be you.
+Scientists took healthy people and gave some of them six hours in bed a night, for two weeks.
+By the end, they did as badly on the tests as somebody who'd been up all night.
+So they asked them, how sleepy are you? (pause 1.0 weight)
+And they said, only a little. (pause 0.8 weight)
+[softly] And they meant it. They'd got so used to it, they couldn't tell any more. (pause 1.5 weight)
 And in a big survey in twenty twenty-six, almost half the Indians who answered said they get less than six hours of unbroken sleep.
-So maybe this has already happened to you. Years ago. You just called it... getting used to it. (pause 1.2 music)
+So you could be that tired right now, and think this is just how you always feel. (pause 1.2 music)
 
 [Home - the bird | warm]
-[amazed] There's a bird that can fly over the ocean for ten days without landing, on about forty minutes of sleep a day.
-And when it finally gets home? It sleeps for more than twelve hours a day. (pause 1.0 music)
-So put the car keys down. And tonight, when your eyes get heavy, and your thumb wants one more video...
-[softly] don't fight it. That's your body, calling you home.
-How many hours did you sleep last night? Just write the number below. And subscribe, so the next story finds you... after you've slept.
+[amazed] There's a bird that can fly over the ocean for ten days without landing, and up there it sleeps about forty minutes a day.
+Then it gets home, and it sleeps more than twelve hours a day. And nobody calls it lazy. (pause 1.0 music)
+So put the car keys back, and get your phone out of the fridge.
+[warm] And tonight, when your eyes are closing and you want to watch one more video, just go to bed. The video will still be there tomorrow.
+How many hours did you sleep last night? Just write the number below. And subscribe before you go to sleep.
 Next time: what if every Indian in the Gulf came home tomorrow?... But that story... is for the next What If.
