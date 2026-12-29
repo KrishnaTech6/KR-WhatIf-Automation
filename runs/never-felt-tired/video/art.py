@@ -50,14 +50,14 @@ def label(s, when, x=W / 2, y=130, size=64, color="cream", until=None):
     return f
 
 
-def src(s):
+def src(s, x=60):
     """Small source strip bottom-left (the proof on screen)."""
     def f(c, t, t0):
         p = span(t, t0 + 0.3, t0 + 0.8)
         if p > 0:
-            w = text_w(s, font("bold", 28))
-            c.drawRRect(rr(60, 992, 110 + w, 1048, 16), paint("space", 0.78 * p))
-            text(c, s, 85, 1030, font("bold", 28), p, align="left")
+            w = text_w(s, font("bold", 31))
+            c.drawRRect(rr(x, 990, x + 54 + w, 1050, 16), paint("space", 0.78 * p))
+            text(c, s, x + 27, 1031, font("bold", 31), p, align="left")
     return f
 
 
@@ -136,7 +136,7 @@ def fridge_inside(c, w, h, t, reach=1.0, clock_hm=(4, 7), who="happy", vertical=
         x0 = w * (0.12 + i * 0.16)
         c.drawRRect(rr(x0, h * 0.02, x0 + w * 0.15, h * (0.2 if vertical else 0.24), 10), cabinet)
         c.drawCircle(x0 + w * 0.13, h * 0.17, 6, paint("#4A3488"))
-    cx, cy, cr = (w * 0.74, h * 0.27, w * 0.095) if vertical else (w * 0.755, h * 0.33, h * 0.105)
+    cx, cy, cr = (w * 0.74, h * 0.27, w * 0.095) if vertical else (w * 0.80, h * 0.24, h * 0.10)
     glow(c, cx, cy, cr * 2.2, "gold", 0.25)
     clock(c, cx, cy, cr, *clock_hm)
     shelf = h * (0.70 if vertical else 0.80)
@@ -237,12 +237,13 @@ CELLS = [(-0.42, -0.10), (-0.25, -0.28), (-0.05, -0.36), (0.18, -0.34), (0.38, -
          (-0.12, -0.06), (-0.32, 0.12), (-0.08, 0.18), (0.14, 0.24), (0.26, -0.10), (-0.18, 0.02), (0.02, 0.06), (0.40, 0.22)]
 
 
-def brain(c, x, y, h, t, off=(), p=0.0, night=0.0, a=1.0, zz=True):
+def brain(c, x, y, h, t, off=(), p=0.0, night=0.0, a=1.0, zz=True, flip=False):
     """The brain with little lights on it. `off` = indices whose light goes out as p -> 1 (a patch dozing off)."""
     glow(c, x, y, h * 0.95, ICE, 0.28 * a * (1 - 0.6 * night))
-    st(c, "brain", x, y, h, border=0, a=a)
+    st(c, "brain", x, y, h, border=0, a=a, flip=flip)                      # the picture has the cerebellum on the right; flip = facing right
+    f = -1 if flip else 1
     for i, (u, v) in enumerate(CELLS):
-        cx, cy = x + u * h, y + v * h
+        cx, cy = x + f * u * h, y + v * h
         on = 1.0 - (p if i in off else 0.0)
         on *= 1 - night
         if on < 0.98:
@@ -252,11 +253,11 @@ def brain(c, x, y, h, t, off=(), p=0.0, night=0.0, a=1.0, zz=True):
             c.drawCircle(cx, cy, h * 0.05, soft("#FFE9A8", on * tw * a, h * 0.03))
             c.drawCircle(cx, cy, h * 0.022, paint("#FFF8DC", on * a))
     if zz and off and p > 0.5:
-        ox = x + sum(CELLS[i][0] for i in off) / len(off) * h
+        ox = x + f * sum(CELLS[i][0] for i in off) / len(off) * h
         oy = y + sum(CELLS[i][1] for i in off) / len(off) * h
         for k in range(3):
             q = (t * 0.45 + k / 3) % 1
-            text(c, "z", ox + h * (0.06 + 0.22 * q), oy - h * 0.45 * q, font("extrabold", h * (0.09 + 0.08 * q)), (p - 0.5) * 2 * math.sin(math.pi * q) * a, color=ICE)
+            text(c, "z", ox + h * (0.06 + 0.22 * q), oy - h * 0.45 * q, font("extrabold", h * (0.15 + 0.10 * q)), (p - 0.5) * 2 * math.sin(math.pi * q) * a, color=ICE)
 
 
 def awake_head(c, x, y, s, t, off=(), p=0.0, night=0.0, eye=1.0):
@@ -265,7 +266,7 @@ def awake_head(c, x, y, s, t, off=(), p=0.0, night=0.0, eye=1.0):
     glow(c, x, y, 420 * s, "teal", 0.35)
     c.drawPath(pth, paint("#1C1140"))
     c.drawPath(pth, paint("teal", 0.8, stroke=6 * s))
-    brain(c, x - 20 * s, y - 70 * s, 215 * s, t, off, p, night)
+    brain(c, x - 4 * s, y - 78 * s, 190 * s, t, off, p, night, flip=True)
     ex, ey = x + 118 * s, y + 18 * s                                    # the open eye
     blink = 1.0 if ((t + 1.4) % 3.7) > 0.12 else 0.15
     c.drawOval(skia.Rect(ex - 30 * s, ey - 24 * s * eye * blink, ex + 30 * s, ey + 24 * s * eye * blink), paint("cream"))
@@ -403,11 +404,11 @@ def held_rider(c, x, y, s, t, a=1.0, sag=1.0, jersey="teal"):
         c.drawPath(skia.Path().moveTo(hx + sg * 14, hy).lineTo(hx + kx, hy + 62), paint("#241A48", a, stroke=42)); c.drawPath(skia.Path().moveTo(hx + kx, hy + 62).lineTo(hx + fx, -14), paint(SKIN, a, stroke=28)); c.drawLine(hx + fx - 6, -10, hx + fx + 28, -4, paint("cream", a, stroke=17))
     sy = hy - 108
     for sg in (-1, 1):                                                    # arms hung over their shoulders
-        c.drawPath(skia.Path().moveTo(hx + sg * 26, sy + 6).lineTo(sg * 132, -262), paint(SKIN, a, stroke=27)); c.drawPath(skia.Path().moveTo(sg * 132, -262).lineTo(sg * 162, -206), paint(SKIN, a, stroke=24)); c.drawCircle(sg * 164, -200, 16, paint(SKIN, a))
+        c.drawPath(skia.Path().moveTo(hx + sg * 26, sy + 6).lineTo(sg * 132, -262), paint(SKIN, a, stroke=27)); c.drawLine(hx + sg * 22, sy + 8, hx + sg * 76, sy - 14, paint(jersey, a, stroke=40)); c.drawPath(skia.Path().moveTo(sg * 132, -262).lineTo(sg * 162, -206), paint(SKIN, a, stroke=24)); c.drawCircle(sg * 164, -200, 16, paint(SKIN, a))
     c.drawLine(hx, sy + 8, hx, hy - 4, paint(jersey, a, stroke=80))
     c.save(); c.translate(hx + 14, sy - 36); c.rotate(38 + 3 * math.sin(t * 2))
     c.drawCircle(0, 0, 38, paint(SKIN, a))
-    hel = skia.Path(); hel.moveTo(-48, -6); hel.cubicTo(-48, -62, 42, -66, 48, -10); hel.close(); c.drawPath(hel, paint("gold", a)); c.drawLine(-28, -34, 24, -38, paint(INK, 0.5 * a, stroke=5))
+    hel = skia.Path(); hel.moveTo(-48, -6); hel.cubicTo(-48, -62, 42, -66, 48, -10); hel.close(); c.drawPath(hel, paint("gold", a)); [c.drawLine(-34 + k * 6, -14 - k * 13, 32 - k * 4, -18 - k * 13, paint(INK, 0.6 * a, stroke=6)) for k in range(3)]; c.drawLine(-20, -4, -6, 32, paint(INK, a, stroke=4))
     for q in (4, 24):
         c.drawArc(skia.Rect(q - 8, 0, q + 8, 13), 10, 160, False, paint(INK, a, stroke=4))                  # eyes shut, worn out
     c.drawOval(skia.Rect(8, 20, 23, 31), paint(INK, a)); c.restore()
@@ -449,7 +450,7 @@ def house(c, x, y, s, t, a=1.0):
 # ---------------------------------------------------------------- the rat
 def rat_reach(c, w, h, t, off, reach, miss, vertical=False, s=1.0):
     """A wide-awake rat behind a slot, paw going for a pellet. off 0..1: the patch in its brain goes dark; miss 0..1: the paw lands short."""
-    cx, cy = (w * 0.42, h * 0.47) if vertical else (w * 0.33, h * 0.62)
+    cx, cy = (w * 0.435, h * 0.47) if vertical else (w * 0.33, h * 0.62)
     rh = 620 * s if vertical else 620 * s
     gy = cy + rh * 0.42
     c.drawRect(skia.Rect(0, gy, w, h), paint("#221346")); c.drawRect(skia.Rect(0, gy, w, gy + 6), paint("teal", 0.7))
@@ -457,7 +458,7 @@ def rat_reach(c, w, h, t, off, reach, miss, vertical=False, s=1.0):
     # paw (behind the body, so it grows out of the chest) and pellet
     px, py = cx + rh * (0.62 if vertical else 0.74), gy - 30
     sx, sy = cx + rh * 0.22, cy + rh * 0.12
-    tx, ty = sx + (px + rh * 0.02 * miss - sx) * reach, sy + (py - sy - miss * rh * 0.15) * reach
+    tx, ty = sx + (px + rh * (0.17 if not vertical else 0.12) * miss - sx) * reach, sy + (py - sy - miss * rh * 0.05) * reach
     if reach > 0.02:
         ex, ey = (sx + tx) / 2 - 6, (sy + ty) / 2 + rh * 0.075 * min(1, reach * 2)          # elbow
         for col_, wd in (("#5E8C8C", 62 * s), ("#B4BBB6", 48 * s)):
@@ -471,7 +472,7 @@ def rat_reach(c, w, h, t, off, reach, miss, vertical=False, s=1.0):
     c.drawLine(hx, hy, lx - lr * 0.6, ly + lr * 0.7, paint("cream", 0.6, stroke=5)); c.drawCircle(hx, hy, 12, paint("cream"))
     c.drawCircle(lx, ly, lr + 12, soft("space", 0.6, 20)); c.drawCircle(lx, ly, lr, paint("#1A1038"))
     c.save(); c.clipPath(skia.Path().addCircle(lx, ly, lr), doAntiAlias=True)
-    brain(c, lx, ly + 6, lr * 1.18, t, off=(3, 4, 12, 6), p=off); c.restore()
+    brain(c, lx, ly + 6, lr * 1.18, t, off=(1, 2, 8), p=off, flip=True); c.restore()
     c.drawCircle(lx, ly, lr, paint("cream", stroke=9))
     # pellet
     c.drawOval(skia.Rect(px - 104, gy - 14, px + 104, gy + 24), paint("#3A2368")); c.drawCircle(px, py - 20, 60, soft("gold", 0.45, 24))
@@ -585,3 +586,17 @@ def thought(c, x, y, r, p, draw):
     if p <= 0:
         return
     c.save(); c.translate(x, y); c.scale(p, p); c.drawCircle(0, 0, r + 8, soft("space", 0.5, 14)); c.drawCircle(0, 0, r, paint("cream")); draw(c); c.restore()
+
+
+def car_key(c, x, y, s, t, a=1.0):
+    """A car key with its fob on a ring, swinging."""
+    c.save(); c.translate(x, y); c.rotate(7 * math.sin(t * 3)); c.scale(s, s)
+    c.drawCircle(0, 0, 34, paint("#E9E3F4", a, stroke=9))
+    c.save(); c.rotate(14); c.drawRRect(rr(-17, 26, 17, 96, 8), paint("#20242E", a)); c.drawRect(skia.Rect(-10, 92, 10, 232), paint("#C9CDD8", a))
+    for k in range(5):
+        c.drawRect(skia.Rect(10, 120 + k * 22, 20 - (k % 2) * 6, 132 + k * 22), paint("#C9CDD8", a))
+    c.restore()
+    c.save(); c.rotate(-24); c.drawRRect(rr(-46, 34, 46, 186, 30), paint("#20242E", a)); c.drawRRect(rr(-46, 34, 46, 186, 30), paint("cream", 0.5 * a, stroke=4))
+    for k, cc in enumerate(("#3F8F4B", "#D9402F")):
+        c.drawCircle(0, 76 + k * 48, 17, paint(cc, a))
+    c.restore(); c.restore()

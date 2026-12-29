@@ -28,11 +28,11 @@ def tally(c, t, t0):
 def s_doze(c, t, t0):
     explainer_bg(c, t)
     td = T(HK, "dozed")
-    awake_head(c, 640, 560, 1.32, t, off=(3, 4, 12, 6), p=span(t, td - 0.1, td + 0.5))
+    awake_head(c, 640, 560, 1.32, t, off=(1, 2, 8), p=span(t, td - 0.1, td + 0.5))
     big_text(c, "EYES: OPEN", 1410, 440, 76, span(t, T(HK, "small") - 0.2, T(HK, "small") + 0.3), "cream")
     big_text(c, "THIS PART: ASLEEP", 1410, 570, 76, span(t, td, td + 0.4), ICE)
     if t > td:
-        p = ease(span(t, td, td + 0.5)); c.drawLine(1010, 545, 1010 - 262 * p, 545 - 110 * p, paint(ICE, 0.95, stroke=6)); c.drawCircle(1010 - 262 * p, 545 - 110 * p, 11, paint(ICE))
+        p = ease(span(t, td, td + 0.5)); c.drawLine(1010, 545, 1010 - 322 * p, 545 - 138 * p, paint(ICE, 0.95, stroke=6)); c.drawCircle(1010 - 322 * p, 545 - 138 * p, 11, paint(ICE))
 
 
 def night_card(value, name, draw):
@@ -57,7 +57,9 @@ def s_sand(c, t, t0):
     for i, (s, x) in enumerate((("MORNING", 330), ("NIGHT", 1590))):
         w = T(N1, "all") if i == 0 else T(N1, "day")
         text(c, s, x, 960, font("bold", 44), span(t, w - 0.3, w + 0.2), color="sand")
-    c.drawCircle(330, 860, 44, paint("gold", span(t, T(N1, "all") - 0.3, T(N1, "all") + 0.2)))
+    sa = span(t, T(N1, "all") - 0.3, T(N1, "all") + 0.2); c.drawCircle(330, 860, 38, paint("gold", sa))
+    for k in range(10):
+        an = k * math.tau / 10 + t * 0.2; c.drawLine(330 + math.cos(an) * 50, 860 + math.sin(an) * 50, 330 + math.cos(an) * 68, 860 + math.sin(an) * 68, paint("gold", sa, stroke=8))
     st(c, "moon", 1590, 860, 100, border=0, a=span(t, T(N1, "day") - 0.3, T(N1, "day") + 0.2))
 
 
@@ -67,12 +69,12 @@ def s_curtain(c, t, t0):
     th, ts = T(N1, "hides"), T(N1, "still")
     grow = 0.62 + 0.26 * span(t, ts - 0.4, T(N1, "feel") + 0.5)
     sand_brain(c, 960, 590, 560, t, grow)
-    slide = ease(span(t, th - 0.5, th + 0.2)) * (1 - ease(span(t, T(N1, "in", 3) - 0.2, ts)))
+    slide = ease(span(t, th - 0.5, th + 0.2)) * (1 - 0.34 * ease(span(t, T(N1, "in", 3) - 0.2, ts)))
     x0 = -1520 + slide * 1520
     c.drawRRect(rr(x0 + 480, 210, x0 + 1440, 960, 40), paint("#3B2116", 0.97))
     c.drawRRect(rr(x0 + 480, 210, x0 + 1440, 960, 40), paint("gold", 0.8, stroke=6))
     st(c, "cup", x0 + 960, 560, 420, border=0)
-    text(c, "HIDDEN FOR A FEW HOURS", x0 + 960, 890, font("extrabold", 52), 1.0)
+    text(c, "HIDDEN FOR A FEW HOURS", x0 + 960, 890, font("extrabold", 52), 1 - span(t, T(N1, "in", 3) - 0.2, ts))
     big_text(c, "STILL PILING UP", W / 2, 150, 88, span(t, ts, ts + 0.4), "#D9B8FF")
     big_text(c, "YOU JUST CAN'T FEEL IT", W / 2, 1010, 60, span(t, T(N1, "just", 2), T(N1, "just", 2) + 0.4), "gold")
 
@@ -96,6 +98,19 @@ def s_months(c, t, t0):
         c.restore()
     big_text(c, "4 EXTRA MONTHS A YEAR", W / 2, 200, 88, span(t, tf, tf + 0.4), "gold")
     text(c, "8 hours × 365 nights = 122 full days", W / 2, 930, font("bold", 48), span(t, T(N1, "months") - 0.1, T(N1, "months") + 0.4), color="sand")
+
+
+def send(c, t, t0):
+    """Something silly: one tap on SEND."""
+    ts = T(N1, "silly"); p = back_out(span(t, T(N1, "because") - 0.1, T(N1, "because") + 0.3)); hit = span(t, ts - 0.05, ts + 0.1) * (1 - 0.6 * span(t, ts + 0.1, ts + 0.3))
+    if p <= 0:
+        return
+    c.save(); c.translate(540, 420); c.scale(p, p)
+    c.drawRRect(rr(-400, -190, 400, 210, 34), soft("space", 0.7, 18)); c.drawRRect(rr(-400, -190, 400, 210, 34), paint("cream"))
+    text(c, "To: Boss", -350, -110, font("bold", 44), align="left", color="#4A3488"); text(c, "Here's the file!", -350, -30, font("extrabold", 58), align="left", color=INK)
+    c.save(); c.translate(230, 110); c.scale(1 - 0.12 * hit, 1 - 0.12 * hit); c.drawRRect(rr(-130, -52, 130, 52, 52), paint("coral" if t < ts else "teal")); text(c, "SEND" if t < ts else "SENT", 0, 18, font("extrabold", 50)); c.restore()
+    c.drawCircle(300, 150, 34 + 60 * hit, paint("coral", 0.5 * (1 - hit) if t > ts - 0.05 else 0.0, stroke=8))
+    text(c, "3:58 AM", -350, 140, font("extrabold", 58), align="left", color="#B23A2A"); c.restore()
 
 
 def s_think(c, t, t0):
@@ -132,8 +147,8 @@ def s_week(c, t, t0):
         text(c, d, x, 290, font("extrabold", 52), 1.0, color="gold" if fri else "cream")
         if i:
             c.drawLine(x - 154, 230, x - 154, 880, paint("cream", 0.15, stroke=3))
-        c.drawRRect(rr(x - 124, 500, x + 124, 620, 14), paint("#4A3488")); text(c, "9 to 6", x, 574, font("bold", 38), 0.8)
-    for when, y, lab in ((tm, 340, "12 AM"), (t5, 700, "5 AM")):
+        c.drawRRect(rr(x - 124, 650, x + 124, 860, 14), paint("#4A3488")); text(c, "9 to 6", x, 770, font("bold", 38), 0.8)
+    for when, y, lab in ((tm, 322, "12 AM"), (t5, 478, "5 AM")):
         p = back_out(span(t, when - 0.1, when + 0.25))
         if p > 0:
             c.save(); c.translate(344 + 4 * 308, y + 60); c.scale(p, p)
@@ -165,7 +180,7 @@ def paper90(c, t, t0):
     q = back_out(span(t, tn - 0.15, tn + 0.15))
     if q > 0:
         c.save(); c.translate(0, 0); c.scale(q, q); text(c, "90 HOURS A WEEK", 0, 30, font("extrabold", 104), p, color="#B23A2A"); c.restore()
-    text(c, "asked for by the head of one of India's biggest companies", 0, 150, font("semibold", 36), p, color=INK)
+    text(c, "asked for by the head of one of India's biggest companies", 0, 150, font("semibold", 33), p, color=INK)
     c.restore()
 
 
@@ -189,6 +204,10 @@ def s_taken(c, t, t0):
 
 
 # ---------------------------------------------------------------- NIGHT FIVE
+def nightgrade(c, t, t0):
+    c.drawRect(skia.Rect(0, 0, W, H), paint("#0B1238", 0.52)); glow(c, 1500, 150, 700, "gold", 0.12)
+
+
 def s_friends(c, t, t0):
     """You and three friends racing through the city at night; you pull ahead without trying."""
     night_sky(c, W, H, t); glow(c, 330, 210, 300, "cream", 0.25); st(c, "moon", 330, 210, 150, border=0)
@@ -285,7 +304,7 @@ def like(c, t, t0):
     p = back_out(span(t, tl - 0.15, tl + 0.25))
     if p > 0:
         c.save(); c.translate(1380, 330); c.scale(p, p); pill(c, 40, 0, 1.9, "      LIKE", "coral")
-        c.drawRRect(rr(-118, -8, -92, 38, 6), paint("cream")); th = skia.Path(); th.moveTo(-84, 38); th.lineTo(-84, -6); th.lineTo(-62, -44); th.quadTo(-44, -46, -48, -22); th.lineTo(-52, -8); th.lineTo(-22, -8); th.quadTo(-10, 0, -18, 14); th.lineTo(-28, 38); th.close(); c.drawPath(th, paint("cream")); c.restore()
+        c.translate(34, -2); c.drawRRect(rr(-118, -8, -92, 38, 6), paint("cream")); th = skia.Path(); th.moveTo(-84, 38); th.lineTo(-84, -6); th.lineTo(-62, -44); th.quadTo(-44, -46, -48, -22); th.lineTo(-52, -8); th.lineTo(-22, -8); th.quadTo(-10, 0, -18, 14); th.lineTo(-28, 38); th.close(); c.drawPath(th, paint("cream")); c.restore()
 
 
 # ---------------------------------------------------------------- NIGHT ELEVEN
@@ -314,13 +333,13 @@ def forget(c, t, t0):
     """Words fall off his notes."""
     tf = T(N11, "forgetting")
     c.drawRRect(rr(180, 200, 900, 780, 16), paint("cream", 0.95 * span(t, t0, t0 + 0.4)))
-    words = ("my locker number", "what day it is", "what I just said", "why I came here", "her name")
+    words = ("what day it is", "what I was saying", "where I put it", "why I came here", "what comes next")
     for i, w_ in enumerate(words):
         y = 300 + i * 100; q = span(t, tf - 1.0 + i * 0.28, tf - 0.7 + i * 0.28)
         c.drawLine(240, y + 18, 840, y + 18, paint("#9FB6D6", 0.8, stroke=3))
-        text(c, w_, 250, y, font("bold", 50), (1 - 0.72 * q) * span(t, t0, t0 + 0.4), align="left", color=INK)
+        text(c, w_, 250, y, font("bold", 50), (1 - 0.35 * q) * span(t, t0, t0 + 0.4), align="left", color=INK)
         if q > 0:
-            c.drawLine(240, y - 16, 240 + (text_w(w_, font("bold", 50)) + 24) * ease(q), y - 16, paint("coral", stroke=9))
+            c.drawLine(240, y - 16, 240 + (text_w(w_, font("bold", 50)) + 24) * ease(q), y - 16, paint("coral", stroke=5))
     label("DAY 5", T(N11, "day"), x=540, y=150, size=76, color="gold")(c, t, t0)
 
 
@@ -364,6 +383,15 @@ def knows(c, t, t0):
     text(c, "TRUCK DRIVER", 460, 675, font("extrabold", 44), color="gold")
 
 
+def great(c, t, t0):
+    """Your own dial is stuck on AWAKE. And there go the car keys."""
+    c.drawRRect(rr(90, 170, 830, 700, 40), paint("space", 0.80))
+    gauge(c, 460, 540, 290, 0.10 + 0.008 * math.sin(t * 7), "AWAKE", "SLEEPY"); text(c, "YOU", 460, 675, font("extrabold", 48), color="gold")
+    p = back_out(span(t, T(N11, "car") - 0.25, T(N11, "car") + 0.15))
+    if p > 0:
+        c.save(); c.translate(1480, 560); c.scale(p, p); c.drawCircle(0, 110, 260, paint("space", 0.80)); car_key(c, 0, -10, 1.25, t); c.restore()
+
+
 def s_drivers(c, t, t0):
     c.drawRect(skia.Rect(0, 0, W, H), paint("deep", 0.72))
     tk = T(N11, "keep")
@@ -397,7 +425,7 @@ def s_score(c, t, t0):
     pa = paint("coral", pl, stroke=8); pa.setPathEffect(skia.DashPathEffect.Make([26, 18], 0)); c.drawLine(x0, y1 - 40, x1 + 60, y1 - 40, pa)
     label("AWAKE ALL NIGHT", ta - 0.5, x=600, y=y1 - 70, size=46, color="coral")(c, t, t0)
     p = ease(span(t, t0 + 0.2, ta - 0.2))
-    pts = [(x0 + (x1 - x0) * i / 14, y0 + (y1 - 40 - y0) * (i / 14) ** 0.85 + (10 * math.sin(i * 2.4) if 0 < i < 14 else 0)) for i in range(15)]
+    pts = [(x0 + (x1 - x0) * i / 14, y0 + (y1 - 40 - y0) * (i / 14) ** 0.85 ) for i in range(15)]
     path = skia.Path(); path.moveTo(*pts[0]); n = p * 14
     for i in range(1, 15):
         if n >= i:
@@ -409,7 +437,7 @@ def s_score(c, t, t0):
         if n >= i:
             c.drawCircle(*pts[i], 13, paint("cream"))
     text(c, "NIGHT 1", x0 + 60, y1 + 120, font("bold", 38)); text(c, "NIGHT 14", x1, y1 + 120, font("bold", 38), span(p, 0.8, 1))
-    src("48 people · Van Dongen et al., Sleep, 2003")(c, t, t0)
+    src("Illustration of the trend · 48 people · Van Dongen et al., Sleep, 2003")(c, t, t0)
 
 
 def s_gauge(c, t, t0):
@@ -445,8 +473,8 @@ def s_india(c, t, t0):
         lit = 1.0 if awake else 1 - span(q, rank[i] * 0.8, rank[i] * 0.8 + 0.2)
         c.drawRect(skia.Rect(x - 6, y - 7, x + 6, y + 7), paint("gold" if awake else "#FFE9A8", 0.25 + 0.75 * lit) if lit > 0.05 else paint("#4A3488", 0.8))
     big_text(c, f"{46 * ease(q):.0f}%", 1520, 520, 190, span(t, ta - 0.3, ta), "gold")
-    text(c, "sleep less than 6 hours", 1520, 610, font("bold", 46), span(t, ta + 0.3, ta + 0.7)); text(c, "without waking up", 1520, 670, font("bold", 46), span(t, ta + 0.5, ta + 0.9))
-    src("19,998 answers · LocalCircles, 2026")(c, t, t0)
+    text(c, "of those who answered sleep", 1520, 610, font("bold", 46), span(t, ta + 0.3, ta + 0.7)); text(c, "under 6 hours unbroken", 1520, 670, font("bold", 46), span(t, ta + 0.5, ta + 0.9))
+    src("19,998 answers · LocalCircles, 2026", x=1230)(c, t, t0)
 
 
 # ---------------------------------------------------------------- HOME
@@ -491,7 +519,7 @@ def s_nest(c, t, t0):
         a = rng(i, 1) * math.pi; c.drawLine(560 + math.cos(a) * 210 * rng(i, 2), 690 - rng(i, 3) * 46, 560 + math.cos(a + 0.7) * 240, 662 + rng(i, 5) * 34, paint("#8A5A34" if i % 2 else "#B07B45", stroke=9))
     br = 1 + 0.02 * math.sin(t * 1.6)                                     # the bird asleep: a round dark body, head tucked in
     p = skia.Path(); p.moveTo(380, 640); p.cubicTo(400, 640 - 190 * br, 640, 640 - 230 * br, 720, 630); p.cubicTo(700, 690, 420, 690, 380, 640); p.close()
-    c.drawPath(p, paint("#0D0A1C")); c.drawPath(p, paint("gold", 0.6, stroke=5)); c.drawPath(skia.Path().moveTo(390, 640).lineTo(250, 700).lineTo(330, 690).lineTo(280, 740).lineTo(440, 670).close(), paint("#0D0A1C"))
+    c.drawPath(p, paint("#0D0A1C")); c.drawPath(p, paint("gold", 0.95, stroke=9)); c.drawPath(skia.Path().moveTo(390, 640).lineTo(250, 700).lineTo(330, 690).lineTo(280, 740).lineTo(440, 670).close(), paint("#0D0A1C"))
     c.drawCircle(640, 520, 50, paint("#17122E")); c.drawArc(skia.Rect(630, 508, 664, 528), 0, 180, False, paint("cream", stroke=5)); c.drawPath(skia.Path().moveTo(600, 548).quadTo(560, 590, 520, 586), paint("#C9CDD8", stroke=13))
     for k in range(3):
         q = (t * 0.3 + k / 3) % 1; text(c, "z", 700 + 130 * q, 440 - 230 * q, font("extrabold", 56 + 60 * q), math.sin(math.pi * q), color=ICE)
@@ -509,6 +537,9 @@ def s_fridge_out(c, t, t0):
     s = fridge_inside(c, W, H, t, who="shocked" if t < ph - 0.2 else "happy", clock_hm=(4, 31))
     base = s + 60
     milk(c, W * 0.80, base, 420); jar(c, W * 0.275, base, 200, "#C0563B"); bowl(c, W * 0.9, base + 30, 200); tomato(c, W * 0.355, base + 46, 48); tomato(c, W * 0.40, base + 60, 40)
+    tk = T(HM, "keys"); kd = span(t, tk - 0.35, tk + 0.05)                     # keys first: dropped back on the shelf
+    if kd > 0:
+        c.save(); c.translate(W * 0.565, base + 34 - 420 * (1 - ease(kd))); c.rotate(96); car_key(c, 0, 0, 0.62, 0.0); c.restore()
     x, y = W * 0.665 + 6 * up, base + 6 - 250 * up
     sx, sy = W * 0.47 + 205, s - 40
     if up > 0:                                                            # his arm reaches in and lifts it out
@@ -585,7 +616,7 @@ def SHOTS():
         (T(N1, "but") - 0.12, layer(clip("guitar_b", start=2.0), c4("+8 HOURS, EVERY NIGHT", T(N1, "eight") - 0.1, y=150, size=68, color="gold")), "cut"),
         (T(N1, "thats") - 0.12, s_months, "cut"),
         (T(N1, "so") - 0.15, s_think, "fade"),
-        (T(N1, "you", 4) - 0.12, clip("type_b", start=0.5, rate=0.8), "cut"),
+        (T(N1, "you", 4) - 0.12, layer(clip("tv_b", start=14.0), send), "cut"),
         # night three
         (B(N3) - 0.55, night_card("NIGHT 3", "The boss", lambda c, t: phone(c, 0, 105, 210, t, rot=6, buzz=1.0, line="4:00")), "iris"),
         (T(N3, "you") - 0.12, layer(clip("type_b", start=7.0), c4("4:00 AM", T(N3, "four") - 0.1, x=400, y=170, size=84, color="gold")), "fade"),
@@ -599,8 +630,8 @@ def SHOTS():
         # night five
         (B(N5) - 0.6, night_card("NIGHT 5", "The race", lambda c, t: cyclist(c, 0, 100, 0.42, t)), "iris"),
         (T(N5, "you") - 0.12, s_friends, "fade"),
-        (T(N5, "and", 2) - 0.12, layer(clip("legs_b", start=0.5), c4("LEGS: NO PAIN", T(N5, "dont") - 0.1, x=1440, y=170, size=66, color="gold")), "cut"),
-        (T(N5, "scientists") - 0.15, clip("micro", start=1.0), "cut"),
+        (T(N5, "and", 2) - 0.12, layer(clip("legs_b", start=0.5), nightgrade, c4("LEGS: NO PAIN", T(N5, "dont") - 0.1, x=1440, y=170, size=66, color="gold")), "cut"),
+        (T(N5, "scientists") - 0.15, layer(clip("legs_a", start=0.5), c4("A REAL EXPERIMENT", T(N5, "tried") - 0.1, x=W / 2, y=150, size=72, color="gold")), "cut"),
         (T(N5, "they") - 0.12, s_inject, "cut"),
         (T(N5, "and", 3) - 0.12, layer(clip("race_a", start=6.0), c4("FASTER THAN NORMAL", T(N5, "faster") - 0.1, x=1300, y=960, size=64, color="gold")), "cut"),
         (T(N5, "but") - 0.12, s_track, "cut"),
@@ -613,15 +644,15 @@ def SHOTS():
         (T(N11, "youre") - 0.12, layer(clip("fridge_c", start=11.0, focus=0.75), c4("WHERE'S MY PHONE?", T(N11, "looking") - 0.1, x=560, y=880, size=60)), "fade"),
         (T(N11, "somebodys") - 0.15, s_1964, "cut"),
         (T(N11, "a") - 0.12, layer(clip("study_tired", start=0.0, rate=0.9), c4("17 YEARS OLD", T(N11, "seventeenyearold") - 0.1, x=560, y=170, size=66, color="gold"), src("Reconstruction · 264 hours awake, San Diego, 1964 · NPR")), "cut"),
-        (T(N11, "by") - 0.12, layer(clip("study_tired", start=3.4, rate=0.7), forget), "cut"),
+        (T(N11, "by") - 0.12, layer(clip("study_tired", start=3.4, rate=0.7), forget, src("Reconstruction · the list is an illustration")), "cut"),
         (T(N11, "years") - 0.15, clip("micro", start=9.0), "fade"),
         (T(N11, "just") - 0.12, s_rat_ok, "cut"),
         (T(N11, "but", 1) - 0.12, s_cells, "cut"),
         (T(N11, "and", 3) - 0.12, s_rat_miss, "cut"),
         (T(N11, "in", 5) - 0.15, clip("truck_in1", start=0.0), "fade"),
         (T(N11, "the", 7) - 0.12, layer(clip("truck_in1", start=4.0), s_drivers), "cut"),
-        (T(N11, "but", 2) - 0.12, layer(clip("kolkata_night", start=4.0), knows), "cut"),
-        (T(N11, "you") - 0.12, clip("carkey", start=0.0, rate=0.5, push=(1.0, 1.03)), "cut"),
+        (T(N11, "but", 2) - 0.12, layer(clip("truck_v1", start=10.5), knows), "cut"),
+        (T(N11, "you") - 0.12, layer(clip("carkey", start=0.0, rate=0.5, push=(1.0, 1.03)), great), "cut"),
         # the twist
         (B(TW) - 0.3, layer(clip("india_homes_night", rate=0.45), c4("THIS ONE COULD BE YOU", T(TW, "could") - 0.1, size=72, color="gold")), "fade"),
         (T(TW, "scientists") - 0.15, layer(clip("lamp_b", start=0.3), nights14), "fade"),

@@ -3,8 +3,8 @@ from art import *  # noqa: F401,F403
 from krwi.vertical import native, vclip, vbig, vbg  # noqa: F401
 from krwi.ctx import VW, VH
 
-HOOK = {"short": "AWAKE? NOT FULLY.", "reel": "ALL 8 NEEDED HELP"}
-SUB = {"short": "one part of the brain is asleep", "reel": "just to stand up after a race"}
+HOOK = {"short": "AWAKE? NOT FULLY.", "reel": "TIRED SIGNAL: BLOCKED"}
+SUB = {"short": "one part of the brain is asleep", "reel": "after the race, all 8 needed help to stand"}
 FIX = {"three": "3", "half": "HALF"}
 CAPTIONS = "standard"                        # the last video's verticals were bold
 CX = VW / 2
@@ -27,7 +27,7 @@ def v_head(line=None, when=0.0):
     def f(c, t, t0):
         night(c, t)
         p = 1.0 if t0 == 0.0 or t > 47 else span(t, when - 0.1, when + 0.4)
-        awake_head(c, 500, 800, 1.85, t, off=(3, 4, 12, 6), p=p)
+        awake_head(c, 500, 800, 1.85, t, off=(1, 2, 8), p=p)
         if line:
             vl(line, when, y=330, size=56)(c, t, t0)
     return f
@@ -70,9 +70,9 @@ def v_drivers(vt):
         th = vt.T("half")
         for i in range(10):
             on = span(t, th - 0.1 + (i // 2) * 0.14, th + 0.2 + (i // 2) * 0.14) if i % 2 == 0 else 0
-            driver_icon(c, 220 + (i % 4 if i < 8 else i - 7 + 0.0) * 213, 500 + (i // 4) * 275, 1.3, on, t, i)
+            driver_icon(c, 220 + (i % 4 if i < 8 else i - 7 + 0.0) * 213, 470 + (i // 4) * 262, 1.25, on, t, i)
         vl("HALF SAY THEY DRIVE SLEEPY", th - 0.1, y=300, size=54, color="gold")(c, t, t0)
-        text(c, "SaveLIFE Foundation survey, 10 Indian cities, 2020", CX, 1215, font("bold", 32), span(t, t0, t0 + 0.4), color="sand")
+        text(c, "SaveLIFE Foundation survey, 10 Indian cities, 2020", CX, 1205, font("bold", 32), span(t, t0, t0 + 0.4), color="sand")
     return f
 
 
@@ -84,6 +84,11 @@ def v_gauge(vt):
         big_text(c, "THEY CAN FEEL IT", CX, 350, 84, span(t, t0 + 0.1, t0 + 0.4) * (1 - span(t, tw - 0.2, tw)))
         big_text(c, "WHAT IF YOU", CX, 300, 88, span(t, tw, tw + 0.3)); big_text(c, "NEVER COULD?", CX, 400, 88, span(t, tn - 0.1, tn + 0.3), "gold")
     return f
+
+
+def v_end_short(c, t, t0):
+    night(c, t); draw_logo(c, CX, 720, 1.15, span(t, t0, t0 + 1.2), t)
+    vl("FULL VIDEO ON THE CHANNEL", t0 + 0.2, y=300, size=58, color="gold")(c, t, t0)
 
 
 def plan_short(vt):
@@ -99,6 +104,7 @@ def plan_short(vt):
         native(T_("now") - 0.15, layer_v(vclip("truck_v1", start=9.0), vl("3:00 AM", T_("three", 1) - 0.1, size=96, color="gold"))),
         native(T_("about", 2) - 0.12, layer_v(vclip("truck_in1", start=0.0, focus=0.35), v_drivers(vt))),
         native(T_("and", 6) - 0.12, v_gauge(vt)),
+        native(T_("that", 3) - 0.12, v_end_short),
         native(T_("and", 7) - 0.1, v_head()),
     ]
 
@@ -106,11 +112,11 @@ def plan_short(vt):
 # ---------------------------------------------------------------- REEL
 def v_held(c, t, t0):
     sunset(c, VW, VH); hills(c, t, 1010, w=VW, drift=0); c.drawRect(skia.Rect(0, 1150, VW, VH), paint("#1C1236"))
-    for x, y, s_, j_ in ((215, 760, 0.86, "coral"), (865, 760, 0.86, "#6D9F4B")):                     # more of the eight behind
-        c.drawOval(skia.Rect(x - 190, y - 14, x + 190, y + 22), paint("space", 0.45)); held_rider(c, x, y, s_, t + x, jersey=j_)
-    cyclist(c, CX, 940, 1.05, 0.0, speed=0.0, a=0.75, rider=False)                                        # his cycle, left behind him
+    c.drawOval(skia.Rect(CX - 270, 706, CX + 270, 738), paint("space", 0.45)); cyclist(c, CX, 725, 0.74, 0.0, speed=0.0, rider=False)   # his cycle
+    for x, y, s_, j_ in ((150, 725, 0.66, "coral"), (930, 725, 0.66, "#6D9F4B")):
+        c.drawOval(skia.Rect(x - 140, y - 10, x + 140, y + 18), paint("space", 0.45)); held_rider(c, x, y, s_, t + x, jersey=j_)
     c.drawOval(skia.Rect(CX - 440, 1150, CX + 440, 1230), paint("space", 0.5))
-    held_rider(c, CX, 1185, 1.95, t)
+    held_rider(c, CX, 1190, 1.62, t)
 
 
 def v_inject(vt):
@@ -155,7 +161,7 @@ def v_eight(vt):
         te = vt.T("eight", 2); js = ("teal", "coral", "#6D9F4B", "#C99A2E", "#7C6BA8", "#C0563B", "#2A7F9D", "#B0527F")
         for i in range(8):
             row, k = divmod(i, 3); n = 3 if row < 2 else 2
-            x = CX + (k - (n - 1) / 2) * 345; y = 640 + row * 310
+            x = CX + (k - (n - 1) / 2) * 345; y = 610 + row * 298
             p = back_out(span(t, te - 0.5 + i * 0.12, te - 0.2 + i * 0.12))
             if p > 0:
                 c.save(); c.translate(x, y); c.scale(p, p); held_rider(c, 0, 0, 0.76, t + i, jersey=js[i]); c.restore()
@@ -185,7 +191,7 @@ def plan_reel(vt):
         native(0.0, v_held),
         native(T_("scientists") - 0.15, v_inject(vt)),
         native(T_("and") - 0.12, vclip("race_a", start=9.0, focus=0.12)),
-        native(T_("they", 2) - 0.12, vclip("race_c", start=8.0, focus=0.22)),
+        native(T_("they", 2) - 0.12, layer_v(vclip("race_c", start=8.0, focus=0.22), dim(0.32))),
         native(T_("and", 2) - 0.12, v_track(vt)),
         native(T_("but") - 0.15, v_eight(vt)),
         native(T_("because") - 0.15, vclip("tiredbike", start=0.3, focus=0.66)),

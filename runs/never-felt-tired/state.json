@@ -1,6 +1,6 @@
 {
- "stage": "voiceover",
+ "stage": "waiting_frames",
  "title": "What If You Never Felt Tired Again?",
  "fails": 0,
- "notes": "29 Dec: script OK'd (checkpoint 1). Voiceover + frames in progress."
+ "notes": "29 Dec: voice done (main 279 s, short 50 s, reel 49 s, gate passed). Frames sent at checkpoint 2; timing is real (from the audio). Footage came through vidIQ find_broll + reused clips; re-download with the urls in broll/sources.json (legs_b is h-flipped)."
 }
