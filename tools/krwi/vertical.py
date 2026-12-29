@@ -310,7 +310,9 @@ def frame(c, job, vt, plan, t):
             hook_text(c, P.HOOK[job], 1.0, 130, 80, "gold")
         text(c, P.SUB[job], VW / 2, 215, font("bold", 40), paint("cream", 0.9))
     else:
-        text(c, "KR's What If Explained", VW / 2, 110, font("semibold", 34), paint("sand", 0.75))
+        w_ = text_w("KR's What If Explained", font("semibold", 34)) / 2 + 26
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(VW / 2 - w_, 72, VW / 2 + w_, 126), 27, 27), paint("space", 0.4))   # readable on bright footage
+        text(c, "KR's What If Explained", VW / 2, 110, font("semibold", 34), paint("sand", 0.95))
     (captions_bold if bold else captions)(c, vt, t, getattr(P, "FIX", {}))
     cut_marks(c, t, [p[0] for p in plan[1:]])
     grain(c, VW, VH, t)

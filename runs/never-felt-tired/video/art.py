@@ -124,7 +124,7 @@ def tomato(c, x, y, r):
 def bowl(c, x, y, w, col="#E07A3F"):
     p = skia.Path(); p.moveTo(x - w / 2, y - w * 0.38); p.cubicTo(x - w * 0.42, y, x + w * 0.42, y, x + w / 2, y - w * 0.38); p.close()
     c.drawOval(skia.Rect(x - w * 0.46, y - w * 0.5, x + w * 0.46, y - w * 0.26), paint("#F0D9A0"))
-    c.drawPath(p, paint(col)); c.drawRect(skia.Rect(x - w * 0.18, y - w * 0.05, x + w * 0.18, y), paint(col))
+    c.drawPath(p, paint(col)); c.drawRect(skia.Rect(x - w * 0.18, y - w * 0.12, x + w * 0.18, y), paint(col))
 
 
 def fridge_inside(c, w, h, t, reach=1.0, clock_hm=(4, 7), who="happy", vertical=False):
@@ -151,25 +151,64 @@ def fridge_inside(c, w, h, t, reach=1.0, clock_hm=(4, 7), who="happy", vertical=
         lin(c, x0, 0, x1, 0, ["#F3FAFF", "#A9CFE8"], None, skia.Rect(0, 0, w, h)); c.restore()
     p = skia.Path(); p.moveTo(0, 0); p.lineTo(w, 0); p.lineTo(w - m, h * 0.05); p.lineTo(m, h * 0.05); p.close()
     c.drawPath(p, paint("#E4F4FF"))
+    # light bulb + a wire shelf just overhead, so it reads as "inside the fridge"
+    glow(c, w * 0.5, h * 0.03, w * 0.22, "#FFFFFF", 0.7); c.drawRRect(rr(w * 0.44, h * 0.028, w * 0.56, h * 0.05, 10), paint("#FFFDF0"))
+    for k in range(7):                                                                                       # rails on the side walls
+        yy = h * (0.13 + k * 0.095)
+        c.drawLine(0, yy + 14, m, yy, paint("#FFFFFF", 0.75, stroke=9)); c.drawLine(w, yy + 14, w - m, yy, paint("#FFFFFF", 0.75, stroke=9))
+    # the open door on the left, its racks full of bottles
+    dw = w * (0.17 if vertical else 0.13); dx = m
+    p = skia.Path(); p.moveTo(dx, h * 0.05); p.lineTo(dx + dw, h * 0.10); p.lineTo(dx + dw, shelf); p.lineTo(dx, shelf); p.close()
+    c.save(); c.clipPath(p, doAntiAlias=True); lin(c, dx, 0, dx + dw, 0, ["#CFE8F7", "#8DB7D4"], None, skia.Rect(0, 0, w, h)); c.restore()
+    for k, yy in enumerate((0.27, 0.50) if not vertical else (0.24, 0.40, 0.56)):
+        y1 = h * yy
+        for j, cc in enumerate(("#3F8F4B", "#D9402F", "#E9A13B")):
+            bx = dx + dw * (0.2 + j * 0.29); bh = h * (0.115 if vertical is False else 0.075)
+            c.drawRRect(rr(bx - dw * 0.1, y1 - bh, bx + dw * 0.1, y1, 8), paint(cc)); c.drawRRect(rr(bx - dw * 0.05, y1 - bh * 1.28, bx + dw * 0.05, y1 - bh * 0.95, 4), paint(cc)); c.drawRect(skia.Rect(bx - dw * 0.05, y1 - bh * 1.36, bx + dw * 0.05, y1 - bh * 1.24), paint("cream"))
+        c.drawRRect(rr(dx + 4, y1 - 34, dx + dw, y1 + 12, 8), paint("#F3FAFF", 0.92))
     c.drawRect(skia.Rect(0, shelf, w, h), paint("#8FBBD8"))                                                   # shelf
     lin(c, 0, shelf, 0, h, ["#DDF2FF", "#6F9FC0"], None, skia.Rect(0, shelf + 14, w, h))
     c.drawRect(skia.Rect(0, shelf, w, shelf + 14), paint("#FFFFFF"))
     c.drawOval(skia.Rect(w * 0.05, shelf + 14, w * 0.95, shelf + 90), paint("#FFFFFF", 0.35))
+    for i in range(24):                                                                                      # wires of the shelf
+        c.drawLine(w * i / 23, shelf + 100, w / 2 + (w * i / 23 - w / 2) * 1.25, h, paint("#FFFFFF", 0.45, stroke=6))
+    for i in range(7):                                                                                       # cold mist rolling over it
+        q = (t * 0.05 + rng(i, 9)) % 1
+        c.drawOval(skia.Rect(w * (q * 1.4 - 0.4), shelf + 30 + 40 * rng(i, 3), w * (q * 1.4 - 0.4) + w * 0.4, shelf + 130 + 50 * rng(i, 5)), soft("#FFFFFF", 0.30 * math.sin(math.pi * q), 34))
     return shelf
+
+
+def kr_arm(c, sx, sy, x, y, a=1.0, w=78):
+    """KR's sleeve reaching to the phone's side at (x, y)."""
+    p = skia.Path().moveTo(sx, sy).quadTo(sx + (x - sx) * 0.55, max(sy, y) + 20, x - 60, y - 40)
+    c.drawPath(p, paint("#1F7F74", a, stroke=w + 10)); c.drawPath(p, paint("teal", a, stroke=w))
+
+
+def kr_fingers(c, x, y, a=1.0, k=1.0):
+    c.drawCircle(x - 78 * k, y - 60 * k, 46 * k, paint(SKIN, a))
+    for j in range(3):
+        c.drawLine(x - 74 * k, y - (86 - j * 34) * k, x - 8 * k, y - (92 - j * 34) * k, paint(SKIN, a, stroke=28 * k))
 
 
 def fridge_scene(c, w, h, t, vertical=False, buzz=0.0, who="curious", clock_hm=(4, 7)):
     s = fridge_inside(c, w, h, t, vertical=vertical, who=who, clock_hm=clock_hm)
     base = s + (70 if vertical else 60)
     if vertical:
-        milk(c, w * 0.84, base, 400); jar(c, w * 0.17, base, 210, "#C0563B"); bowl(c, w * 0.2, base + 170, 250)
+        milk(c, w * 0.84, base, 400); bowl(c, w * 0.2, base + 150, 250)
         tomato(c, w * 0.80, base + 120, 52); tomato(c, w * 0.9, base + 140, 46)
         px, ph = w * 0.55, 430
     else:
-        milk(c, w * 0.80, base, 420); jar(c, w * 0.16, base, 230, "#C0563B"); jar(c, w * 0.255, base + 10, 180, "#6D9F4B")
-        bowl(c, w * 0.9, base + 30, 200); tomato(c, w * 0.335, base + 46, 48); tomato(c, w * 0.385, base + 60, 40)
+        milk(c, w * 0.80, base, 420); jar(c, w * 0.275, base, 200, "#C0563B")
+        bowl(c, w * 0.9, base + 30, 200); tomato(c, w * 0.355, base + 46, 48); tomato(c, w * 0.40, base + 60, 40)
         px, ph = w * 0.665, 400
+    # his hand is still on it for the first second, then it pulls away
+    away = ease(span(t, 1.0, 1.8)); hx, hy = px - (190 if not vertical else 170) * away, base - 30 + 60 * away
+    k0 = (w * 0.47 + 205, s - 40) if not vertical else (w * 0.44 + 200, s - 10)
+    if away < 1:
+        kr_arm(c, k0[0], k0[1], hx, hy, 1 - span(away, 0.7, 1))
     phone(c, px, base + 6, ph, t, rot=-4, buzz=buzz)
+    if away < 1:
+        kr_fingers(c, hx, hy, 1 - span(away, 0.7, 1))
     c.drawOval(skia.Rect(px - 150, base - 4, px + 150, base + 26), paint(ICE, 0.35))
     return px, base, ph
 
@@ -253,7 +292,7 @@ def sand_brain(c, x, y, h, t, fill, hide=0.0):
 
 
 # ---------------------------------------------------------------- cyclists
-def cyclist(c, x, y, s, t, jersey="teal", speed=1.0, slump=0.0, gate=None, signal=0.0, flow=1.0, a=1.0, rim=True):
+def cyclist(c, x, y, s, t, jersey="teal", speed=1.0, slump=0.0, gate=None, signal=0.0, flow=1.0, a=1.0, rim=True, rider=True):
     """Road cyclist facing right; (x, y) = ground under the bike's middle. signal 0..1 shows the 'tired' signals climbing
     from the leg up the back to the head; gate 0..1 is the block in the lower back that stops them."""
     c.save(); c.translate(x, y); c.scale(s, s)
@@ -272,6 +311,8 @@ def cyclist(c, x, y, s, t, jersey="teal", speed=1.0, slump=0.0, gate=None, signa
         c.drawLine(*p0, *p1, fr)
     c.drawLine(seat[0] - 32, seat[1] - 6, seat[0] + 34, seat[1] - 6, paint(INK, a, stroke=16))
     c.drawPath(skia.Path().moveTo(bar[0], bar[1]).cubicTo(185, -330, 200, -270, 160, -255), paint(INK, a, stroke=11))
+    if not rider:
+        c.restore(); return
     hip = (-55, -315 + 14 * slump)
     sh = (75 + 10 * slump, -425 + 70 * slump)
     hd = (128 + 14 * slump, -478 + 110 * slump)
@@ -342,31 +383,36 @@ def sunset(c, w=W, h=H):
 
 
 def helper(c, x, y, s, a=1.0, flip=False, col="#5A3FA0"):
-    """Person leaning in with an arm out (holds a rider up)."""
+    """Person standing firm, an arm round the rider's back."""
     c.save(); c.translate(x, y); c.scale(-s if flip else s, s)
-    c.drawLine(-10, -120, -22, 0, paint("#17102E", a, stroke=34)); c.drawLine(8, -120, 26, 0, paint("#241A48", a, stroke=34))
-    c.drawLine(-4, -240, 0, -120, paint(col, a, stroke=74))
-    c.drawLine(6, -238, 96, -196, paint(col, a, stroke=26)); c.drawCircle(104, -193, 15, paint(SKIN, a))
-    c.drawCircle(6, -310, 34, paint(SKIN, a)); c.drawArc(skia.Rect(-30, -346, 42, -274), 180, 180, True, paint(INK, a))
+    c.drawLine(-12, -126, -30, -8, paint("#8E7CC2", a, stroke=34)); c.drawLine(8, -126, 22, -8, paint("#A493D6", a, stroke=34))
+    c.drawLine(-40, -4, -18, -4, paint("cream", a, stroke=16)); c.drawLine(14, -4, 40, -4, paint("cream", a, stroke=16))
+    c.drawLine(-4, -240, 0, -126, paint(col, a, stroke=74))
+    c.drawCircle(8, -312, 35, paint(SKIN, a)); c.drawArc(skia.Rect(-31, -352, 45, -276), 170, 190, True, paint("#8A5A34", a))
+    c.drawCircle(18, -308, 5, paint(INK, a)); c.drawCircle(34, -308, 5, paint(INK, a)); c.drawLine(18, -291, 32, -291, paint(INK, a, stroke=4))
     c.restore()
 
 
 def held_rider(c, x, y, s, t, a=1.0, sag=1.0, jersey="teal"):
-    """A cyclist who can't stand, an arm over each helper's shoulder; (x, y) = ground."""
+    """A cyclist whose legs have gone, hanging between two people; (x, y) = ground."""
     c.save(); c.translate(x, y); c.scale(s, s)
-    wob = math.sin(t * 1.8) * 5
-    helper(c, -128, 0, 1.0, a); helper(c, 128, 0, 1.0, a, flip=True, col="#7A3B78")
-    hx, hy = wob, -172 + 26 * sag
-    c.drawPath(skia.Path().moveTo(hx - 10, hy).lineTo(hx - 64, hy + 78).lineTo(hx - 34, 0), paint(SKIN, a, stroke=30))
-    c.drawPath(skia.Path().moveTo(hx + 10, hy).lineTo(hx + 22, hy + 88).lineTo(hx + 74, 0), paint(SKIN, a, stroke=30))
-    c.drawLine(hx - 6, hy, hx - 34, hy + 42, paint("#241A48", a, stroke=46)); c.drawLine(hx + 6, hy, hx + 16, hy + 46, paint("#241A48", a, stroke=46))
-    c.drawPath(skia.Path().moveTo(hx, hy - 112).quadTo(hx - 80, hy - 128, -122, -238), paint(SKIN, a, stroke=26))
-    c.drawPath(skia.Path().moveTo(hx, hy - 112).quadTo(hx + 80, hy - 128, 122, -238), paint(SKIN, a, stroke=26))
-    c.drawLine(hx, hy - 104, hx, hy - 6, paint(jersey, a, stroke=78))
-    c.save(); c.translate(hx + 8, hy - 168); c.rotate(22 + 3 * math.sin(t * 2))
-    c.drawCircle(0, 0, 37, paint(SKIN, a))
-    hel = skia.Path(); hel.moveTo(-46, -4); hel.cubicTo(-46, -58, 40, -62, 46, -8); hel.close(); c.drawPath(hel, paint("gold", a))
-    c.drawLine(4, 8, 14, 10, paint(INK, a, stroke=5)); c.drawLine(22, 8, 30, 9, paint(INK, a, stroke=5)); c.restore()
+    wob = math.sin(t * 1.8) * 4
+    helper(c, -132, 0, 1.0, a); helper(c, 132, 0, 1.0, a, flip=True, col="#7A3B78")
+    hx, hy = wob, -118                                                    # hips almost on the ground
+    for sg, kx, fx in ((-1, -58, -14), (1, 62, 92)):                       # knees folded, feet dragging
+        c.drawPath(skia.Path().moveTo(hx + sg * 14, hy).lineTo(hx + kx, hy + 62), paint("#241A48", a, stroke=42)); c.drawPath(skia.Path().moveTo(hx + kx, hy + 62).lineTo(hx + fx, -14), paint(SKIN, a, stroke=28)); c.drawLine(hx + fx - 6, -10, hx + fx + 28, -4, paint("cream", a, stroke=17))
+    sy = hy - 108
+    for sg in (-1, 1):                                                    # arms hung over their shoulders
+        c.drawPath(skia.Path().moveTo(hx + sg * 26, sy + 6).lineTo(sg * 132, -262), paint(SKIN, a, stroke=27)); c.drawPath(skia.Path().moveTo(sg * 132, -262).lineTo(sg * 162, -206), paint(SKIN, a, stroke=24)); c.drawCircle(sg * 164, -200, 16, paint(SKIN, a))
+    c.drawLine(hx, sy + 8, hx, hy - 4, paint(jersey, a, stroke=80))
+    c.save(); c.translate(hx + 14, sy - 36); c.rotate(38 + 3 * math.sin(t * 2))
+    c.drawCircle(0, 0, 38, paint(SKIN, a))
+    hel = skia.Path(); hel.moveTo(-48, -6); hel.cubicTo(-48, -62, 42, -66, 48, -10); hel.close(); c.drawPath(hel, paint("gold", a)); c.drawLine(-28, -34, 24, -38, paint(INK, 0.5 * a, stroke=5))
+    for q in (4, 24):
+        c.drawArc(skia.Rect(q - 8, 0, q + 8, 13), 10, 160, False, paint(INK, a, stroke=4))                  # eyes shut, worn out
+    c.drawOval(skia.Rect(8, 20, 23, 31), paint(INK, a)); c.restore()
+    for k in range(3):                                                    # sweat
+        q = (t * 0.7 + k / 3) % 1; c.drawCircle(hx + 66 + 16 * k, sy - 70 + 60 * q, 6, paint(ICE, a * math.sin(math.pi * q)))
     c.restore()
 
 
@@ -403,21 +449,23 @@ def house(c, x, y, s, t, a=1.0):
 # ---------------------------------------------------------------- the rat
 def rat_reach(c, w, h, t, off, reach, miss, vertical=False, s=1.0):
     """A wide-awake rat behind a slot, paw going for a pellet. off 0..1: the patch in its brain goes dark; miss 0..1: the paw lands short."""
-    cx, cy = (w * 0.44, h * 0.47) if vertical else (w * 0.33, h * 0.62)
+    cx, cy = (w * 0.42, h * 0.47) if vertical else (w * 0.33, h * 0.62)
     rh = 620 * s if vertical else 620 * s
     gy = cy + rh * 0.42
     c.drawRect(skia.Rect(0, gy, w, h), paint("#221346")); c.drawRect(skia.Rect(0, gy, w, gy + 6), paint("teal", 0.7))
     glow(c, cx, cy, rh * 0.95, "teal", 0.3)
     # paw (behind the body, so it grows out of the chest) and pellet
-    px, py = (cx + rh * 0.80, gy - 26) if not vertical else (cx + rh * 0.66, gy - 26)
-    sx, sy = cx + rh * 0.20, cy + rh * 0.10
-    tx = sx + (px - sx + miss * rh * 0.10) * reach; ty = sy + (py - sy - miss * rh * 0.17) * reach
+    px, py = cx + rh * (0.62 if vertical else 0.74), gy - 30
+    sx, sy = cx + rh * 0.22, cy + rh * 0.12
+    tx, ty = sx + (px + rh * 0.02 * miss - sx) * reach, sy + (py - sy - miss * rh * 0.15) * reach
     if reach > 0.02:
-      c.drawPath(skia.Path().moveTo(sx, sy).quadTo((sx + tx) / 2, min(sy, ty) - 40 * reach, tx, ty), paint("#A9B0AC", stroke=40 * s))
-    for k in (-1, 0, 1) if reach > 0.02 else ():
-        c.drawLine(tx, ty, tx + 26 * s, ty + k * 13 * s + 10, paint("#F2BE98", stroke=11 * s))
+        ex, ey = (sx + tx) / 2 - 6, (sy + ty) / 2 + rh * 0.075 * min(1, reach * 2)          # elbow
+        for col_, wd in (("#5E8C8C", 62 * s), ("#B4BBB6", 48 * s)):
+            c.drawPath(skia.Path().moveTo(sx, sy).lineTo(ex, ey), paint(col_, stroke=wd)); c.drawPath(skia.Path().moveTo(ex, ey).lineTo(tx, ty), paint(col_, stroke=wd * 0.66))
+        for k in (-1.2, -0.4, 0.4, 1.2):
+            c.drawLine(tx, ty, tx + 34 * s, ty + k * 15 * s + 6, paint("#F2BE98", stroke=13 * s))
     st(c, "rat", cx, cy, int(rh), border=0, flip=True)
-    hx, hy = cx + rh * 0.30, cy - rh * 0.20                               # head centre
+    hx, hy = cx + rh * 0.245, cy - rh * 0.235                             # top of the skull, behind the eye
     # lens: its brain, magnified
     lx, ly, lr = (w * 0.68, h * 0.185, 215) if vertical else (w * 0.66, h * 0.29, 235)
     c.drawLine(hx, hy, lx - lr * 0.6, ly + lr * 0.7, paint("cream", 0.6, stroke=5)); c.drawCircle(hx, hy, 12, paint("cream"))
@@ -426,8 +474,11 @@ def rat_reach(c, w, h, t, off, reach, miss, vertical=False, s=1.0):
     brain(c, lx, ly + 6, lr * 1.18, t, off=(3, 4, 12, 6), p=off); c.restore()
     c.drawCircle(lx, ly, lr, paint("cream", stroke=9))
     # pellet
-    c.drawOval(skia.Rect(px - 90, gy - 14, px + 90, gy + 22), paint("#3A2368"))
-    c.drawCircle(px, py - 4, 25, soft("gold", 0.7, 14)); c.drawCircle(px, py - 4, 20, paint("gold")); c.drawCircle(px - 6, py - 10, 6, paint("cream", 0.8))
+    c.drawOval(skia.Rect(px - 104, gy - 14, px + 104, gy + 24), paint("#3A2368")); c.drawCircle(px, py - 20, 60, soft("gold", 0.45, 24))
+    ch = skia.Path(); ch.moveTo(px - 62, gy - 4); ch.lineTo(px + 62, gy - 4); ch.lineTo(px + 62, gy - 44); ch.lineTo(px - 62, gy - 30); ch.close(); c.drawPath(ch, paint("#F2B632"))
+    tp = skia.Path(); tp.moveTo(px - 62, gy - 30); tp.lineTo(px + 62, gy - 44); tp.lineTo(px + 30, gy - 84); tp.close(); c.drawPath(tp, paint("#FFD766"))
+    for q, r_ in ((-26, 7), (12, 9), (42, 6)):
+        c.drawCircle(px + q, gy - 18, r_, paint("#C98A1E"))
     return px, py, gy
 
 
@@ -436,10 +487,10 @@ def driver_icon(c, x, y, s, on, t, i=0):
     """A driver behind a steering wheel; on = drives sleepy (coral, drooping), off = teal."""
     c.save(); c.translate(x, y); c.scale(s, s)
     colr = "coral" if on > 0.5 else "#7C6BA8"
-    c.drawRRect(rr(-52, -8, 52, 96, 34), paint(colr)); dr = 10 * on * (0.6 + 0.4 * math.sin(t * 1.6 + i))
+    c.drawRRect(rr(-52, -8, 52, 96, 34), paint(colr)); dr = 6 * on * (0.6 + 0.4 * math.sin(t * 1.6 + i))
     c.save(); c.rotate(dr * 1.6, 0, 0); c.drawCircle(0, -52, 38, paint(SKIN)); c.drawArc(skia.Rect(-42, -98, 42, -20), 180, 180, True, paint('#8A5A34'))
     if on > 0.5:
-        c.drawLine(-21, -36, -8, -34, paint(INK, stroke=5)); c.drawLine(8, -34, 21, -36, paint(INK, stroke=5))
+        [(c.drawCircle(q, -36, 8, paint('cream')), c.drawCircle(q, -34, 4.5, paint(INK)), c.drawArc(skia.Rect(q - 9, -46, q + 9, -27), 180, 180, True, paint('#A8714A'))) for q in (-14, 14)]
     else:
         [(c.drawCircle(q, -36, 8, paint('cream')), c.drawCircle(q, -36, 4.5, paint(INK))) for q in (-14, 14)]
     c.restore()
@@ -519,3 +570,18 @@ def bedroom(c, w, h, t, lit=1.0, sleep=0.0, vertical=False):
         q = (t * 0.28 + k / 3) % 1
         text(c, "z", hx + 70 + 120 * q, top - 130 - 210 * q, font("extrabold", 50 + 60 * q), sleep * math.sin(math.pi * q), color=ICE)
     return hx, top
+
+
+def plectrum_guitar(c, x, y, s):
+    c.save(); c.translate(x, y); c.rotate(-38); c.scale(s, s)
+    c.drawLine(40, 0, 230, 0, paint("#5B3A2A", stroke=24)); c.drawRRect(rr(222, -22, 282, 22, 8), paint("#8A5A34"))
+    c.drawCircle(-44, 0, 74, paint("#D98B3A")); c.drawCircle(46, 0, 56, paint("#D98B3A")); c.drawCircle(18, 0, 26, paint(INK)); c.drawRect(skia.Rect(-84, -20, -70, 20), paint("#5B3A2A"))
+    for k in (-8, 0, 8):
+        c.drawLine(-76, k, 276, k * 0.7, paint("cream", 0.8, stroke=2.5))
+    c.restore()
+
+
+def thought(c, x, y, r, p, draw):
+    if p <= 0:
+        return
+    c.save(); c.translate(x, y); c.scale(p, p); c.drawCircle(0, 0, r + 8, soft("space", 0.5, 14)); c.drawCircle(0, 0, r, paint("cream")); draw(c); c.restore()

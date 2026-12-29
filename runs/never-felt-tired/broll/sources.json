@@ -26,7 +26,7 @@
  "closet_b": {
   "url": "https://videos.pexels.com/video-files/37356841/15823219_1920_1080_30fps.mp4",
   "page": "https://www.pexels.com/video/woman-organizing-clothes-in-closet-at-home-37356841/",
-  "credit": "Letícia Alvares / Pexels",
+  "credit": "Let\u00edcia Alvares / Pexels",
   "focus": 0.5
  },
  "coffee_a": {
@@ -104,13 +104,13 @@
  "legs_b": {
   "url": "https://videos.pexels.com/video-files/12359587/12359587-hd_1920_1080_30fps.mp4",
   "page": "https://www.pexels.com/video/close-up-of-cyclist-on-bicycle-12359587/",
-  "credit": "Csaba Városi / Pexels",
+  "credit": "Csaba V\u00e1rosi / Pexels",
   "focus": 0.5
  },
  "legs_a": {
   "url": "https://videos.pexels.com/video-files/12359518/12359518-hd_1920_1080_30fps.mp4",
   "page": "https://www.pexels.com/video/close-up-of-bicycle-while-cycling-12359518/",
-  "credit": "Csaba Városi / Pexels",
+  "credit": "Csaba V\u00e1rosi / Pexels",
   "focus": 0.5
  },
  "bike_v1": {
@@ -122,7 +122,7 @@
  "bike_v3": {
   "url": "https://videos.pexels.com/video-files/15552891/15552891-hd_1080_1920_24fps.mp4",
   "page": "https://www.pexels.com/video/gyn-fixa-15552891/",
-  "credit": "João Pedro / Pexels",
+  "credit": "Jo\u00e3o Pedro / Pexels",
   "focus": 0.5
  },
  "truck_v1": {
@@ -213,6 +213,24 @@
   "url": "https://videos.pexels.com/video-files/9068781/9068781-uhd_2732_1440_25fps.mp4",
   "page": "https://www.pexels.com/video/man-getting-bored-at-the-office-9068781/",
   "credit": "cottonbro studio / Pexels",
+  "focus": 0.5
+ },
+ "truck_in1": {
+  "url": "https://videos.pexels.com/video-files/30850338/13192991_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/scenic-highway-traffic-in-indian-countryside-30850338/",
+  "credit": "aksinfo7 universe / Pexels",
+  "focus": 0.5
+ },
+ "truck_in2": {
+  "url": "https://videos.pexels.com/video-files/30104783/12911910_1920_1080_30fps.mp4",
+  "page": "https://www.pexels.com/video/busy-indian-highway-with-trucks-and-motorbikes-30104783/",
+  "credit": "aksinfo7 universe / Pexels",
+  "focus": 0.5
+ },
+ "kolkata_night": {
+  "url": "https://videos.pexels.com/video-files/32031047/13653235_1920_1080_60fps.mp4",
+  "page": "https://www.pexels.com/video/dynamic-night-drive-through-kolkata-s-streets-32031047/",
+  "credit": "Dibakar Roy / Pexels",
   "focus": 0.5
  }
 }

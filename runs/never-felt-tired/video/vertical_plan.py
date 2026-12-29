@@ -3,8 +3,8 @@ from art import *  # noqa: F401,F403
 from krwi.vertical import native, vclip, vbig, vbg  # noqa: F401
 from krwi.ctx import VW, VH
 
-HOOK = {"short": "AWAKE? NOT FULLY.", "reel": "NOBODY COULD STAND."}
-SUB = {"short": "one part of the brain is asleep", "reel": "8 cyclists, right after one race"}
+HOOK = {"short": "AWAKE? NOT FULLY.", "reel": "ALL 8 NEEDED HELP"}
+SUB = {"short": "one part of the brain is asleep", "reel": "just to stand up after a race"}
 FIX = {"three": "3", "half": "HALF"}
 CAPTIONS = "standard"                        # the last video's verticals were bold
 CX = VW / 2
@@ -40,7 +40,7 @@ def v_rat_ok(vt):
         ta, tf = vt.T("four"), vt.T("fine")
         p = back_out(span(t, ta - 0.2, ta + 0.2)) * (1 - span(t, tf - 0.5, tf - 0.2))
         if p > 0:
-            c.save(); c.translate(270, 370); c.scale(p, p); clock(c, 0, 0, 120, 4 * span(t, ta, ta + 1.3), 0); text(c, "+4 HOURS", 0, 200, font("extrabold", 58), color="gold"); c.restore()
+            c.save(); c.translate(270, 370); c.scale(p, p); clock(c, 0, 0, 120, 4 * span(t, ta, ta + 1.3), 0); c.drawArc(skia.Rect(-150, -150, 150, 150), -90, 120 * span(t, ta, ta + 1.3), False, paint("gold", stroke=14)); text(c, "+4 HOURS", 0, 200, font("extrabold", 58), color="gold"); c.restore()
         label("LOOKS FINE", tf - 0.1, x=290, y=400, size=58)(c, t, t0)
     return f
 
@@ -70,19 +70,19 @@ def v_drivers(vt):
         th = vt.T("half")
         for i in range(10):
             on = span(t, th - 0.1 + (i // 2) * 0.14, th + 0.2 + (i // 2) * 0.14) if i % 2 == 0 else 0
-            driver_icon(c, 220 + (i % 4 if i < 8 else i - 7 + 0.0) * 213, 520 + (i // 4) * 290, 1.35, on, t, i)
-        vl("ABOUT HALF DRIVE SLEEPY", th - 0.1, y=310, size=60, color="gold")(c, t, t0)
-        text(c, "SaveLIFE Foundation survey, 10 Indian cities, 2020", CX, 1265, font("bold", 32), span(t, t0, t0 + 0.4), color="sand")
+            driver_icon(c, 220 + (i % 4 if i < 8 else i - 7 + 0.0) * 213, 500 + (i // 4) * 275, 1.3, on, t, i)
+        vl("HALF SAY THEY DRIVE SLEEPY", th - 0.1, y=300, size=54, color="gold")(c, t, t0)
+        text(c, "SaveLIFE Foundation survey, 10 Indian cities, 2020", CX, 1215, font("bold", 32), span(t, t0, t0 + 0.4), color="sand")
     return f
 
 
 def v_gauge(vt):
     def f(c, t, t0):
         night(c, t, "magenta")
-        tn = vt.T("never")
-        gauge(c, CX, 860, 370, 0.7 + 0.05 * math.sin(t * 5), "AWAKE", "SLEEPY", needle=1 - span(t, tn - 0.2, tn + 0.3))
-        big_text(c, "WHAT IF YOU", CX, 300, 88, span(t, t0 + 0.1, t0 + 0.4)); big_text(c, "NEVER FELT IT?", CX, 400, 88, span(t, tn - 0.1, tn + 0.3), "gold")
-        vl("FULL VIDEO ON THE CHANNEL", vt.T("full"), y=1190, size=54)(c, t, t0)
+        tn, tw = vt.T("never"), vt.T("what")
+        gauge(c, CX, 860, 370, 0.5 + 0.36 * ease(span(t, t0, t0 + 1.0)) + 0.01 * math.sin(t * 6), "AWAKE", "SLEEPY", needle=1 - span(t, tn - 0.2, tn + 0.3))
+        big_text(c, "THEY CAN FEEL IT", CX, 350, 84, span(t, t0 + 0.1, t0 + 0.4) * (1 - span(t, tw - 0.2, tw)))
+        big_text(c, "WHAT IF YOU", CX, 300, 88, span(t, tw, tw + 0.3)); big_text(c, "NEVER COULD?", CX, 400, 88, span(t, tn - 0.1, tn + 0.3), "gold")
     return f
 
 
@@ -94,12 +94,11 @@ def plan_short(vt):
         native(T_("awake", 2) - 0.12, v_rat_ok(vt)),
         native(T_("but", 2) - 0.12, v_cells(vt)),
         native(T_("and", 3) - 0.12, v_rat_miss(vt)),
-        native(T_("so") - 0.15, layer_v(vclip("man_kitchen", start=0.2, rate=0.55, focus=0.93), vl("WHY DID I COME HERE?", T_("why") - 0.2, size=64))),
+        native(T_("so") - 0.15, layer_v(vclip("fridge_c", start=7.0, focus=0.74), vl("WHY DID I COME HERE?", T_("why") - 0.2, size=64))),
         native(T_("maybe") - 0.12, v_head("A BIT OF YOU, ASLEEP", T_("bit"))),
         native(T_("now") - 0.15, layer_v(vclip("truck_v1", start=9.0), vl("3:00 AM", T_("three", 1) - 0.1, size=96, color="gold"))),
-        native(T_("about", 2) - 0.12, layer_v(vclip("truck_v1", start=18.0), v_drivers(vt))),
-        native(T_("and", 6) - 0.12, vclip("yawn_a", start=2.0, focus=0.45)),
-        native(T_("what") - 0.12, v_gauge(vt)),
+        native(T_("about", 2) - 0.12, layer_v(vclip("truck_in1", start=0.0, focus=0.35), v_drivers(vt))),
+        native(T_("and", 6) - 0.12, v_gauge(vt)),
         native(T_("and", 7) - 0.1, v_head()),
     ]
 
@@ -107,17 +106,11 @@ def plan_short(vt):
 # ---------------------------------------------------------------- REEL
 def v_held(c, t, t0):
     sunset(c, VW, VH); hills(c, t, 1010, w=VW, drift=0); c.drawRect(skia.Rect(0, 1150, VW, VH), paint("#1C1236"))
-    c.save(); c.translate(CX, 1210); c.rotate(-78, 0, 0); c.restore()
-    held_rider(c, CX, 1180, 2.25, t)
-    # his cycle, dropped on the ground
-    c.save(); c.translate(CX, 1262); c.scale(1, 0.42)
-    for x in (-250, 250):
-        c.drawCircle(x, 0, 125, paint("#E9E3F4", stroke=13)); c.drawCircle(x, 0, 12, paint("#E9E3F4"))
-        for k in range(8):
-            c.drawLine(x, 0, x + math.cos(k * math.tau / 8) * 122, math.sin(k * math.tau / 8) * 122, paint("#E9E3F4", 0.4, stroke=3))
-    for a, b in (((-250, 0), (-30, 40)), ((-30, 40), (170, -110)), ((-30, 40), (-80, -120)), ((-80, -120), (160, -100)), ((170, -110), (250, 0))):
-        c.drawLine(*a, *b, paint("coral", stroke=17))
-    c.restore()
+    for x, y, s_, j_ in ((215, 760, 0.86, "coral"), (865, 760, 0.86, "#6D9F4B")):                     # more of the eight behind
+        c.drawOval(skia.Rect(x - 190, y - 14, x + 190, y + 22), paint("space", 0.45)); held_rider(c, x, y, s_, t + x, jersey=j_)
+    cyclist(c, CX, 940, 1.05, 0.0, speed=0.0, a=0.75, rider=False)                                        # his cycle, left behind him
+    c.drawOval(skia.Rect(CX - 440, 1150, CX + 440, 1230), paint("space", 0.5))
+    held_rider(c, CX, 1185, 1.95, t)
 
 
 def v_inject(vt):
@@ -181,17 +174,22 @@ def v_tank(vt):
     return f
 
 
+def v_end(c, t, t0):
+    night(c, t); draw_logo(c, CX, 720, 1.15, span(t, t0, t0 + 1.4), t)
+    vl("FULL STORY ON YOUTUBE", t0 + 0.3, y=300, size=64, color="gold")(c, t, t0)
+
+
 def plan_reel(vt):
     T_ = vt.T
     return [
         native(0.0, v_held),
         native(T_("scientists") - 0.15, v_inject(vt)),
         native(T_("and") - 0.12, vclip("race_a", start=9.0, focus=0.12)),
-        native(T_("they", 2) - 0.12, layer_v(vclip("bike_v1", start=1.5), vl("FASTER THAN NORMAL", T_("faster") - 0.1, size=72, color="gold"))),
+        native(T_("they", 2) - 0.12, vclip("race_c", start=8.0, focus=0.22)),
         native(T_("and", 2) - 0.12, v_track(vt)),
         native(T_("but") - 0.15, v_eight(vt)),
         native(T_("because") - 0.15, vclip("tiredbike", start=0.3, focus=0.66)),
         native(T_("you", 2) - 0.12, v_tank(vt)),
         native(T_("so", 3) - 0.15, layer_v(vclip("desk_v2", start=1.0), vl("“JUST ONE MORE THING...”", T_("just", 3) - 0.1, size=62, color="gold"))),
-        native(T_("the", 5) - 0.15, vbig("FULL STORY ON YOUTUBE", "KR's What If Explained", size=74, bg=lambda c, t: night(c, t))),
+        native(T_("the", 5) - 0.15, v_end),
     ]
