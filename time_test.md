@@ -1,4 +1,4 @@
-# Posting-time test (updated Tue 29 Dec 2026, 11:32 PM IST)
+# Posting-time test (updated Tue 29 Dec 2026, 11:53 PM IST)
 
 Each post goes out at a random time inside one window. Score = median of (views at 48 h ÷ that track's typical 48 h views); 1.00 = typical, 1.50 = 50% better. A window counts once it has 3 measured posts; until every window has, posts are spread evenly (exploring). After that 70% of posts go to the best window and the rest keep testing the others.
 
@@ -6,12 +6,12 @@ Each post goes out at a random time inside one window. Score = median of (views 
 
 | Window (IST) | Planned | Measured | Median views @48h | Score |
 | --- | --- | --- | --- | --- |
-| 7-10 AM | 2 | 3 | 8 | 1.09 |
-| 10 AM-1 PM | 2 | 1 | 115 | 14.96 |
-| 1-4 PM | 1 | 1 | 1 | 0.13 |
-| 4-7 PM | 4 | 5 | 3 | 0.39 |
-| 7-10 PM | 2 | 3 | 174 | 22.67 ⭐ |
-| 10 PM-12 AM | 3 | 3 | 3 | 0.39 |
+| 7-10 AM | 2 | 3 | 8 | 1.00 |
+| 10 AM-1 PM | 2 | 1 | 115 | 13.76 |
+| 1-4 PM | 1 | 1 | 1 | 0.12 |
+| 4-7 PM | 4 | 5 | 3 | 0.36 |
+| 7-10 PM | 2 | 4 | 126 | 15.12 ⭐ |
+| 10 PM-12 AM | 3 | 3 | 3 | 0.36 |
 
 Status: exploring (needs 3 measured posts in every window).
 
