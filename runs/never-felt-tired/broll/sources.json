@@ -26,7 +26,7 @@
  "closet_b": {
   "url": "https://videos.pexels.com/video-files/37356841/15823219_1920_1080_30fps.mp4",
   "page": "https://www.pexels.com/video/woman-organizing-clothes-in-closet-at-home-37356841/",
-  "credit": "Let\u00edcia Alvares / Pexels",
+  "credit": "Letícia Alvares / Pexels",
   "focus": 0.5
  },
  "coffee_a": {
@@ -104,13 +104,13 @@
  "legs_b": {
   "url": "https://videos.pexels.com/video-files/12359587/12359587-hd_1920_1080_30fps.mp4",
   "page": "https://www.pexels.com/video/close-up-of-cyclist-on-bicycle-12359587/",
-  "credit": "Csaba V\u00e1rosi / Pexels",
+  "credit": "Csaba Városi / Pexels",
   "focus": 0.5
  },
  "legs_a": {
   "url": "https://videos.pexels.com/video-files/12359518/12359518-hd_1920_1080_30fps.mp4",
   "page": "https://www.pexels.com/video/close-up-of-bicycle-while-cycling-12359518/",
-  "credit": "Csaba V\u00e1rosi / Pexels",
+  "credit": "Csaba Városi / Pexels",
   "focus": 0.5
  },
  "bike_v1": {
@@ -122,7 +122,7 @@
  "bike_v3": {
   "url": "https://videos.pexels.com/video-files/15552891/15552891-hd_1080_1920_24fps.mp4",
   "page": "https://www.pexels.com/video/gyn-fixa-15552891/",
-  "credit": "Jo\u00e3o Pedro / Pexels",
+  "credit": "João Pedro / Pexels",
   "focus": 0.5
  },
  "truck_v1": {
@@ -232,5 +232,12 @@
   "page": "https://www.pexels.com/video/dynamic-night-drive-through-kolkata-s-streets-32031047/",
   "credit": "Dibakar Roy / Pexels",
   "focus": 0.5
+ },
+ "boy_phone_bed": {
+  "url": "https://videos.pexels.com/video-files/10387904/10387904-hd_1366_720_25fps.mp4",
+  "page": "https://www.pexels.com/video/a-boy-getting-up-from-his-bed-while-holding-his-mobile-phone-10387904/",
+  "credit": "Pexels contributor / Pexels",
+  "focus": 0.5,
+  "note": "cropped 1.7x to the boy's bed locally"
  }
 }

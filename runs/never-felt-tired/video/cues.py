@@ -1,20 +1,23 @@
-"""Sound for this video. The engine already adds: whooshes on transitions, riser + impact into chapter cards,
-logo and end hits, hard silence before the HARD_CUT_BEFORE beat, and a score chosen from each beat's mood.
-Add only what's specific to this story: a sound on every visible hit, and ambience beds per scene."""
-from krwi import sfx as X  # pop(pitch), tick(), whoosh(d, seed), riser(d, seed), impact(seed, big), thunder(seed),
-from krwi.timeline import T, at, B, E  # noqa: F401   match_flare(), heartbeat(), buzz(d), skitter(d), stamp_hit(),
-                                       #               click(), chime(freq), glitch()
+"""Sound for this video. The engine adds chapter impacts, end hits, the hard silence and the score.
+Only what this story needs on top (minimal SFX: about one every 30 s at most)."""
+from krwi import sfx as X
+from krwi.timeline import T, at, B, E  # noqa: F401
 
 
 def HITS():
     return [
-        # (T("hook", "gone"), X.impact(1, 0.8), 0.6),
-        # (at("hook", "scariest", 0.0), X.heartbeat(), 0.6),
+        (0.92, X.buzz(0.7), 0.35),                                   # the phone buzzing on the fridge shelf
+        (T("hook", "dozed"), X.glitch(), 0.30),                      # a patch of the brain goes dark
+        (T("night_one", "silly"), X.click(), 0.6),                   # SEND
+        (T("night_three", "ninetyhour") - 0.1, X.stamp_hit(), 0.45),
+        (T("night_five", "eight", 2), X.impact(5, 0.5), 0.35),
+        (T("night_eleven", "missed"), X.stamp_hit(), 0.45),
+        (T("home", "bed"), X.click(), 0.6),                          # the lamp goes off
     ]
 
 
 def AMB():
     return [
-        # (kind in swamp | rain | fire | wind | room, start, end, gain)
-        # ("room", B("payoff"), E("payoff"), 0.5),
+        ("room", 0.0, E("hook"), 0.5),
+        ("wind", T("home", "for"), T("home", "then"), 0.4),
     ]

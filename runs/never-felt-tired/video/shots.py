@@ -5,6 +5,24 @@ from art import *  # noqa: F401,F403
 HK, N1, N3, N5, N11, TW, HM = "hook", "night_one", "night_three", "night_five", "night_eleven", "the_twist", "home"
 
 
+def lift(k=0.35):
+    """Brighten a dark clip (exposure gain 1 / (1 - k)); goes right after the clip in layer()."""
+    def f(c, t, t0):
+        g = int(255 * k); p = skia.Paint(Color=skia.Color(g, g, g)); p.setBlendMode(skia.BlendMode.kColorDodge); c.drawRect(skia.Rect(0, 0, W, H), p)
+    return f
+
+
+def answers(items, when, y=800, gap=300, s=1.7):
+    """Tappable-looking answers popping up under a comment card: (text, colour)."""
+    def f(c, t, t0):
+        for i, (lab, col_) in enumerate(items):
+            w = when[i] if isinstance(when, (list, tuple)) else when + i * 0.14
+            k = back_out(span(t, w - 0.05, w + 0.25))
+            if k > 0:
+                c.save(); c.translate(W / 2 + (i - (len(items) - 1) / 2) * gap, y); c.scale(k, k); pill(c, 0, 0, s, lab, col_); c.restore()
+    return f
+
+
 # ---------------------------------------------------------------- HOOK
 def s_fridge0(c, t, t0):
     """Frame 0: from inside the fridge at 4 AM: KR, very pleased, has just stood his phone next to the milk."""
@@ -76,7 +94,7 @@ def s_curtain(c, t, t0):
     st(c, "cup", x0 + 960, 560, 420, border=0)
     text(c, "HIDDEN FOR A FEW HOURS", x0 + 960, 890, font("extrabold", 52), 1 - span(t, T(N1, "in", 3) - 0.2, ts))
     big_text(c, "STILL PILING UP", W / 2, 150, 88, span(t, ts, ts + 0.4), "#D9B8FF")
-    big_text(c, "YOU JUST CAN'T FEEL IT", W / 2, 1010, 60, span(t, T(N1, "just", 2), T(N1, "just", 2) + 0.4), "gold")
+    big_text(c, "YOU JUST CAN'T FEEL IT", W / 2, 1040, 60, span(t, T(N1, "just", 3), T(N1, "just", 3) + 0.4), "gold")
 
 
 def s_months(c, t, t0):
@@ -275,7 +293,7 @@ def s_helped(c, t, t0):
     for i in range(8):
         row = 0 if i < 4 else 1
         x = 300 + (i % 4) * 440; y = 610 + row * 400
-        p = back_out(span(t, te - 0.5 + i * 0.12, te - 0.2 + i * 0.12))
+        p = back_out(span(t, t0 + 0.12 + i * 0.15, t0 + 0.42 + i * 0.15))
         if p > 0:
             c.save(); c.translate(x, y); c.scale(p, p); held_rider(c, 0, 0, 0.92, t + i, jersey=js[i]); c.restore()
     label("ALL 8 NEEDED HELP TO STAND", te, x=W / 2, y=140, size=72, color="gold")(c, t, t0)
@@ -405,11 +423,12 @@ def s_drivers(c, t, t0):
 # ---------------------------------------------------------------- THE TWIST
 def nights14(c, t, t0):
     ts, tw = T(TW, "six"), T(TW, "two")
-    p0 = span(t, ts - 0.4, ts)
+    p0 = span(t, t0 + 0.25, t0 + 0.6); p6 = span(t, ts - 0.1, ts + 0.25)
     c.drawRRect(rr(230, 760, 1690, 1000, 34), paint("space", 0.78 * p0))
-    text(c, "6 HOURS IN BED  ×  14 NIGHTS", W / 2, 838, font("extrabold", 62), p0, color="gold")
+    text(c, "HEALTHY PEOPLE, 14 NIGHTS", W / 2, 838, font("extrabold", 62), p0 * (1 - p6), color="cream")
+    text(c, "6 HOURS IN BED  ×  14 NIGHTS", W / 2, 838, font("extrabold", 62), p6, color="gold")
     for i in range(14):
-        k = back_out(span(t, ts + 0.3 + i * 0.1, ts + 0.55 + i * 0.1))
+        k = back_out(span(t, T(TW, "some") + i * 0.2, T(TW, "some") + 0.25 + i * 0.2))
         x = 330 + i * 97
         c.drawCircle(x, 920, 32, paint("#4A3488", 0.8 * p0)); st(c, "moon", x, 920, 66, border=0, k=k)
 
@@ -424,7 +443,7 @@ def s_score(c, t, t0):
     pl = span(t, ta - 0.6, ta)
     pa = paint("coral", pl, stroke=8); pa.setPathEffect(skia.DashPathEffect.Make([26, 18], 0)); c.drawLine(x0, y1 - 40, x1 + 60, y1 - 40, pa)
     label("AWAKE ALL NIGHT", ta - 0.5, x=600, y=y1 - 70, size=46, color="coral")(c, t, t0)
-    p = ease(span(t, t0 + 0.2, ta - 0.2))
+    p = 0.16 + 0.84 * ease(span(t, t0 + 0.1, ta - 0.2))
     pts = [(x0 + (x1 - x0) * i / 14, y0 + (y1 - 40 - y0) * (i / 14) ** 0.85 ) for i in range(15)]
     path = skia.Path(); path.moveTo(*pts[0]); n = p * 14
     for i in range(1, 15):
@@ -447,6 +466,30 @@ def s_gauge(c, t, t0):
     gauge(c, W / 2, 760, 430, v, "WIDE AWAKE", "CAN'T STAY UP")
     big_text(c, "HOW SLEEPY ARE YOU?", W / 2, 170, 84, span(t, T(TW, "how") - 0.1, T(TW, "how") + 0.3), "cream")
     big_text(c, "“ONLY A LITTLE.”", W / 2, 1000, 84, span(t, to, to + 0.4), "gold")
+
+
+def felt_did(c, t, t0):
+    """Two dials: how tired they felt, how tired their test scores say they were."""
+    for x, title, v0, v1, w in ((330, "HOW THEY FELT", 0.5, 0.17, T(TW, "used") - 0.2), (1590, "HOW THEY DID", 0.5, 0.90, T(TW, "couldnt") - 0.2)):
+        k = back_out(span(t, w - 0.5, w - 0.15))
+        if k <= 0:
+            continue
+        c.save(); c.translate(x, 470); c.scale(k, k)
+        c.drawRRect(rr(-280, -260, 280, 200, 34), paint("space", 0.86))
+        gauge(c, 0, 90, 200, v0 + (v1 - v0) * back_out(span(t, w, w + 0.6)) + 0.006 * math.sin(t * 6), "AWAKE", "SLEEPY")
+        text(c, title, 0, -170, font("extrabold", 48), color="gold"); c.restore()
+
+
+def s_fridge_shut(c, t, t0):
+    """'Forget the fridge': the door closes on the night-eleven joke."""
+    fridge_scene(c, W, H, t, buzz=0.0)
+    k = ease(span(t, T(TW, "forget") - 0.1, T(TW, "minute") + 0.55))
+    x = W + 60 - (W + 60) * k                                            # the door swings in from the right
+    c.drawRect(skia.Rect(0, 0, W, H), paint("space", 0.55 * k))
+    lin(c, x, 0, x + 900, 0, ["#CBD3E6", "#8E9ABB"], None, skia.Rect(x, 0, W + 80, H)); c.drawRect(skia.Rect(x, 0, x + 34, H), paint("#EDF1FA"))
+    c.drawRRect(rr(x + 110, 300, x + 160, 780, 25), paint("#5D6888"))
+    if x < W:
+        c.drawRect(skia.Rect(x - 40, 0, x, H), soft("space", 0.5, 20))
 
 
 _WIN = None
@@ -478,6 +521,17 @@ def s_india(c, t, t0):
 
 
 # ---------------------------------------------------------------- HOME
+def one_day(c, x, y, r, t, start, until, sleep=None):
+    """The empty 24-hour ring, labelled, until the number is spoken."""
+    a = span(t, start, start + 0.35)
+    if t >= until or a <= 0:
+        return
+    c.drawCircle(x, y, r, paint("#120A28", 0.8 * a)); c.drawCircle(x, y, r, paint("#6B5A9C", 0.9 * a, stroke=r * 0.17))
+    text(c, "ONE DAY", x, y + 4, font("extrabold", r * 0.26), a); text(c, "24 hours", x, y + r * 0.26, font("bold", r * 0.16), a, color="sand")
+    if sleep is not None:
+        q = span(t, sleep, sleep + 0.4); c.drawArc(skia.Rect(x - r, y - r, x + r, y + r), -90, max(0.01, 10.5 * q), False, paint("gold", q, stroke=r * 0.17, cap=skia.Paint.kButt_Cap))
+
+
 def s_forty(c, t, t0):
     """Same bird, now at night: a sliver of the 24-hour ring is sleep."""
     night_sky(c, W, H, t); st(c, "moon", 420, 220, 150, border=0); glow(c, 420, 220, 260, "cream", 0.3)
@@ -488,7 +542,9 @@ def s_forty(c, t, t0):
     frigatebird(c, 700, 540, 0.80, t)
     for k in range(2):
         q = (t * 0.3 + k / 2) % 1; text(c, "z", 850 + 90 * q, 470 - 170 * q, font("extrabold", 44 + 40 * q), 0.9 * math.sin(math.pi * q), color=ICE)
-    a = T(HM, "forty"); day_ring(c, 1400, 440, 280, 42, ease(span(t, a - 0.1, a + 0.6)), "gold", t, "40 MIN", "of sleep a day", span(t, t0, t0 + 0.4))
+    a = T(HM, "forty"); one_day(c, 1400, 440, 280, t, t0 + 0.1, a - 0.1, T(HM, "sleeps") - 0.1)
+    if t > a - 0.1:
+        day_ring(c, 1400, 440, 280, 42, max(0.6, ease(span(t, a - 0.1, a + 0.5))), "gold", t, "40 MIN", "of sleep a day", 1.0)
 
 
 def ring40(c, t, t0):
@@ -524,7 +580,9 @@ def s_nest(c, t, t0):
     for k in range(3):
         q = (t * 0.3 + k / 3) % 1; text(c, "z", 700 + 130 * q, 440 - 230 * q, font("extrabold", 56 + 60 * q), math.sin(math.pi * q), color=ICE)
     tt = T(HM, "twelve")
-    day_ring(c, 1370, 480, 280, 12.8 * 60, ease(span(t, tt - 0.2, tt + 0.7)), "teal", t, "12+ HOURS", "of sleep a day", span(t, t0, t0 + 0.4))
+    one_day(c, 1370, 480, 280, t, t0 - 0.3, tt - 0.2)
+    if t >= tt - 0.2:
+        day_ring(c, 1370, 480, 280, 12.8 * 60, max(0.06, ease(span(t, tt - 0.2, tt + 0.7))), "teal", t, "12+ HOURS", "of sleep a day", 1.0)
     tl = T(HM, "lazy")
     if t > tl - 0.5:
         q = back_out(span(t, tl - 0.5, tl - 0.1)); c.save(); c.translate(560, 860); c.scale(q, q)
@@ -554,7 +612,7 @@ def s_fridge_out(c, t, t0):
 def s_bed(c, t, t0):
     tb = T(HM, "bed")
     off = span(t, tb - 0.05, tb + 0.12)
-    bedroom(c, W, H, t, lit=1 - off, sleep=span(t, tb + 0.3, tb + 1.0))
+    bedroom(c, W, H, t, lit=1 - 0.45 * off, sleep=span(t, tb + 0.3, tb + 1.0))
     label("GO TO BED", tb - 0.4, x=W / 2, y=130, size=72, color="gold", until=T(HM, "still"))(c, t, t0)
 
 
@@ -619,14 +677,14 @@ def SHOTS():
         (T(N1, "you", 4) - 0.12, layer(clip("tv_b", start=14.0), send), "cut"),
         # night three
         (B(N3) - 0.55, night_card("NIGHT 3", "The boss", lambda c, t: phone(c, 0, 105, 210, t, rot=6, buzz=1.0, line="4:00")), "iris"),
-        (T(N3, "you") - 0.12, layer(clip("type_b", start=7.0), c4("4:00 AM", T(N3, "four") - 0.1, x=400, y=170, size=84, color="gold")), "fade"),
-        (T(N3, "now") - 0.12, layer(clip("phone_bed_lying", start=4.0, focus=0.4), boss_ping), "cut"),
+        (T(N3, "you") - 0.12, layer(clip("type_b", start=7.0), lift(0.30), c4("4:00 AM", T(N3, "four") - 0.1, x=400, y=170, size=84, color="gold")), "fade"),
+        (T(N3, "now") - 0.12, layer(clip("phone_bed_lying", start=4.0, focus=0.4), lift(0.42), boss_ping), "cut"),
         (T(N3, "by") - 0.12, layer(clip("type_b", start=9.0), s_week), "cut"),
-        (T(N3, "and", 2) - 0.12, layer(clip("office_exit", start=2.0, rate=0.9), invites), "cut"),
-        (T(N3, "the", 2) - 0.12, layer(clip("office_exit", start=20.0), paper90), "cut"),
+        (T(N3, "and", 2) - 0.12, layer(clip("office_exit", start=2.0, rate=0.9), lift(0.30), invites), "cut"),
+        (T(N3, "the", 2) - 0.12, layer(clip("office_exit", start=20.0), lift(0.40), paper90), "cut"),
         (T(N3, "and", 4) - 0.12, clip("yawn_a", start=26.0), "cut"),
         (T(N3, "so") - 0.12, s_taken, "cut"),
-        (T(N3, "does") - 0.15, layer(clip("phone_bed_lying", start=30.0, focus=0.4), dim(0.35), ask("Does your boss message you at night?", T(N3, "does"))), "fade"),
+        (T(N3, "does") - 0.15, layer(clip("phone_bed_lying", start=30.0, focus=0.4), lift(0.48), dim(0.12), ask("Does your boss message you at night?", T(N3, "does")), answers((("YES", "coral"), ("NO", "teal")), (T(N3, "yes"), T(N3, "no")), y=810)), "fade"),
         # night five
         (B(N5) - 0.6, night_card("NIGHT 5", "The race", lambda c, t: cyclist(c, 0, 100, 0.42, t)), "iris"),
         (T(N5, "you") - 0.12, s_friends, "fade"),
@@ -654,23 +712,24 @@ def SHOTS():
         (T(N11, "but", 2) - 0.12, layer(clip("truck_v1", start=10.5), knows), "cut"),
         (T(N11, "you") - 0.12, layer(clip("carkey", start=0.0, rate=0.5, push=(1.0, 1.03)), great), "cut"),
         # the twist
-        (B(TW) - 0.3, layer(clip("india_homes_night", rate=0.45), c4("THIS ONE COULD BE YOU", T(TW, "could") - 0.1, size=72, color="gold")), "fade"),
-        (T(TW, "scientists") - 0.15, layer(clip("lamp_b", start=0.3), nights14), "fade"),
+        (B(TW) - 0.3, s_fridge_shut, "fade"),
+        (T(TW, "because") - 0.12, layer(clip("india_homes_night", rate=0.8, push=(1.05, 1.22), hold=2.4), lift(0.22), c4("THIS ONE COULD BE YOU", T(TW, "could") - 0.1, size=72, color="gold")), "fade"),
+        (T(TW, "scientists") - 0.15, layer(clip("lamp_b", start=0.3), lift(0.45), nights14), "fade"),
         (T(TW, "by") - 0.15, s_score, "cut"),
         (T(TW, "so") - 0.15, s_gauge, "cut"),
-        (T(TW, "and", 3) - 0.15, layer(clip("yawn_a", start=2.0), c4("THEY COULDN'T TELL ANY MORE", T(TW, "couldnt") - 0.1, y=960, size=62)), "fade"),
+        (T(TW, "and", 3) - 0.15, layer(clip("yawn_a", start=2.0), felt_did, c4("THEY COULDN'T TELL ANY MORE", T(TW, "couldnt") - 0.1, y=960, size=62)), "fade"),
         (T(TW, "and", 4) - 0.15, s_india, "fade"),
         (T(TW, "less") - 0.12, layer(clip("alarm_off", start=22.0), c4("UNDER 6 HOURS", T(TW, "six", 2) - 0.1, x=1400, y=170, size=72, color="gold")), "cut"),
-        (T(TW, "so", 3) - 0.15, clip("yawn_b", start=0.2, rate=0.9), "cut"),
+        (T(TW, "so", 3) - 0.15, layer(clip("yawn_b", start=0.2, rate=0.9), c4("THIS TIRED", T(TW, "that") - 0.1, x=420, y=860, size=72, color="coral"), c4("BUT IT FEELS NORMAL", T(TW, "think") - 0.1, x=560, y=980, size=72, color="gold")), "cut"),
         # home
         (B(HM) - 0.5, clip("bird_c", start=0.0, focus=0.5, push=(1.25, 1.35)), "fade"),
         (T(HM, "for") - 0.12, s_ten, "cut"),
         (T(HM, "and") - 0.12, s_forty, "fade"),
         (T(HM, "then") - 0.12, s_nest, "fade"),
         (T(HM, "so") - 0.15, s_fridge_out, "fade"),
-        (T(HM, "and", 5) - 0.15, clip("phone_bed_lying", start=20.0, focus=0.4), "fade"),
+        (T(HM, "and", 5) - 0.15, layer(clip("boy_phone_bed", start=1.0), lift(0.25), c4("ONE MORE VIDEO?", T(HM, "one") - 0.1, x=480, y=170, size=72, color="gold")), "fade"),
         (T(HM, "just") - 0.12, s_bed, "cut"),
-        (T(HM, "how") - 0.15, layer(clip("lamp_b", start=18.5), dim(0.15), ask("How many hours did you sleep last night?", T(HM, "how"))), "fade"),
+        (T(HM, "how") - 0.15, layer(clip("lamp_b", start=18.5), lift(0.45), dim(0.10), ask("How many hours did you sleep last night?", T(HM, "how")), answers((("4", "coral"), ("5", "coral"), ("6", "#C99A2E"), ("7", "teal"), ("8", "teal")), T(HM, "sleep") - 0.1, y=810, gap=190, s=2.0)), "fade"),
         (T(HM, "and", 7) - 0.12, s_sub, "cut"),
         (T(HM, "next") - 0.15, s_gulf, "fade"),
         (T(HM, "but") - 0.15, end_screen(), "fade"),

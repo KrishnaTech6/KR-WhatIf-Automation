@@ -148,7 +148,8 @@ def v_track(vt):
                 c.drawRect(skia.Rect(980 + (k % 2) * 18, y - 6 + (k // 2) * 17, 998 + (k % 2) * 18, y + 11 + (k // 2) * 17), paint("cream" if (k + k // 2) % 2 else INK))
             c.drawLine(CX, y - 6, CX, y + 60, paint("cream", 0.8, stroke=6))
             cyclist(c, 190 + 650 * min(1, p), y + 22, 0.62, t, jersey=col_, speed=1.0 if i == 0 else 1.3 - 0.75 * sl, slump=sl * 0.9)
-            text(c, lab, 60, y - 320 + 30, font("extrabold", 46), 1.0, align="left", color="cream" if i == 0 else "gold")
+            lc = "cream" if i == 0 else "gold"; f_ = font("extrabold", 46)       # the lane label stays on the side the rider isn't
+            text(c, lab, 1030 - text_w(lab, f_), y - 290, f_, 1 - span(a, 0.28, 0.36), align="left", color=lc); text(c, lab, 60, y - 290, f_, span(a, 0.45, 0.53), align="left", color=lc)
         text(c, "HALFWAY", CX, 1250, font("bold", 40), span(t, th - 0.4, th))
         vl("LEGS EMPTY", tn - 0.1, y=290, size=72, color="coral", until=ts - 0.2)(c, t, t0)
         vl("SAME FINISH TIME", ts - 0.1, y=290, size=76, color="gold")(c, t, t0)
@@ -162,7 +163,7 @@ def v_eight(vt):
         for i in range(8):
             row, k = divmod(i, 3); n = 3 if row < 2 else 2
             x = CX + (k - (n - 1) / 2) * 345; y = 610 + row * 298
-            p = back_out(span(t, te - 0.5 + i * 0.12, te - 0.2 + i * 0.12))
+            p = back_out(span(t, t0 + 0.12 + i * 0.14, t0 + 0.42 + i * 0.14))
             if p > 0:
                 c.save(); c.translate(x, y); c.scale(p, p); held_rider(c, 0, 0, 0.76, t + i, jersey=js[i]); c.restore()
         vl("ALL 8 NEEDED HELP", te, y=290, size=80, color="gold")(c, t, t0)

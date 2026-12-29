@@ -1,6 +1,6 @@
 {
- "stage": "waiting_frames",
+ "stage": "waiting_final",
  "title": "What If You Never Felt Tired Again?",
  "fails": 0,
- "notes": "29 Dec: voice done (main 279 s, short 50 s, reel 49 s, gate passed). Frames sent at checkpoint 2; timing is real (from the audio). Footage came through vidIQ find_broll + reused clips; re-download with the urls in broll/sources.json (legs_b is h-flipped)."
+ "notes": "29 Dec: checkpoint 3 sent (main 283 s, Short 50 s, Reel 49 s, thumbnail). Waiting for Krishna's OK, then Stage 6 + publish. Rendered mp4s are only in the session (git-ignored): if the session is gone, re-download clips with the urls in broll/sources.json (legs_b is h-flipped, boy_phone_bed is cropped 1.7x), re-fetch the voice and re-render. No release times picked yet."
 }
