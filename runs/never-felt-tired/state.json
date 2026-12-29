@@ -1,6 +1,6 @@
 {
- "stage": "publishing",
+ "stage": "done",
  "title": "What If You Never Felt Tired Again?",
  "fails": 0,
- "notes": "Final OK 29 Dec. Files on branch release-files/never-felt-tired. vidIQ: uploads MAIN b38692e3-7130-43af-8bc2-ea7585def7ae, SHORT d5648663-9e11-4771-8ffc-b0367b17df1e, REEL 274769d6-14fe-45f0-a0ba-43f43a3c1640; posts main b1f66a31-89a9-4694-a870-5ccc223a31c3 (submitted), short_ig f5d6c9d1-76e3-4ccd-870e-aa5103c899e1 and reel_ig eb78300f-2218-438d-bf0c-8cc325609856 (scheduled). Left: main link -> YouTube Short + Reel drafts, published.json, history."
+ "notes": "Scheduled via vidIQ 29 Dec 2026, see published.json. Files on branch release-files/never-felt-tired."
 }
