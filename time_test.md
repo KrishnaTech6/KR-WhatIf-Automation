@@ -1,4 +1,4 @@
-# Posting-time test (updated Tue 29 Dec 2026, 11:53 PM IST)
+# Posting-time test (updated Wed 30 Dec 2026, 11:42 PM IST)
 
 Each post goes out at a random time inside one window. Score = median of (views at 48 h ÷ that track's typical 48 h views); 1.00 = typical, 1.50 = 50% better. A window counts once it has 3 measured posts; until every window has, posts are spread evenly (exploring). After that 70% of posts go to the best window and the rest keep testing the others.
 
@@ -6,12 +6,12 @@ Each post goes out at a random time inside one window. Score = median of (views 
 
 | Window (IST) | Planned | Measured | Median views @48h | Score |
 | --- | --- | --- | --- | --- |
-| 7-10 AM | 2 | 3 | 8 | 1.00 |
-| 10 AM-1 PM | 2 | 1 | 115 | 13.76 |
-| 1-4 PM | 1 | 1 | 1 | 0.12 |
-| 4-7 PM | 4 | 5 | 3 | 0.36 |
-| 7-10 PM | 2 | 4 | 126 | 15.12 ⭐ |
-| 10 PM-12 AM | 3 | 3 | 3 | 0.36 |
+| 7-10 AM | 2 | 3 | 8 | 1.09 |
+| 10 AM-1 PM | 2 | 1 | 115 | 14.96 |
+| 1-4 PM | 1 | 1 | 1 | 0.13 |
+| 4-7 PM | 4 | 5 | 3 | 0.39 |
+| 7-10 PM | 2 | 4 | 126 | 16.43 ⭐ |
+| 10 PM-12 AM | 3 | 4 | 2 | 0.33 |
 
 Status: exploring (needs 3 measured posts in every window).
 
@@ -19,12 +19,12 @@ Status: exploring (needs 3 measured posts in every window).
 
 | Window (IST) | Planned | Measured | Median views @48h | Score |
 | --- | --- | --- | --- | --- |
-| 7-10 AM | 4 | 6 | 71 | 1.68 |
-| 10 AM-1 PM | 4 | 8 | 31 | 0.74 |
-| 1-4 PM | 4 | 5 | 15 | 0.35 |
-| 4-7 PM | 5 | 3 | 475 | 11.18 ⭐ |
-| 7-10 PM | 6 | 10 | 59 | 1.39 |
-| 10 PM-12 AM | 4 | 4 | 27 | 0.64 |
+| 7-10 AM | 4 | 6 | 71 | 1.83 |
+| 10 AM-1 PM | 4 | 8 | 31 | 0.81 |
+| 1-4 PM | 4 | 6 | 14 | 0.35 |
+| 4-7 PM | 5 | 3 | 475 | 12.17 ⭐ |
+| 7-10 PM | 6 | 10 | 59 | 1.51 |
+| 10 PM-12 AM | 4 | 4 | 27 | 0.69 |
 
 Status: **best = 4-7 PM**
 
@@ -43,9 +43,6 @@ Status: exploring (needs 3 measured posts in every window).
 
 ## Coming up
 
-- Wed 30 Dec 10:08 AM · YouTube main videos · never-felt-tired main (10 AM-1 PM)
-- Wed 30 Dec 03:27 PM · Instagram Reels · couldnt-feel-pain reel (1-4 PM)
-- Wed 30 Dec 05:56 PM · YouTube Shorts · couldnt-feel-pain reel (4-7 PM)
 - Thu 31 Dec 10:26 AM · YouTube Shorts · never-felt-tired short (10 AM-1 PM)
 - Thu 31 Dec 11:47 AM · Instagram Reels · never-felt-tired short (10 AM-1 PM)
 - Fri 01 Jan 05:32 PM · YouTube Shorts · never-felt-tired reel (4-7 PM)
