@@ -1,58 +1,60 @@
 TITLE: What If Every Indian in the Gulf Came Home Tomorrow?
 LANG: en
 ENGINE: aiawaaz
-KEY_BEATS: hook, twist, home
+KEY_BEATS: hook, twist, table
 HARD_CUT_BEFORE: twist
 
 [Hook - the landing | tense]
-Nearly one crore Indians just flew home.
-Every Indian in the Gulf came back on the same day, and none of them are going back.
+Every Indian in the Gulf just flew home.
+That's nearly one crore people, all on the same day, and they're not going back.
 So the money they send home every month stops tonight.
 
 [Hour one - the airport | neutral]
-Hour one. The arrivals hall in Kochi is full, and the planes keep landing.
-But here's the thing. Even if nobody in your family works there, your petrol is about to feel this.
-[curious] And the place that will miss these people most? It isn't even India.
-India has actually been through this before. Twice. (pause 0.8 reveal)
+Hour one. Even if nobody in your family works there, your petrol could cost more because of this. You'll see how in a minute.
+[curious] And outside India, one country has just lost about a third of its people. Which one? (pause 0.8 reveal)
 
 [Day one - the phone | warm]
 Day one. In a house in Kerala, a mother checks her phone for the money her son sends every month.
 It doesn't come. Her son is sitting right next to her. (pause 1.0 weight)
-{tense} Here's what that money adds up to. Indians in the Gulf send home somewhere around forty-five to fifty billion dollars a year.
-On average, that's roughly thirty-five to forty thousand rupees a month for every Indian living there. And today, all of it is zero.
-{neutral} Kerala gets hit the hardest. About eight out of ten people from Kerala who live abroad are in the Gulf.
+{tense} And it's a lot of money. If you share it out equally, it's roughly thirty-five to forty thousand rupees a month for every Indian in the Gulf, children included.
+{neutral} That money was paying for school fees, a loan, maybe a sister's wedding. And today, it's zero.
 
 [Week one - your petrol | tense]
-Week one. Maybe you don't live in Kerala, and you've never been to Dubai. So this isn't your problem, right?
-India buys more from the world than it sells. Money sent home by Indians abroad covers close to half of that gap.
-And almost two out of every five of those dollars come from the Gulf. (pause 0.8 reveal)
-Take that away, and India has fewer dollars to pay for oil, phones and everything else it buys from outside.
-When that happens, the rupee can get weaker. And a weaker rupee makes the oil India buys, and the petrol in your bike, cost more. (pause 1.0 music)
-If you didn't know your petrol was tied to a worker in Dubai, hit like so someone else finds out too.
-Does someone in your family work in the Gulf? Tell me which country in the comments, or just send this to them.
+Week one. Maybe you don't know anyone in the Gulf. So this isn't your problem, right?
+Well, India buys more from the world than it sells. Money sent home by Indians abroad covers close to half of that gap.
+And almost two out of every five rupees of that money come from the Gulf. (pause 0.8 reveal)
+Take that away, and India has fewer dollars to pay for the oil it buys from outside.
+So the rupee can get weaker, that oil costs more, and you feel it at the petrol pump. (pause 1.0 music)
+Does someone in your family work in the Gulf? Tell me which country in the comments.
 
-[Week two - Dubai | playful]
-Week two. Now, the place that misses them most. Dubai.
-In the U A E, about one in three people is Indian. So one morning, one in three people in the whole country just isn't there.
-Shops stay shut. Building sites go quiet. Nobody answers at the front desk.
+[Week two - the Emirates | playful]
+Week two. And that country that lost about a third of its people? It's the U A E, where Dubai is.
+About one in three people there is Indian. So shops stay shut, building sites go quiet, and nobody answers at the front desk.
 [surprised] We usually think of America when we think of Indians abroad.
 But for every Indian citizen living in America, more than four are living in the Gulf.
+If you also thought of America first, a like helps this reach someone else who would.
 
-[Month one - the twist | deep]
-Month one. Those two times it already happened.
-In nineteen ninety, Iraq invaded Kuwait, and more than a lakh Indians were stuck there.
-Most of them went by road to Amman, in Jordan. From there, Air India ran four hundred and eighty-eight flights home. It went into the Guinness World Records.
-One boy left behind his three bicycles, his school and his friends. The only thing he carried was a video player. (pause 1.2 weight)
-Then, during Covid, about fifteen lakh people came back to Kerala in just over a year, almost all of them from the Gulf.
-More than ten lakh of them said they had lost their jobs. (pause 1.0 weight)
-{wonder} And here's the part we forget. Gulf countries treat these workers as temporary, and almost none of them can ever become citizens.
-So nearly every one of these people was always going to come home one day.
-Kerala alone already has about eighteen lakh people who worked abroad and came back.
-So what matters is whether there's work waiting for them here when they do.
+[Month one - the job | neutral]
+Month one. The savings are going down, so now everyone needs work, all at the same time.
+Here's a real example. One man used to earn about thirty thousand rupees a month at a jewellery shop in Saudi Arabia.
+In May twenty twenty-six, he was at his cousins' tea stall in Kanpur, making barely a third of that. (pause 0.8 weight)
+{tense} Now think of that happening to lakhs of people in the same month.
+And India already needs nearly eighty lakh new jobs every year, even without them.
+So an electrician back from Qatar goes for the same job as the electrician on your street. And one of them might say yes to less money.
 
-[Year one - home | playful]
-Take one banker from Abu Dhabi. He came home during Covid and started breeding dogs.
-{warm} And in that house in Kerala, the money didn't come this month. But her son is here, at home with her. (pause 1.0 music)
-If someone in your family came home tomorrow, what work would they do here? Even one line is enough.
-If you want the next What If, subscribe.
+[The real world - twist | deep]
+Now, the real world. Because parts of this have already happened.
+In nineteen ninety, Iraq invaded Kuwait, and more than a lakh Indians had to get out.
+One boy left behind his three bicycles, his school and his friends. All he carried was a video player. (pause 1.2 weight)
+During Covid, about fifteen lakh people came back to Kerala, and more than ten lakh of them said they'd lost their jobs.
+And then in twenty twenty-six, a war reached the Gulf, and it still isn't over. You'd think everyone would rush home.
+And lakhs of people did fly to India. But from what's been reported, most Indian workers stayed. (pause 1.5 weight)
+{wonder} Some couldn't get out. Others had loans to pay, or a family living on that money.
+And if they did come home, would they find work here?
+
+[Back home - the table | warm]
+Back in that house in Kerala, her son is still home. He's eating at her table, and she's really happy about that.
+But tomorrow morning, he's going out to look for work again. (pause 1.0 music)
+If someone in your family came home tomorrow, what work would they do here? Tell me in the comments.
+And subscribe if you want to see the next one.
 Next time: what if petrol cost two hundred rupees a litre?... But that story... is for the next What If.
