@@ -7,10 +7,8 @@ from krwi.timeline import T, at, B, E  # noqa: F401   match_flare(), heartbeat()
 
 
 def HITS():
-    return [
-        # (T("hook", "gone"), X.impact(1, 0.8), 0.6),
-        # (at("hook", "scariest", 0.0), X.heartbeat(), 0.6),
-    ]
+    """The chapter cards sit on footage (not the engine's card()), so their soft impacts are added here."""
+    return [(B(b) - 0.55, X.impact(i + 3, 0.7), 0.45) for i, b in enumerate(("hour_one", "day_one", "week_one", "week_two", "month_one"))]
 
 
 def AMB():

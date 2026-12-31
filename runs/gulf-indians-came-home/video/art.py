@@ -80,7 +80,7 @@ def figure(k, x, y, s, i=0, old=False, child=False, female=False, cloth=None, mo
         for sg in (-1, 1):
             k.drawCircle(x + sg * 13 * s, y - 312 * s, 4.6 * s, paint("#22181C"))
             k.drawLine(x + sg * 7 * s, y - 324 * s, x + sg * 19 * s, y - 325 * s, paint(hair, stroke=3.4 * s))
-        m_ = skia.Path(); m_.moveTo(x - 10 * s, y - 293 * s); m_.quadTo(x, y - (299 if sad else 284) * s, x + 10 * s, y - 293 * s)
+        m_ = skia.Path(); m_.moveTo(x - 10 * s, y - 293 * s); m_.quadTo(x, y - (293 if sad == "flat" else 299 if sad else 284) * s, x + 10 * s, y - 293 * s)
         k.drawPath(m_, paint("#6B2E24", stroke=3.4 * s))
         if female:
             k.drawCircle(x, y - 326 * s, 3.4 * s, paint("#C0392B")) if bindi else None

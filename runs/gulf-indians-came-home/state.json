@@ -1,6 +1,6 @@
 {
- "stage": "waiting_frames",
+ "stage": "render",
  "title": "What If Every Indian in the Gulf Came Home Tomorrow?",
  "fails": 0,
- "notes": "Checkpoint 1 OK 31 Dec 2026 (make it now, package 1). Voice done with AI Awaaz (3:56, audio/ is git-ignored: regenerate from AI Awaaz history ids 993987-994043 or fetch again if the workspace is gone). Frames v3 sent at checkpoint 2, 1 Jan 2027. Pexels pages are readable through web-fetch, no Chrome needed. Before release: re-check the war news and the line 'it still isn't over'."
+ "notes": "Checkpoint 2 OK 1 Jan 2027. Rendering. Checkpoint 1 OK 31 Dec 2026 (make it now, package 1). Voice done with AI Awaaz (3:56, audio/ is git-ignored: regenerate from AI Awaaz history ids 993987-994043 or fetch again if the workspace is gone). Frames v3 sent at checkpoint 2, 1 Jan 2027. Pexels pages are readable through web-fetch, no Chrome needed. Before release: re-check the war news and the line 'it still isn't over'."
 }

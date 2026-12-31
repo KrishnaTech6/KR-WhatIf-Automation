@@ -153,6 +153,8 @@ def s_landing(c, t, t0):
             x = ((i * gap + (t - t0) * sp * (1.6 if row else 1.2) + row * 70) % (W + 260)) - 130
             traveller(c, x, y + 10 * math.sin(t * 7 + i), s, t, row * 17 + i)
     headline(c, "WHAT IF EVERY INDIAN IN THE GULF CAME HOME?", W / 2, 105, 66, 1.0, seed=5, rot=-1)
+    dx, dy, _ = jit("n99", t, 1.2)
+    index_card(c, 1050 + dx, 445 + dy, 700, 230, rot=-3, seed=41); type_text(c, "99 LAKH PEOPLE", 1050 + dx, 450 + dy, 84, 1.0, color=RED_INK)
 
 
 def s_crore(c, t, t0):
@@ -483,7 +485,7 @@ def twofive(c, t, t0):
             up = 70 * ease(span(t, tt - 0.1, tt + 0.3)) if i < 2 else 0
             env(c, 330 + i * 315, 620 - up + (1 - q) * 600, 285, t, f"tf{i}", "GULF" if i < 2 else None, span(t, tg - 0.15 + i * 0.12, tg + 0.1 + i * 0.12), col="#F0C67A" if (i < 2 and up > 10) else "#E9D9B0")
     headline(c, "ALMOST 2 OUT OF EVERY 5 RUPEES", W / 2, 905, 60, span(t, tt - 0.1, T("week_one", "five") + 0.3), seed=4, ink=RED_INK)
-    src("RBI survey, 2023-24", t0 + 0.4, y=1040)(c, t, t0)
+    src("RBI survey, 2023-24", t0 + 0.4, x=300, y=1040)(c, t, t0)
 
 
 def rupee(c, t, t0):
@@ -592,8 +594,10 @@ def s_1990(c, t, t0):
     M90.draw(c, t, gulf=True)
     k_, a_ = M90.xy(47.8, 29.4), M90.xy(35.9, 31.95); b_ = M90.xy(72.9, 19.1)
     ti, tg = T("the_real_world", "kuwait"), T("the_real_world", "get")
-    pin(c, *k_); tag_(c, "KUWAIT", k_[0] + 120, k_[1] - 62, 40, span(t, ti - 0.3, ti + 0.1))
-    red_string(c, [k_, ((k_[0] + a_[0]) / 2, k_[1] - 22), a_], span(t, ti - 0.1, ti + 1.0)); tag_(c, "IRAQ", *M90.xy(43.4, 33.9), 40, 1.0)
+    if t > ti - 0.3:
+        pin(c, *k_)
+    tag_(c, "KUWAIT", k_[0] + 120, k_[1] - 62, 40, span(t, ti - 0.3, ti + 0.1))
+    red_string(c, [k_, ((k_[0] + a_[0]) / 2, k_[1] - 22), a_], span(t, ti - 0.1, ti + 1.0)); tag_(c, "IRAQ", *M90.xy(43.4, 33.9), 40, span(t, T("the_real_world", "iraq") - 0.2, T("the_real_world", "iraq") + 0.1))
     if t > ti + 0.9:
         pin(c, *a_); tag_(c, "AMMAN", a_[0] + 30, a_[1] - 75, 40, 1.0); u = ease(span(t, ti + 1.0, tg + 0.1))
         for i in range(5):
@@ -601,8 +605,11 @@ def s_1990(c, t, t0):
             x = a_[0] + (b_[0] - a_[0]) * v; y = a_[1] + (b_[1] - a_[1]) * v - 150 * math.sin(math.pi * v)
             if v > 0:
                 cutout(c, lambda k: airliner(k, x, y, 0.75, 20 + 16 * v), border=3, shadow=(5, 9))
+    if t < T("the_real_world", "nineteen") - 0.15:
+        headline(c, "PARTS OF THIS HAVE HAPPENED", 800, 850, 54, span(t, T("the_real_world", "parts") - 0.1, T("the_real_world", "happened")), seed=5)
+        return
     dx, dy, _ = jit("yr", t, 1.5)
-    index_card(c, 800 + dx, 800 + dy, 620, 300, rot=-3, seed=41); type_text(c, "1990", 800 + dx, 760 + dy, 150, 1.0, color=RED_INK)
+    index_card(c, 800 + dx, 800 + dy, 620, 300, rot=-3, seed=41); type_text(c, "1990", 800 + dx, 760 + dy, 150, span(t, T("the_real_world", "nineteen") - 0.1, T("the_real_world", "ninety") + 0.3), color=RED_INK)
     type_text(c, "more than 1 lakh Indians", 800 + dx, 880 + dy, 42, span(t, T("the_real_world", "lakh") - 0.4, T("the_real_world", "lakh") + 0.4))
 
 
@@ -648,12 +655,18 @@ def s_boy(c, t, t0):
 def covid(c, t, t0):
     """Fifteen people for fifteen lakh; more than ten of them have lost their jobs."""
     tt = T("the_real_world", "ten")
+    ta = T("the_real_world", "fifteen")
     for i in range(15):
+        if t < ta - 0.6 + i * 0.07:
+            continue
         x, y = 260 + (i % 8) * 200 + (100 if i > 7 else 0), 570 if i < 8 else 965
         person(c, x, y, 0.95, t, key=f"cv{i}", i=i, female=i % 3 == 1, mono="#6F675C" if (i < 11 and t > tt + i * 0.05) else None)
         if i < 11 and t > tt + i * 0.05:
             tag_(c, "NO JOB", x, y - 175, 32, 1.0, rot=-8)
-    headline(c, "15 LAKH BACK IN KERALA · 10 LAKH+ LOST THEIR JOBS", W / 2, 110, 48, span(t, tt - 0.6, tt + 0.3), seed=44)
+    if t < tt - 0.3:
+        headline(c, "COVID: 15 LAKH CAME BACK TO KERALA", W / 2, 110, 56, span(t, T("the_real_world", "covid") - 0.2, T("the_real_world", "lakh", 2) + 0.2), seed=44)
+    else:
+        headline(c, "10 LAKH+ LOST THEIR JOBS", W / 2, 110, 64, span(t, tt - 0.3, tt + 0.5), seed=45, ink=RED_INK)
     src("Norka data, May 2020 to July 2021", t0 + 0.3, y=1036)(c, t, t0)
 
 
@@ -667,7 +680,7 @@ def stayed(c, t, t0):
             if u < 1:
                 c.save(); c.translate(u * 900, -u * 900)
                 hat = not go
-                person(c, x, y, s, t, key=f"st{r_}{i}", i=i + r_, cloth=["#3D5A80", "#3C6E71", "#C98B3C"][i % 3], female=(i + r_) % 5 == 3); c.restore()
+                person(c, x, y, s, t, key=f"st{r_}{i}", i=i + r_, cloth=["#56687F", "#5E7573", "#7F776A"][i % 3], female=(i + r_) % 5 == 3, sad="flat"); c.restore()
     headline(c, "MOST STAYED", W / 2, 230, 110, span(t, ts - 0.15, ts + 0.25), seed=45)
     src("DW, Semafor, East Asia Forum, 2026", t0 + 0.6, x=960, y=62)(c, t, t0)
 
@@ -690,7 +703,7 @@ def tease_bg(c, t):
     def pump(k):
         k.drawRRect(rr(790, 370, 1130, 1010, 26), paint("#C0392B")); k.drawRRect(rr(835, 420, 1085, 600, 12), paint("#F4EFE3")); k.drawRect(skia.Rect(760, 1000, 1160, 1040), paint("#2A2A33"))
         k.drawPath(path(("M", 1130, 520), ("C", 1270, 540, 1250, 850, 1205, 890), ("C", 1175, 920, 1165, 870, 1167, 790)), paint("#2A2A33", stroke=20))
-    cutout(c, pump, border=8); type_text(c, "₹200", 960, 510, 100, 1.0, color=RED_INK); type_text(c, "PETROL", 960, 720, 66, 1.0, color="#FFFFFF")
+    cutout(c, pump, border=8); type_text(c, f"₹{int(200 * ease_out(span(t, T('back_home', 'petrol') - 0.2, T('back_home', 'hundred') + 0.4)))}", 960, 510, 100, 1.0, color=RED_INK); type_text(c, "PETROL", 960, 720, 66, 1.0, color="#FFFFFF")
 
 
 def bill(c, t, t0):
@@ -713,10 +726,10 @@ def s_ticket(c, t, t0):
     whatif(c, t)
 
 
-def pump(t0_, t1_, x=960, y=1010, s=1.0, text="PRICE"):
+def pump(t0_, t1_, x=960, y=1010, s=1.0, text="PRICE", u0=0.0, u1=1.0):
     """A paper petrol pump whose needle climbs between t0_ and t1_ (no invented number on it)."""
     def f(c, t, t0):
-        dx, dy, _ = jit("pp", t, 1.2); u = ease(span(t, t0_, t1_))
+        dx, dy, _ = jit("pp", t, 1.2); u = u0 + (u1 - u0) * ease(span(t, t0_, t1_))
         c.save(); c.translate(x + dx, y + dy); c.scale(s, s)
         def d(k):
             k.drawPath(path(("M", 190, -560), ("C", 340, -540, 320, -200, 270, -150), ("C", 235, -120, 222, -180, 226, -270)), paint("#2A2A33", stroke=22))
@@ -763,7 +776,7 @@ def s_rush(c, t, t0):
 
 
 def s_didfly(c, t, t0):
-    WIDE.draw(c, t); stream(c, WIDE, t, t0 - 4, n=13, s=0.7)
+    WIDE.draw(c, t); c.drawRect(skia.Rect(0, 0, W, H), paint("#2A2A33", 0.25)); stream(c, WIDE, t, t0 - 4, n=6, s=0.7, dur=6.5)
     headline(c, "LAKHS DID FLY TO INDIA", 800, 850, 60, span(t, T("the_real_world", "lakhs") - 0.1, T("the_real_world", "fly") + 0.2), seed=13)
     src("Passengers, Feb to Apr 2026 · MEA", t0 + 0.5, x=420, y=1036)(c, t, t0)
 
@@ -796,3 +809,22 @@ def s_savings(c, t, t0):
 
 def s_tease(c, t, t0):
     tease_bg(c, t); headline(c, "NEXT: WHAT IF PETROL COST ₹200?", W / 2, 200, 74, span(t, T("back_home", "what", 2) - 0.2, T("back_home", "litre")), seed=16)
+
+
+def lift(a=0.3):
+    """Brighten a dark clip."""
+    def f(c, t, t0):
+        p = paint("#C8C8C8", a); p.setBlendMode(skia.BlendMode.kColorDodge); c.drawRect(skia.Rect(0, 0, W, H), p)
+    return f
+
+
+def chap(value, name, clip_name, start=0.0, **kw):
+    """Chapter card over the chapter's own footage (no blank frame between chapters)."""
+    base = clip(clip_name, start=start, **kw)
+    def f(c, t, t0):
+        base(c, t, t0); c.drawRect(skia.Rect(0, 0, W, H), paint("#000000", 0.35))
+        q = back_out(span(t, t0, t0 + 0.35)); dx, dy, _ = jit("ch" + value, t, 1.4)
+        c.save(); c.translate(W / 2 + dx, H / 2 + dy); c.scale(q, q); index_card(c, 0, 0, 940, 430, rot=-2, seed=9)
+        c.rotate(-2); type_text(c, value, 0, -30, 150, span(t, t0 + 0.15, t0 + 0.6), color=RED_INK); type_text(c, name, 0, 118, 54, span(t, t0 + 0.4, t0 + 0.85)); c.restore()
+    f.__name__, f.kind, f.clip, f.card = "card", "broll", clip_name, True
+    return f
