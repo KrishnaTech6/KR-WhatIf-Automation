@@ -217,7 +217,7 @@ Titles not scored on vidIQ: 0 credits until 22 Jan.
 ## Visual approach
 
 - **Style: collage** (India, money, families). Bold captions: no.
-- **Footage ~60%** (`video/footage.txt`). No war footage, smoke or damage anywhere.
+- **Footage 52%** as built (clips in `broll/sources.json`, shots in `video/shots.py`, which replace the scene notes above where they differ): clips that looked foreign or too much like news were swapped for paper scenes. No war footage, smoke or damage anywhere.
 - **Chapter cards:** HOUR 1 · DAY 1 · WEEK 1 · WEEK 2 · MONTH 1 · THE REAL WORLD · BACK HOME.
 - **Threads:** the two chairs; the envelopes; the blank country.
 
