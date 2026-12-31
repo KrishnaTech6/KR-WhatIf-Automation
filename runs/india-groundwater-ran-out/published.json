@@ -1,0 +1,39 @@
+{
+ "main": {
+  "id": "J6OPFXXBsNI",
+  "url": "https://youtu.be/J6OPFXXBsNI",
+  "locked_private": false,
+  "publish_at": "2026-12-26T14:37:00Z"
+ },
+ "shorts": [
+  {
+   "id": "IwWvBzDZLd4",
+   "url": "https://youtube.com/shorts/IwWvBzDZLd4",
+   "locked_private": false,
+   "publish_at": "2026-12-27T18:25:00Z",
+   "file": "SHORT.mp4"
+  },
+  {
+   "id": "y7hhg5uHskI",
+   "url": "https://youtube.com/shorts/y7hhg5uHskI",
+   "locked_private": false,
+   "publish_at": "2026-12-28T09:52:00Z",
+   "file": "REEL.mp4"
+  }
+ ],
+ "vidiq_posts": {
+  "main": "25ce72ab-ad0e-4d2e-857b-28b25ba64808",
+  "short": "4a65ae74-5a32-44cd-82dc-1d00c3ae413c",
+  "reel": "64ae00c6-81d6-4a9e-8dcb-f518ca2379d1",
+  "short_yt": "d734c80a-190b-4c6c-9889-cdbf612b50d7",
+  "reel_yt": "0f0ac170-d5ac-4dfa-91cc-3faf1b6e5799"
+ },
+ "release_ist": {
+  "main": "Sat 26 Dec 08:07 PM",
+  "short_yt": "Sun 27 Dec 11:55 PM",
+  "short_ig": "Sun 27 Dec 10:55 PM",
+  "reel_yt": "Mon 28 Dec 03:22 PM",
+  "reel_ig": "Mon 28 Dec 07:50 AM"
+ },
+ "files_cleaned": false
+}
