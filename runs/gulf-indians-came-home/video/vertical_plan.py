@@ -162,7 +162,7 @@ def plan_reel(vt):
         native(T_("say") - 0.15, vlayer(vclip("plane_close_v", start=1.0), lambda c, t, t0: vwi(c, t), vhl("EVERYONE FLEW HOME", T_("flown"), y=1080, size=66))),
         native(T_("and") - 0.15, v_table(vt)),
         native(T_("but") - 0.15, vlayer(vclip("counting_notes", start=0.5, focus=0.5), vhl("THAT MONEY PAID FOR...", T_("money", 2), y=320, size=58))),
-        native(T_("school") - 0.15, vlayer(vclip("boy_wait", start=5.0, focus=0.66), vhl("SCHOOL FEES", T_("school"), y=320, size=90))),
+        native(T_("school") - 0.15, vlayer(vclip("boy_wait", start=5.0, focus=0.66), vhl("SCHOOL FEES", T_("school"), y=1120, size=90))),
         native(T_("a") - 0.1, vlayer(vclip("phone_hand_v", start=2.0), vdim(0.25), v_emi)),
         native(T_("maybe") - 0.1, vlayer(vclip("bride_hands", start=0.2, focus=0.6, rate=0.8), vhl("A WEDDING", T_("sisters"), y=320, size=90))),
         native(T_("and", 2) - 0.15, v_goesout(vt)),
