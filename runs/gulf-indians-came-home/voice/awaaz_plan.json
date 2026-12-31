@@ -1,0 +1,217 @@
+{
+ "voice_id": "AIA-RZNJ-7A6J-7CSH",
+ "model": "v2",
+ "language": "en-IN",
+ "jobs": {
+  "main": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "gulf-indians-came-home main 01 Hook - the landing",
+     "chars": 180,
+     "text": "Nearly one crore Indians just flew home. Every Indian in the Gulf came back on the same day, and none of them are going back. So the money they send home every month stops tonight.",
+     "sents": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "gulf-indians-came-home main 02 Hour one - the airport",
+     "chars": 296,
+     "text": "Hour one. The arrivals hall in Kochi is full, and the planes keep landing. But here's the thing. Even if nobody in your family works there, your petrol is about to feel this. [curious] And the place that will miss these people most? It isn't even India. India has actually been through this before. Twice. <break time=\"0.8s\"/>",
+     "sents": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "idx": 3,
+     "title": "gulf-indians-came-home main 03 Day one - the phone",
+     "chars": 516,
+     "text": "Day one. In a house in Kerala, a mother checks her phone for the money her son sends every month. It doesn't come. Her son is sitting right next to her. <break time=\"1.0s\"/> Here's what that money adds up to. Indians in the Gulf send home somewhere around forty-five to fifty billion dollars a year. On average, that's roughly thirty-five to forty thousand rupees a month for every Indian living there. And today, all of it is zero. Kerala gets hit the hardest. About eight out of ten people from Kerala who live abroad are in the Gulf.",
+     "sents": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "idx": 4,
+     "title": "gulf-indians-came-home main 04 Week one - your petrol",
+     "chars": 747,
+     "text": "Week one. Maybe you don't live in Kerala, and you've never been to Dubai. So this isn't your problem, right? India buys more from the world than it sells. Money sent home by Indians abroad covers close to half of that gap. And almost two out of every five of those dollars come from the Gulf. <break time=\"0.8s\"/> Take that away, and India has fewer dollars to pay for oil, phones and everything else it buys from outside. When that happens, the rupee can get weaker. And a weaker rupee makes the oil India buys, and the petrol in your bike, cost more. <break time=\"1.0s\"/> If you didn't know your petrol was tied to a worker in Dubai, hit like so someone else finds out too. Does someone in your family work in the Gulf? Tell me which country in the comments, or just send this to them.",
+     "sents": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "idx": 5,
+     "title": "gulf-indians-came-home main 05 Week two - Dubai",
+     "chars": 405,
+     "text": "Week two. Now, the place that misses them most. Dubai. In the U A E, about one in three people is Indian. So one morning, one in three people in the whole country just isn't there. Shops stay shut. Building sites go quiet. Nobody answers at the front desk. [surprised] We usually think of America when we think of Indians abroad. But for every Indian citizen living in America, more than four are living in the Gulf.",
+     "sents": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "idx": 6,
+     "title": "gulf-indians-came-home main 06 Month one - the twist",
+     "chars": 954,
+     "text": "Month one. Those two times it already happened. In nineteen ninety, Iraq invaded Kuwait, and more than a lakh Indians were stuck there. Most of them went by road to Amman, in Jordan. From there, Air India ran four hundred and eighty-eight flights home. It went into the Guinness World Records. One boy left behind his three bicycles, his school and his friends. The only thing he carried was a video player. <break time=\"1.0s\"/> Then, during Covid, about fifteen lakh people came back to Kerala in just over a year, almost all of them from the Gulf. More than ten lakh of them said they had lost their jobs. <break time=\"1.0s\"/> And here's the part we forget. Gulf countries treat these workers as temporary, and almost none of them can ever become citizens. So nearly every one of these people was always going to come home one day. Kerala alone already has about eighteen lakh people who worked abroad and came back. So what matters is whether there's work waiting for them here when they do.",
+     "sents": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+     ]
+    },
+    {
+     "idx": 7,
+     "title": "gulf-indians-came-home main 07 Year one - home",
+     "chars": 434,
+     "text": "Take one banker from Abu Dhabi. He came home during Covid and started breeding dogs. And in that house in Kerala, the money didn't come this month. But her son is here, at home with her. <break time=\"1.0s\"/> If someone in your family came home tomorrow, what work would they do here? Even one line is enough. If you want the next What If, subscribe. Next time: what if petrol cost two hundred rupees a litre?... But that story... is for the next What If.",
+     "sents": [
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67
+     ]
+    }
+   ]
+  },
+  "short": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "gulf-indians-came-home short 01 Hook - one in three",
+     "chars": 72,
+     "text": "One in three people in the U A E is Indian. Tomorrow, you won't see one.",
+     "sents": [
+      0,
+      1
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "gulf-indians-came-home short 02 The morning - empty",
+     "chars": 154,
+     "text": "Because every Indian in the Gulf has flown home, all on the same day. <break time=\"0.6s\"/> The shops stay shut. The building sites go quiet. Nobody answers at the front desk.",
+     "sents": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "idx": 3,
+     "title": "gulf-indians-came-home short 03 The myth - America",
+     "chars": 317,
+     "text": "[surprised] We usually think Indians abroad mostly live in America. But for every Indian citizen living in America, more than four are living in the Gulf. <break time=\"0.6s\"/> And India has actually lived through a smaller version of this before. That story, and what it does to your petrol, is in the full video on the channel. Because right now...",
+     "sents": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  "reel": {
+   "speed": 1.0,
+   "chunks": [
+    {
+     "idx": 1,
+     "title": "gulf-indians-came-home reel 01 Hook - the phone",
+     "chars": 75,
+     "text": "This month, the money from Dubai didn't come. Your brother is home instead.",
+     "sents": [
+      0,
+      1
+     ]
+    },
+    {
+     "idx": 2,
+     "title": "gulf-indians-came-home reel 02 The son - the table",
+     "chars": 340,
+     "text": "Every Indian in the Gulf has flown home, and he's sitting right next to your mother. <break time=\"0.8s\"/> On average, every Indian in the Gulf sends home around thirty-five to forty thousand rupees a month. Today, all of it is zero. In Kerala, about eight out of ten people who live abroad are in the Gulf. So in Kerala, this is happening in house after house.",
+     "sents": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "idx": 3,
+     "title": "gulf-indians-came-home reel 03 The turn - the work",
+     "chars": 200,
+     "text": "[warm] But he's home, and he's safe. <break time=\"1.0s\"/> So if someone in your family came home tomorrow, what work would they do here? The full story, and what it does to petrol prices, is on YouTube: K R's What If Explained.",
+     "sents": [
+      7,
+      8,
+      9
+     ]
+    }
+   ]
+  }
+ },
+ "chars": 4690,
+ "with_reserve": 5393
+}

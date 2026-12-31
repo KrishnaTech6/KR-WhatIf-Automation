@@ -1,0 +1,18 @@
+TITLE: What If Every Indian in the Gulf Came Home Tomorrow? — Short
+LANG: en
+ENGINE: aiawaaz
+KEY_BEATS: hook
+HARD_CUT_BEFORE:
+
+[Hook - one in three | tense]
+One in three people in the U A E is Indian. Tomorrow, you won't see one.
+
+[The morning - empty | dramatic]
+Because every Indian in the Gulf has flown home, all on the same day. (pause 0.6 reveal)
+The shops stay shut. The building sites go quiet. Nobody answers at the front desk.
+
+[The myth - America | playful]
+[surprised] We usually think Indians abroad mostly live in America.
+But for every Indian citizen living in America, more than four are living in the Gulf. (pause 0.6 reveal)
+{tense} And India has actually lived through a smaller version of this before.
+That story, and what it does to your petrol, is in the full video on the channel. Because right now, in the U A E...
