@@ -4,7 +4,8 @@
   "locked_private": false,
   "publish_at": "2026-11-23T12:33:00Z",
   "schedule_kept": true,
-  "url": "https://youtu.be/D7XMkWJcQDM"
+  "url": "https://youtu.be/D7XMkWJcQDM",
+  "verified": "public"
  },
  "thumbnail": true,
  "comment": "failed: HTTP 403",
@@ -15,7 +16,8 @@
    "publish_at": "2026-11-24T03:38:00Z",
    "schedule_kept": true,
    "file": "SHORT.mp4",
-   "url": "https://youtube.com/shorts/N2F-1NzVZbY"
+   "url": "https://youtube.com/shorts/N2F-1NzVZbY",
+   "verified": "public"
   },
   {
    "id": "z02tQRHJ91w",
@@ -23,8 +25,9 @@
    "publish_at": "2026-11-24T14:36:00Z",
    "schedule_kept": true,
    "file": "REEL.mp4",
-   "url": "https://youtube.com/shorts/z02tQRHJ91w"
+   "url": "https://youtube.com/shorts/z02tQRHJ91w",
+   "verified": "public"
   }
  ],
- "files_cleaned": false
+ "files_cleaned": true
 }

@@ -3,7 +3,8 @@
   "id": "ybh9urfgyWY",
   "url": "https://youtu.be/ybh9urfgyWY",
   "locked_private": false,
-  "publish_at": "2026-12-30T04:38:00Z"
+  "publish_at": "2026-12-30T04:38:00Z",
+  "verified": "public"
  },
  "shorts": [
   {
@@ -11,7 +12,8 @@
    "url": "https://youtube.com/shorts/wuPW9c4K65E",
    "locked_private": false,
    "publish_at": "2026-12-31T04:56:00Z",
-   "file": "SHORT.mp4"
+   "file": "SHORT.mp4",
+   "verified": "public"
   },
   {
    "id": "v-9DF67-KpE",

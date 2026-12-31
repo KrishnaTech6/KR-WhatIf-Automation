@@ -3,7 +3,8 @@
   "id": "eXz8vJcwluE",
   "url": "https://youtu.be/eXz8vJcwluE",
   "locked_private": false,
-  "publish_at": "2026-12-24T04:29:00Z"
+  "publish_at": "2026-12-24T04:29:00Z",
+  "verified": "public"
  },
  "shorts": [
   {
@@ -11,14 +12,16 @@
    "url": "https://youtube.com/shorts/9aLQkvM7hqA",
    "locked_private": false,
    "publish_at": "2026-12-25T10:57:00Z",
-   "file": "SHORT.mp4"
+   "file": "SHORT.mp4",
+   "verified": "public"
   },
   {
    "id": "vUPUJYKNziw",
    "url": "https://youtube.com/shorts/vUPUJYKNziw",
    "locked_private": false,
    "publish_at": "2026-12-26T04:42:00Z",
-   "file": "REEL.mp4"
+   "file": "REEL.mp4",
+   "verified": "public"
   }
  ],
  "vidiq_posts": {
@@ -33,5 +36,5 @@
   "reel_yt": "Sat 26 Dec 10:12 AM",
   "reel_ig": "Sat 26 Dec 10:35 AM"
  },
- "files_cleaned": false
+ "files_cleaned": true
 }
