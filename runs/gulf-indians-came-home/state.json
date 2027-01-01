@@ -1,6 +1,6 @@
 {
- "stage": "waiting_final",
+ "stage": "done",
  "title": "What If Every Indian in the Gulf Came Home Tomorrow?",
  "fails": 0,
- "notes": "Checkpoint 3 sent 1 Jan 2027. MAIN/SHORT/REEL rendered and QA'd, THUMB.jpg made, publish/package.json drafted. After OK: Release, vidIQ upload + schedule with release_times.py --save. Before release: re-check the war news and the line 'it still isn't over'."
+ "notes": "Scheduled via vidIQ 1 Jan 2027, see published.json. Files on branch release-files/gulf-indians-came-home (MAIN re-encoded to 93 MB for GitHub's limit)."
 }
