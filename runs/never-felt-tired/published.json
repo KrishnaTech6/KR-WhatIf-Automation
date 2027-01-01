@@ -20,7 +20,8 @@
    "url": "https://youtube.com/shorts/v-9DF67-KpE",
    "locked_private": false,
    "publish_at": "2027-01-01T12:02:00Z",
-   "file": "REEL.mp4"
+   "file": "REEL.mp4",
+   "verified": "public"
   }
  ],
  "vidiq_posts": {
@@ -37,5 +38,5 @@
   "reel_yt": "Fri 1 Jan 05:32 PM",
   "reel_ig": "Fri 1 Jan 11:20 PM"
  },
- "files_cleaned": false
+ "files_cleaned": true
 }
